@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-11-28/503546-youth-hospitalized-after-claiming-to-have-assaulted-puttalam.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202611/1795832105_9429956_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-11-28/503742-vijitha-herath-joins-iora-ministerial-conference-in-india-me.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202611/1795883511_4429065_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>පුත්තලම නගරාධිපති පහරදුන් බව පවසා රෝහල්ගතවූ තරුණයා අත්අඩංගුවට</h2>
-<p><i>youth hospitalized after claiming to have assaulted puttalam mayor arrested</i></p>
+<h2>ඉන්දියාවේ පැවති IORA අමාත්‍ය සමුළුවට විජිත හේරත් එක්වෙයි : මෝදි සමගත් හමුවක්</h2>
+<p><i>vijitha herath joins iora ministerial conference in india meeting with modi as well</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-11-28&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-11-28/503546-youth-hospitalized-after-claiming-to-have-assaulted-puttalam.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-11-28/503742-vijitha-herath-joins-iora-ministerial-conference-in-india-me.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-11-28/503542-the-world-buddhist-conference-begins-today-with-the-particip.md"><b>ත්‍රෛනිකායික මහා සංඝරත්නය ඇතුළු 5,000කගේ සහභාගීත්වයෙන් ජගත් බොදු සමුළුව අද ඇරඹේ</b></a> <code>28 November 2026</code></li>
-    <li><a href="News/2026-11-28/503530-two-sri-lankan-youths-die-in-a-car-accident-in-south-korea.md"><b>දකුණු කොරියාවේ රිය අනතුරකින් ශ්‍රී ලාංකික තරුණයින් දෙදෙනෙකු මරුට</b></a> <code>28 November 2026</code></li>
-    <li><a href="News/2026-11-28/503529-heavy-rains-exceeding-100-mm-in-04-provinces-and-02-district.md"><b>පළාත් 04කට සහ දිස්ත්‍රික්ක 02කට මි.මී. 100 ඉක්මවූ තද වැසි</b></a> <code>28 November 2026</code></li>
-    <li><a href="News/2026-11-27/503527-continued-international-scrutiny-of-sri-lanka-is-needed-amne.md"><b>ශ්‍රී ලංකාව ගැන අඛණ්ඩ ජාත්‍යන්තර පරීක්ෂාවක් අවශ්‍යයි : එක්සත් ජාතීන්ගේ වාර්තාව ගැන ඇම්නෙස්ටි සංවිධානයෙන් විශේෂ ප්‍රතිචාරයක්</b></a> <code>27 November 2026</code></li>
-    <li><a href="News/2026-11-27/503523-suspect-arrested-in-panadura-with-illegal-t-56-firearm-and-a.md"><b>නීති විරෝධී T-56 ගිනිඅවියක් හා උණ්ඩ සමග සැකකරුවෙකු පානදුරේදී අත්අඩංගුවට</b></a> <code>27 November 2026</code></li>
+    <li><a href="News/2026-11-28/503737-petrol-was-poured-into-the-diesel-tank-at-the-hingurakgoda-c.md"><b>හිඟුරක්ගොඩ සමුපකාර ඉන්ධනහලේ ඩීසල් ටැංකියට පෙට්‍රල් බාලා! : මාලිමා මන්ත්‍රීගේ කළමනාකාරීත්වය නිසා සිදුවූ ව්‍යසනය ගැන හෙළිදරව්වක්</b></a> <code>28 November 2026</code></li>
+    <li><a href="News/2026-11-28/503733-two-female-suspects-arrested-with-16-bags-suspected-of-conta.md"><b>මිරිස්ස - පොල්අතුමෝදර වෙරළ තීරයේදී මත්ද්‍රව්‍ය අඩංගු බවට සැක කෙරෙන උර 16ක් සමග සැකකාරියන් දෙදෙනෙකු අත්අඩංගුවට</b></a> <code>28 November 2026</code></li>
+    <li><a href="News/2026-11-28/503731-the-young-man-who-left-an-immortal-memory-of-humanity-a-14-y.md"><b>මනුෂ්‍යත්වයේ අමරණීය මතකයක් ඉතිරි කළ තරුණයා : 19 හැවිරිදි දිනුකගේ හදවතින් 14 හැවිරිදි දරුවෙකුට නව ජීවයක්</b></a> <code>28 November 2026</code></li>
+    <li><a href="News/2026-11-28/503730-tributes-in-parliament-for-heroes-day.md"><b>මහවිරු දින සැමරුම වෙනුවෙන් පාර්ලිමේන්තුවේදී උපහාර</b></a> <code>28 November 2026</code></li>
+    <li><a href="News/2026-11-28/503659-port-access-expressway-to-be-opened-for-licensed-vehicles-fr.md"><b>වරාය පිවිසුම් ගුවන් අධිවේගී මාර්ගය බලපත්‍ර හිමි වාහන වෙනුවෙන් දෙසැම්බර් 01 වැනිදා සිට විවෘත කෙරේ</b></a> <code>28 November 2026</code></li>
   </ul>
 </details>
 
