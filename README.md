@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-11-29/503750-showers-in-the-western-sabaragamuwa-and-several-districts-th.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202611/1795913414_8040992_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-11-29/503843-the-third-term-examination-in-the-western-province-will-be-h.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202611/1795941569_8749963_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>බස්නාහිර, සබරගමුව සහ දිස්ත්‍රික්ක කිහිපයකට අද පස්වරුවේ වැසි - සෙසු ප්‍රදේශවලට යහපත් කාලගුණයක්</h2>
-<p><i>showers in the western sabaragamuwa and several districts this afternoon good weather in other areas</i></p>
+<h2>බස්නාහිර පළාතේ තුන්වැනි වාර විභාගය සැලසුම් කළ පරිදි පැවැත්වෙයි</h2>
+<p><i>the third term examination in the western province will be held as planned</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-11-29&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-11-29/503750-showers-in-the-western-sabaragamuwa-and-several-districts-th.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-11-29/503843-the-third-term-examination-in-the-western-province-will-be-h.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-11-28/503742-vijitha-herath-joins-iora-ministerial-conference-in-india-me.md"><b>ඉන්දියාවේ පැවති IORA අමාත්‍ය සමුළුවට විජිත හේරත් එක්වෙයි : මෝදි සමගත් හමුවක්</b></a> <code>28 November 2026</code></li>
-    <li><a href="News/2026-11-28/503737-petrol-was-poured-into-the-diesel-tank-at-the-hingurakgoda-c.md"><b>හිඟුරක්ගොඩ සමුපකාර ඉන්ධනහලේ ඩීසල් ටැංකියට පෙට්‍රල් බාලා! : මාලිමා මන්ත්‍රීගේ කළමනාකාරීත්වය නිසා සිදුවූ ව්‍යසනය ගැන හෙළිදරව්වක්</b></a> <code>28 November 2026</code></li>
-    <li><a href="News/2026-11-28/503733-two-female-suspects-arrested-with-16-bags-suspected-of-conta.md"><b>මිරිස්ස - පොල්අතුමෝදර වෙරළ තීරයේදී මත්ද්‍රව්‍ය අඩංගු බවට සැක කෙරෙන උර 16ක් සමග සැකකාරියන් දෙදෙනෙකු අත්අඩංගුවට</b></a> <code>28 November 2026</code></li>
-    <li><a href="News/2026-11-28/503731-the-young-man-who-left-an-immortal-memory-of-humanity-a-14-y.md"><b>මනුෂ්‍යත්වයේ අමරණීය මතකයක් ඉතිරි කළ තරුණයා : 19 හැවිරිදි දිනුකගේ හදවතින් 14 හැවිරිදි දරුවෙකුට නව ජීවයක්</b></a> <code>28 November 2026</code></li>
-    <li><a href="News/2026-11-28/503659-port-access-expressway-to-be-opened-for-licensed-vehicles-fr.md"><b>වරාය පිවිසුම් ගුවන් අධිවේගී මාර්ගය බලපත්‍ර හිමි වාහන වෙනුවෙන් දෙසැම්බර් 01 වැනිදා සිට විවෘත කෙරේ</b></a> <code>28 November 2026</code></li>
+    <li><a href="News/2026-11-29/503839-sltb-bus-overturns-at-mahiyanganaya-22-passengers-hospitaliz.md"><b>මහියංගනයේදී ලංගම බස් රථයක් පෙරළෙයි - මගීන් 22ක් රෝහලට</b></a> <code>29 November 2026</code></li>
+    <li><a href="News/2026-11-29/503838-public-servants-will-get-a-salary-increase-after-a-year-or-t.md"><b>රාජ්‍ය සේවකයන්ට අවුරුද්දක් දෙකක් යනකොට වැටුප වැඩිවෙලා විදුලි දුම්රියේ වැඩට යන්නේ - නි. ඇමති ටී.බී. සරත්</b></a> <code>29 November 2026</code></li>
+    <li><a href="News/2026-11-29/503835-dinuka-who-gave-his-heart-to-another-life-and-passed-away-is.md"><b>සිය හදවත තවත් ජීවිතයකට තිළිණ කර දිවියෙන් සමුගත් දිනුක අද අවසන් ගමන් යයි</b></a> <code>29 November 2026</code></li>
+    <li><a href="News/2026-11-29/503831-40-dogs-worth-2-million-each-from-the-netherlands-for-the-po.md"><b>පොලිස් නිල සුනඛ බලඇණියට නෙදර්ලන්තයෙන් ලක්ෂ 20 බැගින් වටිනා සුනඛයන් 40ක්</b></a> <code>29 November 2026</code></li>
+    <li><a href="News/2026-11-29/503752-three-arrested-in-connection-with-the-shooting-death-of-a-fo.md"><b>රත්ගමදී හිටපු ලුතිනන් කර්නල්වරයෙකු වෙඩි තබා ඝාතනය කිරීමේ සිද්ධියට තිදෙනෙකු අත්අඩංගුවට</b></a> <code>29 November 2026</code></li>
   </ul>
 </details>
 
