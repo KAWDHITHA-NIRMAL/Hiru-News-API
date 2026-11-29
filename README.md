@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-11-28/503742-vijitha-herath-joins-iora-ministerial-conference-in-india-me.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202611/1795883511_4429065_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-11-29/503750-showers-in-the-western-sabaragamuwa-and-several-districts-th.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202611/1795913414_8040992_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ඉන්දියාවේ පැවති IORA අමාත්‍ය සමුළුවට විජිත හේරත් එක්වෙයි : මෝදි සමගත් හමුවක්</h2>
-<p><i>vijitha herath joins iora ministerial conference in india meeting with modi as well</i></p>
+<h2>බස්නාහිර, සබරගමුව සහ දිස්ත්‍රික්ක කිහිපයකට අද පස්වරුවේ වැසි - සෙසු ප්‍රදේශවලට යහපත් කාලගුණයක්</h2>
+<p><i>showers in the western sabaragamuwa and several districts this afternoon good weather in other areas</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-11-28&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-11-29&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-11-28/503742-vijitha-herath-joins-iora-ministerial-conference-in-india-me.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-11-29/503750-showers-in-the-western-sabaragamuwa-and-several-districts-th.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,10 +43,10 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-11-28/503742-vijitha-herath-joins-iora-ministerial-conference-in-india-me.md"><b>ඉන්දියාවේ පැවති IORA අමාත්‍ය සමුළුවට විජිත හේරත් එක්වෙයි : මෝදි සමගත් හමුවක්</b></a> <code>28 November 2026</code></li>
     <li><a href="News/2026-11-28/503737-petrol-was-poured-into-the-diesel-tank-at-the-hingurakgoda-c.md"><b>හිඟුරක්ගොඩ සමුපකාර ඉන්ධනහලේ ඩීසල් ටැංකියට පෙට්‍රල් බාලා! : මාලිමා මන්ත්‍රීගේ කළමනාකාරීත්වය නිසා සිදුවූ ව්‍යසනය ගැන හෙළිදරව්වක්</b></a> <code>28 November 2026</code></li>
     <li><a href="News/2026-11-28/503733-two-female-suspects-arrested-with-16-bags-suspected-of-conta.md"><b>මිරිස්ස - පොල්අතුමෝදර වෙරළ තීරයේදී මත්ද්‍රව්‍ය අඩංගු බවට සැක කෙරෙන උර 16ක් සමග සැකකාරියන් දෙදෙනෙකු අත්අඩංගුවට</b></a> <code>28 November 2026</code></li>
     <li><a href="News/2026-11-28/503731-the-young-man-who-left-an-immortal-memory-of-humanity-a-14-y.md"><b>මනුෂ්‍යත්වයේ අමරණීය මතකයක් ඉතිරි කළ තරුණයා : 19 හැවිරිදි දිනුකගේ හදවතින් 14 හැවිරිදි දරුවෙකුට නව ජීවයක්</b></a> <code>28 November 2026</code></li>
-    <li><a href="News/2026-11-28/503730-tributes-in-parliament-for-heroes-day.md"><b>මහවිරු දින සැමරුම වෙනුවෙන් පාර්ලිමේන්තුවේදී උපහාර</b></a> <code>28 November 2026</code></li>
     <li><a href="News/2026-11-28/503659-port-access-expressway-to-be-opened-for-licensed-vehicles-fr.md"><b>වරාය පිවිසුම් ගුවන් අධිවේගී මාර්ගය බලපත්‍ර හිමි වාහන වෙනුවෙන් දෙසැම්බර් 01 වැනිදා සිට විවෘත කෙරේ</b></a> <code>28 November 2026</code></li>
   </ul>
 </details>
