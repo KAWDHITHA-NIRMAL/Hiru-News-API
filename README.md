@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-11-29/503843-the-third-term-examination-in-the-western-province-will-be-h.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202611/1795941569_8749963_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-11-30/503938-a-train-transporting-fuel-to-katunayake-derails-in-ragama-on.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202611/1795979159_6053132_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>බස්නාහිර පළාතේ තුන්වැනි වාර විභාගය සැලසුම් කළ පරිදි පැවැත්වෙයි</h2>
-<p><i>the third term examination in the western province will be held as planned</i></p>
+<h2>කටුනායකට ඉන්ධන ප්‍රවාහනය කළ දුම්රියක් රාගමදී පීලි පනී: පුත්තලම් මාර්ගයේ එක් මාර්ගයක් අවහිර වෙයි</h2>
+<p><i>a train transporting fuel to katunayake derails in ragama one lane on the puttalam route is blocked</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-11-29&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-11-30&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-11-29/503843-the-third-term-examination-in-the-western-province-will-be-h.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-11-30/503938-a-train-transporting-fuel-to-katunayake-derails-in-ragama-on.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-11-29/503930-fuel-prices-revised.md"><b>ඉන්ධන මිල සංශෝධනය කෙරේ</b></a> <code>29 November 2026</code></li>
+    <li><a href="News/2026-11-29/503926-two-youths-die-in-batticaloa-after-a-shovel-hits-an-electric.md"><b>විදුලි රැහැනක සවලක් ගැටීමෙන් මඩකලපුවේදී තරුණයන් දෙදෙනෙකු මරුට</b></a> <code>29 November 2026</code></li>
+    <li><a href="News/2026-11-29/503924-all-schools-will-be-open-as-usual-tomorrow-there-will-be-no-.md"><b>හෙට සියලු පාසල් සාමාන්‍ය පරිදි විවෘතයි: වාර අවසාන විභාග කාලසටහනේ වෙනසක් නැහැ – අගමැතිනි හරිනි අමරසූරිය</b></a> <code>29 November 2026</code></li>
+    <li><a href="News/2026-11-29/503920-suspects-who-murdered-a-drummer-and-buried-his-bones-remande.md"><b>බෙර වාදන ශිල්පියෙකු ඝාතනය කර අස්ථි බිඳ වළ දැමූ සැකකරුවන් රක්ෂිත බන්ධනාගාරයට</b></a> <code>29 November 2026</code></li>
     <li><a href="News/2026-11-29/503839-sltb-bus-overturns-at-mahiyanganaya-22-passengers-hospitaliz.md"><b>මහියංගනයේදී ලංගම බස් රථයක් පෙරළෙයි - මගීන් 22ක් රෝහලට</b></a> <code>29 November 2026</code></li>
-    <li><a href="News/2026-11-29/503838-public-servants-will-get-a-salary-increase-after-a-year-or-t.md"><b>රාජ්‍ය සේවකයන්ට අවුරුද්දක් දෙකක් යනකොට වැටුප වැඩිවෙලා විදුලි දුම්රියේ වැඩට යන්නේ - නි. ඇමති ටී.බී. සරත්</b></a> <code>29 November 2026</code></li>
-    <li><a href="News/2026-11-29/503835-dinuka-who-gave-his-heart-to-another-life-and-passed-away-is.md"><b>සිය හදවත තවත් ජීවිතයකට තිළිණ කර දිවියෙන් සමුගත් දිනුක අද අවසන් ගමන් යයි</b></a> <code>29 November 2026</code></li>
-    <li><a href="News/2026-11-29/503831-40-dogs-worth-2-million-each-from-the-netherlands-for-the-po.md"><b>පොලිස් නිල සුනඛ බලඇණියට නෙදර්ලන්තයෙන් ලක්ෂ 20 බැගින් වටිනා සුනඛයන් 40ක්</b></a> <code>29 November 2026</code></li>
-    <li><a href="News/2026-11-29/503752-three-arrested-in-connection-with-the-shooting-death-of-a-fo.md"><b>රත්ගමදී හිටපු ලුතිනන් කර්නල්වරයෙකු වෙඩි තබා ඝාතනය කිරීමේ සිද්ධියට තිදෙනෙකු අත්අඩංගුවට</b></a> <code>29 November 2026</code></li>
   </ul>
 </details>
 
