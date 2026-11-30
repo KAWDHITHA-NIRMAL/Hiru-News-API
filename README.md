@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-11-30/503938-a-train-transporting-fuel-to-katunayake-derails-in-ragama-on.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202611/1795979159_6053132_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-11-30/503979-former-state-minister-vadivel-suresh-arrives-at-the-bribery-.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202611/1796011177_8884789_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>කටුනායකට ඉන්ධන ප්‍රවාහනය කළ දුම්රියක් රාගමදී පීලි පනී: පුත්තලම් මාර්ගයේ එක් මාර්ගයක් අවහිර වෙයි</h2>
-<p><i>a train transporting fuel to katunayake derails in ragama one lane on the puttalam route is blocked</i></p>
+<h2>ප්‍රකාශයක් ලබාදීමට හිටපු රාජ්‍ය අමාත්‍ය වඩිවෙල් සුරේෂ් අල්ලස් කොමිසමට පැමිණෙයි</h2>
+<p><i>former state minister vadivel suresh arrives at the bribery commission to give a statement</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-11-30&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-11-30/503938-a-train-transporting-fuel-to-katunayake-derails-in-ragama-on.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-11-30/503979-former-state-minister-vadivel-suresh-arrives-at-the-bribery-.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-11-29/503930-fuel-prices-revised.md"><b>ඉන්ධන මිල සංශෝධනය කෙරේ</b></a> <code>29 November 2026</code></li>
-    <li><a href="News/2026-11-29/503926-two-youths-die-in-batticaloa-after-a-shovel-hits-an-electric.md"><b>විදුලි රැහැනක සවලක් ගැටීමෙන් මඩකලපුවේදී තරුණයන් දෙදෙනෙකු මරුට</b></a> <code>29 November 2026</code></li>
-    <li><a href="News/2026-11-29/503924-all-schools-will-be-open-as-usual-tomorrow-there-will-be-no-.md"><b>හෙට සියලු පාසල් සාමාන්‍ය පරිදි විවෘතයි: වාර අවසාන විභාග කාලසටහනේ වෙනසක් නැහැ – අගමැතිනි හරිනි අමරසූරිය</b></a> <code>29 November 2026</code></li>
-    <li><a href="News/2026-11-29/503920-suspects-who-murdered-a-drummer-and-buried-his-bones-remande.md"><b>බෙර වාදන ශිල්පියෙකු ඝාතනය කර අස්ථි බිඳ වළ දැමූ සැකකරුවන් රක්ෂිත බන්ධනාගාරයට</b></a> <code>29 November 2026</code></li>
-    <li><a href="News/2026-11-29/503839-sltb-bus-overturns-at-mahiyanganaya-22-passengers-hospitaliz.md"><b>මහියංගනයේදී ලංගම බස් රථයක් පෙරළෙයි - මගීන් 22ක් රෝහලට</b></a> <code>29 November 2026</code></li>
+    <li><a href="News/2026-11-30/503976-sri-lankan-cricket-on-the-right-path-president-congratulates.md"><b>ශ්‍රී ලංකා ක්‍රිකට් නිවැරදි මාවතේ: ආසියානු නැගී එන තරු ශූරයින්ට ජනපතිගෙන් සුබපැතුම්</b></a> <code>30 November 2026</code></li>
+    <li><a href="News/2026-11-30/503968-another-suspect-arrested-in-connection-with-the-murder-of-a-.md"><b>රත්ගමදී හිටපු හමුදා නිලධාරියා ඝාතනයට අදාළ තවත් සැකකරුවෙකු අල්ලයි</b></a> <code>30 November 2026</code></li>
+    <li><a href="News/2026-11-30/503961-ioc-decision-on-fuel-prices-today.md"><b>IOC ඉන්ධන මිල ගැන තීරණය අද</b></a> <code>30 November 2026</code></li>
+    <li><a href="News/2026-11-30/503959-hambantota-port-handles-5-million-vehicles-plans-to-build-a-.md"><b>හම්බන්තොට වරාය වාහන මිලියන 5ක් හසුරුවයි: නව අංගනයක් ඉදිකිරීමටත් සැලසුම්</b></a> <code>30 November 2026</code></li>
+    <li><a href="News/2026-11-30/503944-many-trade-unions-to-strike-today-in-protest-against-the-bud.md"><b>අයවැයට විරෝධය පළ කරමින් වෘත්තිය සමිති රැසක් අද වර්ජනයේ</b></a> <code>30 November 2026</code></li>
   </ul>
 </details>
 
