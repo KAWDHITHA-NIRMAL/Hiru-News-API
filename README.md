@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-11-30/503979-former-state-minister-vadivel-suresh-arrives-at-the-bribery-.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202611/1796011177_8884789_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-11-30/504144-lioc-petrol-prices-down.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202611/1796052029_3022803_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ප්‍රකාශයක් ලබාදීමට හිටපු රාජ්‍ය අමාත්‍ය වඩිවෙල් සුරේෂ් අල්ලස් කොමිසමට පැමිණෙයි</h2>
-<p><i>former state minister vadivel suresh arrives at the bribery commission to give a statement</i></p>
+<h2>LIOC පෙට්‍රල් මිල පහළට</h2>
+<p><i>lioc petrol prices down</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-11-30&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-11-30/503979-former-state-minister-vadivel-suresh-arrives-at-the-bribery-.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-11-30/504144-lioc-petrol-prices-down.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-11-30/503976-sri-lankan-cricket-on-the-right-path-president-congratulates.md"><b>ශ්‍රී ලංකා ක්‍රිකට් නිවැරදි මාවතේ: ආසියානු නැගී එන තරු ශූරයින්ට ජනපතිගෙන් සුබපැතුම්</b></a> <code>30 November 2026</code></li>
-    <li><a href="News/2026-11-30/503968-another-suspect-arrested-in-connection-with-the-murder-of-a-.md"><b>රත්ගමදී හිටපු හමුදා නිලධාරියා ඝාතනයට අදාළ තවත් සැකකරුවෙකු අල්ලයි</b></a> <code>30 November 2026</code></li>
-    <li><a href="News/2026-11-30/503961-ioc-decision-on-fuel-prices-today.md"><b>IOC ඉන්ධන මිල ගැන තීරණය අද</b></a> <code>30 November 2026</code></li>
-    <li><a href="News/2026-11-30/503959-hambantota-port-handles-5-million-vehicles-plans-to-build-a-.md"><b>හම්බන්තොට වරාය වාහන මිලියන 5ක් හසුරුවයි: නව අංගනයක් ඉදිකිරීමටත් සැලසුම්</b></a> <code>30 November 2026</code></li>
-    <li><a href="News/2026-11-30/503944-many-trade-unions-to-strike-today-in-protest-against-the-bud.md"><b>අයවැයට විරෝධය පළ කරමින් වෘත්තිය සමිති රැසක් අද වර්ජනයේ</b></a> <code>30 November 2026</code></li>
+    <li><a href="News/2026-11-30/504139-a-group-of-officers-from-the-bangladesh-defence-services-sta.md"><b>බංග්ලාදේශ ආරක්‍ෂක සේවා මාණ්ඩලික විද්‍යාලයේ නිලධාරීන් පිරිසක් නාවික හමුදා මුලස්ථානයේ සංචාරයක</b></a> <code>30 November 2026</code></li>
+    <li><a href="News/2026-11-30/504135-contempt-of-court-complaint-court-of-appeal-allows-lawyers-t.md"><b>අධිකරණ අපහාස පැමිණිල්ල: විමල් වීරවංශ වෙනුවෙන් කරුණු දැක්වීමට නීතිඥවරුන්ට අභියාචනාධිකරණයෙන් අවසර</b></a> <code>30 November 2026</code></li>
+    <li><a href="News/2026-11-30/504134-75-of-teachers-have-not-come-to-school-parents-and-student-l.md"><b>ගුරුවරුන් 75%ක් පාසල් ඇවිත් නෑ.. විභාග අධීක්ෂණයට දෙමාපියන්, ශිෂ්‍ය නායකයින් යොදවලා - ජෝෂප් ස්ටාලින්</b></a> <code>30 November 2026</code></li>
+    <li><a href="News/2026-11-30/504130-we-are-the-fathers-of-trade-union-protests-and-struggles-tha.md"><b>"අපි තමයි වෘත්තීය සමිති උද්ඝෝෂණ, අරගලවල පියවරු.. ඒක ඇත්ත" - ඇමති සමන්ත</b></a> <code>30 November 2026</code></li>
+    <li><a href="News/2026-11-30/504119-construction-of-three-expressway-projects-to-begin-tomorrow-.md"><b>අධිවේගී මාර්ග ව්‍යාපෘති තුනක ඉදිකිරීම් හෙට ඇරඹෙයි - වරාය පිවිසුම් ගුවන් අධිවේගී මාර්ගයත් විවෘත කෙරේ</b></a> <code>30 November 2026</code></li>
   </ul>
 </details>
 
