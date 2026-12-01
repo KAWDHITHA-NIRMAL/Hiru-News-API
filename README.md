@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-11-30/504144-lioc-petrol-prices-down.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202611/1796052029_3022803_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-01/504237-doctors-in-three-provinces-to-go-on-strike-tomorrow-in-prote.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796104709_8431971_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>LIOC පෙට්‍රල් මිල පහළට</h2>
-<p><i>lioc petrol prices down</i></p>
+<h2>අයවැයට විරෝධය පළ කරමින් පළාත් තුනක වෛද්‍යවරු හෙට වර්ජනයක</h2>
+<p><i>doctors in three provinces to go on strike tomorrow in protest against the budget</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-11-30&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-01&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-11-30/504144-lioc-petrol-prices-down.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-01/504237-doctors-in-three-provinces-to-go-on-strike-tomorrow-in-prote.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-11-30/504139-a-group-of-officers-from-the-bangladesh-defence-services-sta.md"><b>බංග්ලාදේශ ආරක්‍ෂක සේවා මාණ්ඩලික විද්‍යාලයේ නිලධාරීන් පිරිසක් නාවික හමුදා මුලස්ථානයේ සංචාරයක</b></a> <code>30 November 2026</code></li>
-    <li><a href="News/2026-11-30/504135-contempt-of-court-complaint-court-of-appeal-allows-lawyers-t.md"><b>අධිකරණ අපහාස පැමිණිල්ල: විමල් වීරවංශ වෙනුවෙන් කරුණු දැක්වීමට නීතිඥවරුන්ට අභියාචනාධිකරණයෙන් අවසර</b></a> <code>30 November 2026</code></li>
-    <li><a href="News/2026-11-30/504134-75-of-teachers-have-not-come-to-school-parents-and-student-l.md"><b>ගුරුවරුන් 75%ක් පාසල් ඇවිත් නෑ.. විභාග අධීක්ෂණයට දෙමාපියන්, ශිෂ්‍ය නායකයින් යොදවලා - ජෝෂප් ස්ටාලින්</b></a> <code>30 November 2026</code></li>
-    <li><a href="News/2026-11-30/504130-we-are-the-fathers-of-trade-union-protests-and-struggles-tha.md"><b>"අපි තමයි වෘත්තීය සමිති උද්ඝෝෂණ, අරගලවල පියවරු.. ඒක ඇත්ත" - ඇමති සමන්ත</b></a> <code>30 November 2026</code></li>
-    <li><a href="News/2026-11-30/504119-construction-of-three-expressway-projects-to-begin-tomorrow-.md"><b>අධිවේගී මාර්ග ව්‍යාපෘති තුනක ඉදිකිරීම් හෙට ඇරඹෙයි - වරාය පිවිසුම් ගුවන් අධිවේගී මාර්ගයත් විවෘත කෙරේ</b></a> <code>30 November 2026</code></li>
+    <li><a href="News/2026-12-01/504231-teachers-unions-begin-protest-at-polduwa-junction.md"><b>ගුරු වෘත්තිය සමිති පොල්දූව මංසන්ධියේ විරෝධතාවය අරඹයි</b></a> <code>01 December 2026</code></li>
+    <li><a href="News/2026-12-01/504227-sanjeewa-dharmaratne-appointed-as-acting-igp.md"><b>වැඩබලන පොලිස්පති ධුරයට සංජීව ධර්මරත්න පත් කෙරේ</b></a> <code>01 December 2026</code></li>
+    <li><a href="News/2026-12-01/504220-police-investigate-teacher-who-allegedly-put-three-cigarette.md"><b>සිසුවෙකුගේ බෑගයට දුම්වැටි තුනක් දැමූ බව කියන ගුරුවරියක් ගැන පොලිස් විමර්ශන</b></a> <code>01 December 2026</code></li>
+    <li><a href="News/2026-12-01/504219-janaki-siriwardena-remanded-again-on-the-15th.md"><b>ජානකි සිරිවර්ධන ලබන 15 වැනිදා යළි රිමාන්ඩ්</b></a> <code>01 December 2026</code></li>
+    <li><a href="News/2026-12-01/504200-the-train-derailed-in-ragama-after-it-was-derailed-on-the-pu.md"><b>පුත්තලම් මාර්ගයේ දුම්රිය පීලිගත කිරීමට පැමිණි දොඹකරයත් රාගමදී පීලි පනී</b></a> <code>01 December 2026</code></li>
   </ul>
 </details>
 
