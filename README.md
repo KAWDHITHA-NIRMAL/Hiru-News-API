@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-12-02/504417-there-are-people-among-us-who-do-not-know-they-are-hiv-posit.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796178146_9177790_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-03/504623-imf-approves-seventh-review-340-million-loan-tranche-for-sri.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796258980_1942578_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අපි අතර HIV ආසාදිත බව නොදන්නා අය ඉන්නවා. මේ අය සොයාගන්නේ කොහොමද කියන එකයි ප්‍රශ්නය -විශේෂඥ වෛද්‍ය නිමාලි ජයසූරිය-</h2>
-<p><i>there are people among us who do not know they are hiv positive the question is how to find these people specialist dr nimali jayasuriya</i></p>
+<h2>IMF හත්වැනි සමාලෝචනයට අනුමැතිය – ශ්‍රී ලංකාවට ඩොලර් මිලියන 340ක ණය වාරිකයක්</h2>
+<p><i>imf approves seventh review 340 million loan tranche for sri lanka</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-02&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-03&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-02/504417-there-are-people-among-us-who-do-not-know-they-are-hiv-posit.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-03/504623-imf-approves-seventh-review-340-million-loan-tranche-for-sri.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-02/504413-warning-to-those-who-sell-vehicles-with-open-papers-law-will.md"><b>Open Papers දාලා වාහන විකුණන අයට අනතුරු ඇඟවීමක් : නීතිය දැඩිව ක්‍රියාත්මකයි</b></a> <code>02 December 2026</code></li>
-    <li><a href="News/2026-12-02/504410-suspect-arrested-in-kotahena-with-over-3kg-of-drugs.md"><b>මත්ද්‍රව්‍ය කිලෝ 3කට අධික තොගයක් සමග සැකකරුවෙකු කොටහේනේදී අත්අඩංගුවට</b></a> <code>02 December 2026</code></li>
-    <li><a href="News/2026-12-02/504408-government-doctors-in-the-northern-north-central-and-north-w.md"><b>උතුර, උතුරු මැද සහ වයඹ පළාත්වල රජයේ වෙදුන් අද වර්ජනයක: සරසවි අනධ්‍යයන සේවකයින් දෙවන දිනටත් වැඩ නැහැ</b></a> <code>02 December 2026</code></li>
-    <li><a href="News/2026-12-02/504398-heavy-rains-exceeding-50-mm-in-two-provinces.md"><b>පළාත් දෙකකට මිලිමීටර් 50 ඉක්මවූ තද වැසි</b></a> <code>02 December 2026</code></li>
-    <li><a href="News/2026-12-01/504165-rain-conditions-expected-to-increase-in-several-provinces-fr.md"><b>අද සිට පළාත් කිහිපයක වැසි තත්ත්වයේ වැඩිවීමක්</b></a> <code>01 December 2026</code></li>
+    <li><a href="News/2026-12-02/504617-heavy-rains-of-over-150-mm-expected-in-the-northern-province.md"><b>උතුරු පළාතට ඉදිරි පැය කිහිප‍යේ මි:මී:150 ට වැඩි තද වැසි</b></a> <code>02 December 2026</code></li>
+    <li><a href="News/2026-12-02/504615-world-bank-says-sri-lanka-will-become-an-aging-society-in-an.md"><b>තවත් වසර 4කින් ශ්‍රී ලංකාව 'වයස්ගත සමාජයක්' බවට පත්වන බව ලෝක බැංකුව කියයි</b></a> <code>02 December 2026</code></li>
+    <li><a href="News/2026-12-02/504613-informing-parents-about-new-education-reforms-ends-the-day-a.md"><b>නව අධ්‍යාපන ප්‍රතිසංස්කරණ ගැන මව්පියන් දැනුවත් කිරීම අනිද්දා අවසන්</b></a> <code>02 December 2026</code></li>
+    <li><a href="News/2026-12-02/504608-russian-drone-attacks-on-kiev-8-dead-german-embassy-damaged.md"><b>කියෙව් නගරයට රුසියානු ඩ්‍රෝන ප්‍රහාර: 8ක් මරුට: ජර්මානු තානාපති කාර්යාලයටත් හානි</b></a> <code>02 December 2026</code></li>
+    <li><a href="News/2026-12-02/504565-five-year-plan-to-reduce-traffic-congestion-in-colombo-in-3-.md"><b>කොළඹ රථවාහන තදබදය අවම කිරීමේ පස් අවුරුදු සැලැස්ම මාස 3කින්</b></a> <code>02 December 2026</code></li>
   </ul>
 </details>
 
