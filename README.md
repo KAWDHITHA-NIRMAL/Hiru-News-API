@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-04/505045-yaldevi-express-train-to-operate-daily-from-the-8th.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796390451_824012_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-04/505085-if-you-think-the-country-is-going-on-the-wrong-path-do-not-l.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796406758_216545_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>යාල්දේවී සීඝ්‍රගාමී දුම්රිය ලබන 08 වැනිදා සිට දිනපතා ධාවනයට</h2>
-<p><i>yaldevi express train to operate daily from the 8th</i></p>
+<h2>රට වැරදි මාර්ගයක යනවා යැයි ඔබ හිතනවා නම් රට හැරදා යන්නේ නැතිව අපේ රට තුළම සිටිමින් රට නිවැරදි මාර්ගයට ගන්න දායක වන්න- වැඩබලන අගවිනිසුරු යසන්ත කෝදාගොඩ</h2>
+<p><i>if you think the country is going on the wrong path do not leave the country stay within our country and contribute to taking the country on the right path acting chief justice yasantha kodagoda</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-04&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-04/505045-yaldevi-express-train-to-operate-daily-from-the-8th.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-04/505085-if-you-think-the-country-is-going-on-the-wrong-path-do-not-l.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,10 +43,10 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-04/505041-a-retired-doctor-was-arrested-with-1-million-rupees-worth-of.md"><b>පිළියන්දල නිවසක වෛද්‍ය මධ්‍යස්ථානයක් වැටලීමෙන් ලක්ෂ 10ක මත්පෙති සමග විශ්‍රාමික වෛද්‍යවරයෙක් අත්අඩංගුවට</b></a> <code>04 December 2026</code></li>
-    <li><a href="News/2026-12-04/505039-dried-chillies-containing-aflatoxin-will-never-be-released-t.md"><b>ඇෆ්ලටොක්සීන් සහිත වියලි මිරිස් කිසිසේත් වෙළෙඳපොළට නිකුත් කරන්නේ නැහැ - අමාත්‍ය වසන්ත</b></a> <code>04 December 2026</code></li>
-    <li><a href="News/2026-12-04/505036-when-we-came-to-power-this-was-a-desert-island-the-entire-co.md"><b>අපි බලයට එනකොට මේක රිළා දූපතක්.. සම්පූර්ණයෙන්ම රටම රිළා දූපතක් - ඇමති ලාල්කාන්ත</b></a> <code>04 December 2026</code></li>
-    <li><a href="News/2026-12-04/505029-the-verdict-in-the-prageeth-ekneligoda-case-will-be-announce.md"><b>ප්‍රගීත් එක්නැළිගොඩ නඩුවේ තීන්දුව ප්‍රකාශ කිරීම ජනවාරි 08</b></a> <code>04 December 2026</code></li>
+    <li><a href="News/2026-12-04/505075-police-seek-public-assistance-in-locating-suspect-in-mirissa.md"><b>මිරිස්සේ මත්ද්‍රව්‍ය කිලෝ 333ක් අත්අඩංගුවට ගැනීමේ සිද්ධියට අදාළ සැකකරුවෙකු සොයා පොලිසිය මහජන සහාය පතයි</b></a> <code>04 December 2026</code></li>
+    <li><a href="News/2026-12-04/505063-supreme-court-rules-that-former-oic-in-borella-2024-violated.md"><b>බොරැල්ලේ 2024 හිටපු OIC මූලික අයිතිවාසිකම් උල්ලංඝනය කර ඇති බවට ශ්‍රේෂ්ඨාධිකරණයෙන් තීන්දුවක්</b></a> <code>04 December 2026</code></li>
+    <li><a href="News/2026-12-04/505062-74-year-old-woman-dies-in-beruwala-house-fire.md"><b>බේරුවල නිවසක ඇති වූ ගින්නකින් 74 හැවිරිදි කාන්තාවක් ජීවිතක්ෂයට</b></a> <code>04 December 2026</code></li>
+    <li><a href="News/2026-12-04/505057-risk-of-spread-of-sand-fly-borne-leishmaniasis-rises.md"><b>වැලි මැස්සන්ගෙන් බෝවන ලීෂ්මනියාසිස් රෝගය ව්‍යාප්ත වීමේ අවදානම ඉහළට</b></a> <code>04 December 2026</code></li>
     <li><a href="News/2026-12-04/505002-former-mp-buddhika-pathirana-remanded-until-the-18th.md"><b>හිටපු පා.ම. බුද්ධික පතිරණ ලබන 18 දක්වා රිමාන්ඩ්</b></a> <code>04 December 2026</code></li>
   </ul>
 </details>
