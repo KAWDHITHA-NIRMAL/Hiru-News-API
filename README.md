@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-12-03/504623-imf-approves-seventh-review-340-million-loan-tranche-for-sri.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796258980_1942578_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-04/504832-government-set-to-abolish-car-import-surcharge-by-the-end-of.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796347790_6375045_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>IMF හත්වැනි සමාලෝචනයට අනුමැතිය – ශ්‍රී ලංකාවට ඩොලර් මිලියන 340ක ණය වාරිකයක්</h2>
-<p><i>imf approves seventh review 340 million loan tranche for sri lanka</i></p>
+<h2>මෝටර් රථ ආනයන අධිභාරය මේ මස අගදී අහෝසි කිරීමට රජය සූදානම්</h2>
+<p><i>government set to abolish car import surcharge by the end of this month</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-03&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-04&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-03/504623-imf-approves-seventh-review-340-million-loan-tranche-for-sri.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-04/504832-government-set-to-abolish-car-import-surcharge-by-the-end-of.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-02/504617-heavy-rains-of-over-150-mm-expected-in-the-northern-province.md"><b>උතුරු පළාතට ඉදිරි පැය කිහිප‍යේ මි:මී:150 ට වැඩි තද වැසි</b></a> <code>02 December 2026</code></li>
-    <li><a href="News/2026-12-02/504615-world-bank-says-sri-lanka-will-become-an-aging-society-in-an.md"><b>තවත් වසර 4කින් ශ්‍රී ලංකාව 'වයස්ගත සමාජයක්' බවට පත්වන බව ලෝක බැංකුව කියයි</b></a> <code>02 December 2026</code></li>
-    <li><a href="News/2026-12-02/504613-informing-parents-about-new-education-reforms-ends-the-day-a.md"><b>නව අධ්‍යාපන ප්‍රතිසංස්කරණ ගැන මව්පියන් දැනුවත් කිරීම අනිද්දා අවසන්</b></a> <code>02 December 2026</code></li>
-    <li><a href="News/2026-12-02/504608-russian-drone-attacks-on-kiev-8-dead-german-embassy-damaged.md"><b>කියෙව් නගරයට රුසියානු ඩ්‍රෝන ප්‍රහාර: 8ක් මරුට: ජර්මානු තානාපති කාර්යාලයටත් හානි</b></a> <code>02 December 2026</code></li>
-    <li><a href="News/2026-12-02/504565-five-year-plan-to-reduce-traffic-congestion-in-colombo-in-3-.md"><b>කොළඹ රථවාහන තදබදය අවම කිරීමේ පස් අවුරුදු සැලැස්ම මාස 3කින්</b></a> <code>02 December 2026</code></li>
+    <li><a href="News/2026-12-04/504830-heavy-rains-of-around-100-mm-are-expected-at-some-places-in-.md"><b>නැගෙනහිර සහ ඌව පළාත්වලත් පොළොන්නරුව, හම්බන්තොට, මාතලේ සහ නුවරඑළිය දිස්ත්‍රික්කවල ඇතැම් ස්ථානවලට අද මි. මී. 100 ක පමණ තද වැසි</b></a> <code>04 December 2026</code></li>
+    <li><a href="News/2026-12-03/504825-even-if-wages-are-increased-by-one-rupee-it-will-affect-the-.md"><b>"රුපියලකින් පඩි වැඩි කළත් ඩොලර් සංචිතයට බලපානවා" - නි. ඇමති හේවගේ</b></a> <code>03 December 2026</code></li>
+    <li><a href="News/2026-12-03/504824-31-dead-20-injured-in-45-shootings-this-year.md"><b>මේ වසරේ වෙඩි තැබීම් 45කින් 31ක් මරුට: 20කට තුවාල</b></a> <code>03 December 2026</code></li>
+    <li><a href="News/2026-12-03/504820-the-spill-gates-of-the-yan-oya-reservoir-will-be-opened-furt.md"><b>යාන් ඔය ජලාශ‍යේ වාන් දොරටු තවදුරටත් විවෘත කෙරේ</b></a> <code>03 December 2026</code></li>
+    <li><a href="News/2026-12-03/504804-shooting-in-madampe-chilaw-one-injured.md"><b>හලාවත, මාදම්පේ වෙඩි තැබීමක්: අයෙකුට තුවාල</b></a> <code>03 December 2026</code></li>
   </ul>
 </details>
 
