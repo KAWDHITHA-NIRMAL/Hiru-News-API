@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-04/504832-government-set-to-abolish-car-import-surcharge-by-the-end-of.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796347790_6375045_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-04/505045-yaldevi-express-train-to-operate-daily-from-the-8th.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796390451_824012_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>මෝටර් රථ ආනයන අධිභාරය මේ මස අගදී අහෝසි කිරීමට රජය සූදානම්</h2>
-<p><i>government set to abolish car import surcharge by the end of this month</i></p>
+<h2>යාල්දේවී සීඝ්‍රගාමී දුම්රිය ලබන 08 වැනිදා සිට දිනපතා ධාවනයට</h2>
+<p><i>yaldevi express train to operate daily from the 8th</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-04&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-04/504832-government-set-to-abolish-car-import-surcharge-by-the-end-of.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-04/505045-yaldevi-express-train-to-operate-daily-from-the-8th.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-04/504830-heavy-rains-of-around-100-mm-are-expected-at-some-places-in-.md"><b>නැගෙනහිර සහ ඌව පළාත්වලත් පොළොන්නරුව, හම්බන්තොට, මාතලේ සහ නුවරඑළිය දිස්ත්‍රික්කවල ඇතැම් ස්ථානවලට අද මි. මී. 100 ක පමණ තද වැසි</b></a> <code>04 December 2026</code></li>
-    <li><a href="News/2026-12-03/504825-even-if-wages-are-increased-by-one-rupee-it-will-affect-the-.md"><b>"රුපියලකින් පඩි වැඩි කළත් ඩොලර් සංචිතයට බලපානවා" - නි. ඇමති හේවගේ</b></a> <code>03 December 2026</code></li>
-    <li><a href="News/2026-12-03/504824-31-dead-20-injured-in-45-shootings-this-year.md"><b>මේ වසරේ වෙඩි තැබීම් 45කින් 31ක් මරුට: 20කට තුවාල</b></a> <code>03 December 2026</code></li>
-    <li><a href="News/2026-12-03/504820-the-spill-gates-of-the-yan-oya-reservoir-will-be-opened-furt.md"><b>යාන් ඔය ජලාශ‍යේ වාන් දොරටු තවදුරටත් විවෘත කෙරේ</b></a> <code>03 December 2026</code></li>
-    <li><a href="News/2026-12-03/504804-shooting-in-madampe-chilaw-one-injured.md"><b>හලාවත, මාදම්පේ වෙඩි තැබීමක්: අයෙකුට තුවාල</b></a> <code>03 December 2026</code></li>
+    <li><a href="News/2026-12-04/505041-a-retired-doctor-was-arrested-with-1-million-rupees-worth-of.md"><b>පිළියන්දල නිවසක වෛද්‍ය මධ්‍යස්ථානයක් වැටලීමෙන් ලක්ෂ 10ක මත්පෙති සමග විශ්‍රාමික වෛද්‍යවරයෙක් අත්අඩංගුවට</b></a> <code>04 December 2026</code></li>
+    <li><a href="News/2026-12-04/505039-dried-chillies-containing-aflatoxin-will-never-be-released-t.md"><b>ඇෆ්ලටොක්සීන් සහිත වියලි මිරිස් කිසිසේත් වෙළෙඳපොළට නිකුත් කරන්නේ නැහැ - අමාත්‍ය වසන්ත</b></a> <code>04 December 2026</code></li>
+    <li><a href="News/2026-12-04/505036-when-we-came-to-power-this-was-a-desert-island-the-entire-co.md"><b>අපි බලයට එනකොට මේක රිළා දූපතක්.. සම්පූර්ණයෙන්ම රටම රිළා දූපතක් - ඇමති ලාල්කාන්ත</b></a> <code>04 December 2026</code></li>
+    <li><a href="News/2026-12-04/505029-the-verdict-in-the-prageeth-ekneligoda-case-will-be-announce.md"><b>ප්‍රගීත් එක්නැළිගොඩ නඩුවේ තීන්දුව ප්‍රකාශ කිරීම ජනවාරි 08</b></a> <code>04 December 2026</code></li>
+    <li><a href="News/2026-12-04/505002-former-mp-buddhika-pathirana-remanded-until-the-18th.md"><b>හිටපු පා.ම. බුද්ධික පතිරණ ලබන 18 දක්වා රිමාන්ඩ්</b></a> <code>04 December 2026</code></li>
   </ul>
 </details>
 
