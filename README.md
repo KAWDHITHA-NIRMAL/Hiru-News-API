@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-12-05/505224-steps-taken-to-expand-job-opportunities-for-sri-lankans-in-j.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796470871_2792571_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-06/505278-the-great-lakes-were-built-by-the-people-together-not-by-com.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796498834_6543983_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ශ්‍රී ලාංකිකයින්ට ජපානයේ රැකියා අවස්ථා පුළුල් කිරීමට පියවර</h2>
-<p><i>steps taken to expand job opportunities for sri lankans in japan</i></p>
+<h2>"මහා වැව් අමුණු හැදුවේ ජනතාව එකතුවෙලා මිසක් රටින් ආපු සමාගම් නෙමෙයි" - ඇමති සමන්ත</h2>
+<p><i>the great lakes were built by the people together not by companies from outside the country minister samantha</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-05&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-06&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-05/505224-steps-taken-to-expand-job-opportunities-for-sri-lankans-in-j.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-06/505278-the-great-lakes-were-built-by-the-people-together-not-by-com.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,10 +43,10 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-05/505221-there-is-now-a-shortage-of-heroin-and-the-price-has-also-inc.md"><b>දැන් හෙරොයින් හිඟයි.. මිලත් ඉහළ ගිහින්.. - අමාත්‍ය ආනන්ද විජේපාල</b></a> <code>05 December 2026</code></li>
-    <li><a href="News/2026-12-05/505218-the-new-mps-still-dont-have-a-vehicle-but-they-gave-vehicles.md"><b>"අලුත් මන්ත්‍රීවරුන්ට තවම වාහනයක් නෑ.. එහෙම තියෙද්දි වනජීවියට වාහන දුන්නා" - නි. ඇමති ටී. බී. සරත්</b></a> <code>05 December 2026</code></li>
-    <li><a href="News/2026-12-05/505217-the-money-saved-from-international-aid-is-not-being-distribu.md"><b>ජාත්‍යන්තර උදව් අරන් ඉතුරු කරපු සල්ලි රාජ්‍ය සේවයට බෙදන්නේ නෑ.. නෑමයි - මාලිමා මන්ත්‍රී ලාල්</b></a> <code>05 December 2026</code></li>
-    <li><a href="News/2026-12-05/505214-police-arrest-dippitigoda-lahirus-cousin-for-drug-smuggling-.md"><b>කැළණිය කුඩු බංකරේට දිප්පිටිගොඩ ලහිරුගේ ඥාති සොහොයුරෙක් පොලිසියෙන් අල්ලයි</b></a> <code>05 December 2026</code></li>
+    <li><a href="News/2026-12-05/505263-sri-lanka-cricket-bill-passed-in-parliament.md"><b>ශ්‍රී ලංකා ක්‍රිකට් පනත් කෙටුම්පත පාර්ලිමේන්තුවේදී සම්මත වෙයි</b></a> <code>05 December 2026</code></li>
+    <li><a href="News/2026-12-05/505257-two-suspects-including-the-shooter-in-the-matara-eliyakanda-.md"><b>මාතර එළියකන්ද ඝාතනයේ වෙඩික්කරු ඇතුළු සැකකරුවන් දෙදෙනෙක් අත්අඩංගුවට</b></a> <code>05 December 2026</code></li>
+    <li><a href="News/2026-12-05/505255-sri-lankas-fairs-are-being-given-over-to-indoor-sports-sport.md"><b>ලංකාවේ සතිපොළවල් ගෘහස්ථ ක්‍රීඩාවලට දෙනවා : ක්‍රීඩා නි. අ. සුගත් තිලකරත්න</b></a> <code>05 December 2026</code></li>
+    <li><a href="News/2026-12-05/505254-the-election-commission-has-been-informed-that-a-parliamenta.md"><b>අර්ච්චුනාගේ ඉල්ලා අස්වීමෙන් පාර්ලිමේන්තු මන්ත්‍රී ධුරයක් පුරප්පාඩු වූ බව මැතිවරණ කොමිසමට දන්වයි</b></a> <code>05 December 2026</code></li>
     <li><a href="News/2026-12-05/505206-member-of-parliament-archuna-resigns-from-his-position.md"><b>පාර්ලිමේන්තු මන්ත්‍රී අර්ච්චුනා මන්ත්‍රී ධුරයෙන් ඉල්ලා අස්වෙයි</b></a> <code>05 December 2026</code></li>
   </ul>
 </details>
