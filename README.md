@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-12-04/505085-if-you-think-the-country-is-going-on-the-wrong-path-do-not-l.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796406758_216545_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-05/505113-cricket-bill-presented-to-parliament-to-be-debated-today.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796439503_9300056_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>රට වැරදි මාර්ගයක යනවා යැයි ඔබ හිතනවා නම් රට හැරදා යන්නේ නැතිව අපේ රට තුළම සිටිමින් රට නිවැරදි මාර්ගයට ගන්න දායක වන්න- වැඩබලන අගවිනිසුරු යසන්ත කෝදාගොඩ</h2>
-<p><i>if you think the country is going on the wrong path do not leave the country stay within our country and contribute to taking the country on the right path acting chief justice yasantha kodagoda</i></p>
+<h2>පාර්ලිමේන්තුවට ඉදිරිපත් කළ ක්‍රිකට් පනත් කෙටුම්පත අද විවාදයට</h2>
+<p><i>cricket bill presented to parliament to be debated today</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-04&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-05&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-04/505085-if-you-think-the-country-is-going-on-the-wrong-path-do-not-l.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-05/505113-cricket-bill-presented-to-parliament-to-be-debated-today.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-04/505075-police-seek-public-assistance-in-locating-suspect-in-mirissa.md"><b>මිරිස්සේ මත්ද්‍රව්‍ය කිලෝ 333ක් අත්අඩංගුවට ගැනීමේ සිද්ධියට අදාළ සැකකරුවෙකු සොයා පොලිසිය මහජන සහාය පතයි</b></a> <code>04 December 2026</code></li>
-    <li><a href="News/2026-12-04/505063-supreme-court-rules-that-former-oic-in-borella-2024-violated.md"><b>බොරැල්ලේ 2024 හිටපු OIC මූලික අයිතිවාසිකම් උල්ලංඝනය කර ඇති බවට ශ්‍රේෂ්ඨාධිකරණයෙන් තීන්දුවක්</b></a> <code>04 December 2026</code></li>
-    <li><a href="News/2026-12-04/505062-74-year-old-woman-dies-in-beruwala-house-fire.md"><b>බේරුවල නිවසක ඇති වූ ගින්නකින් 74 හැවිරිදි කාන්තාවක් ජීවිතක්ෂයට</b></a> <code>04 December 2026</code></li>
-    <li><a href="News/2026-12-04/505057-risk-of-spread-of-sand-fly-borne-leishmaniasis-rises.md"><b>වැලි මැස්සන්ගෙන් බෝවන ලීෂ්මනියාසිස් රෝගය ව්‍යාප්ත වීමේ අවදානම ඉහළට</b></a> <code>04 December 2026</code></li>
-    <li><a href="News/2026-12-04/505002-former-mp-buddhika-pathirana-remanded-until-the-18th.md"><b>හිටපු පා.ම. බුද්ධික පතිරණ ලබන 18 දක්වා රිමාන්ඩ්</b></a> <code>04 December 2026</code></li>
+    <li><a href="News/2026-12-05/505103-eastern-central-uva-doctors-strike-ends-at-8-am-further-deci.md"><b>නැගෙනහිර, මධ්‍යම, ඌව වෛද්‍ය වර්ජනය උදෑසන 08 ට අවසන් - ඉදිරි තීරණ සති අන්තයේ</b></a> <code>05 December 2026</code></li>
+    <li><a href="News/2026-12-05/505099-rockfall-completely-blocks-kandy-mahiyanganaya-main-road.md"><b>ගල් පෙරළීමකින් මහනුවර – මහියංගනය ප්‍රධාන මාර්ගය සම්පූර්ණයෙන් අවහිර වෙයි</b></a> <code>05 December 2026</code></li>
+    <li><a href="News/2026-12-05/505098-suspect-arrested-with-169-kilograms-of-drugs-hidden-undergro.md"><b>කැලණියේ නිවසක භූගතව සඟවා තිබූ මත්ද්‍රව්‍ය කිලෝග්‍රෑම් 169ක් සමඟ සැකකරුවෙකු කොටු වෙයි</b></a> <code>05 December 2026</code></li>
+    <li><a href="News/2026-12-05/505090-further-rains-in-several-provinces-due-to-the-influence-of-a.md"><b>අඩු පීඩන කලාපයක බලපෑමෙන් පළාත් කිහිපයකට තවදුරටත් වැසි : ප්‍රදේශ කිහිපයකට මිලිමීටර් සියය ඉක්මවූ තද වැසි</b></a> <code>05 December 2026</code></li>
+    <li><a href="News/2026-12-04/504859-the-wedding-of-the-ninth-couple-of-hiru-mangalam-is-today.md"><b>"හිරු මංගලම්" නවවැනි යුවලගේ විවාහ උත්සවය අදයි</b></a> <code>04 December 2026</code></li>
   </ul>
 </details>
 
