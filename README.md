@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-05/505113-cricket-bill-presented-to-parliament-to-be-debated-today.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796439503_9300056_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-05/505224-steps-taken-to-expand-job-opportunities-for-sri-lankans-in-j.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796470871_2792571_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>පාර්ලිමේන්තුවට ඉදිරිපත් කළ ක්‍රිකට් පනත් කෙටුම්පත අද විවාදයට</h2>
-<p><i>cricket bill presented to parliament to be debated today</i></p>
+<h2>ශ්‍රී ලාංකිකයින්ට ජපානයේ රැකියා අවස්ථා පුළුල් කිරීමට පියවර</h2>
+<p><i>steps taken to expand job opportunities for sri lankans in japan</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-05&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-05/505113-cricket-bill-presented-to-parliament-to-be-debated-today.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-05/505224-steps-taken-to-expand-job-opportunities-for-sri-lankans-in-j.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-05/505103-eastern-central-uva-doctors-strike-ends-at-8-am-further-deci.md"><b>නැගෙනහිර, මධ්‍යම, ඌව වෛද්‍ය වර්ජනය උදෑසන 08 ට අවසන් - ඉදිරි තීරණ සති අන්තයේ</b></a> <code>05 December 2026</code></li>
-    <li><a href="News/2026-12-05/505099-rockfall-completely-blocks-kandy-mahiyanganaya-main-road.md"><b>ගල් පෙරළීමකින් මහනුවර – මහියංගනය ප්‍රධාන මාර්ගය සම්පූර්ණයෙන් අවහිර වෙයි</b></a> <code>05 December 2026</code></li>
-    <li><a href="News/2026-12-05/505098-suspect-arrested-with-169-kilograms-of-drugs-hidden-undergro.md"><b>කැලණියේ නිවසක භූගතව සඟවා තිබූ මත්ද්‍රව්‍ය කිලෝග්‍රෑම් 169ක් සමඟ සැකකරුවෙකු කොටු වෙයි</b></a> <code>05 December 2026</code></li>
-    <li><a href="News/2026-12-05/505090-further-rains-in-several-provinces-due-to-the-influence-of-a.md"><b>අඩු පීඩන කලාපයක බලපෑමෙන් පළාත් කිහිපයකට තවදුරටත් වැසි : ප්‍රදේශ කිහිපයකට මිලිමීටර් සියය ඉක්මවූ තද වැසි</b></a> <code>05 December 2026</code></li>
-    <li><a href="News/2026-12-04/504859-the-wedding-of-the-ninth-couple-of-hiru-mangalam-is-today.md"><b>"හිරු මංගලම්" නවවැනි යුවලගේ විවාහ උත්සවය අදයි</b></a> <code>04 December 2026</code></li>
+    <li><a href="News/2026-12-05/505221-there-is-now-a-shortage-of-heroin-and-the-price-has-also-inc.md"><b>දැන් හෙරොයින් හිඟයි.. මිලත් ඉහළ ගිහින්.. - අමාත්‍ය ආනන්ද විජේපාල</b></a> <code>05 December 2026</code></li>
+    <li><a href="News/2026-12-05/505218-the-new-mps-still-dont-have-a-vehicle-but-they-gave-vehicles.md"><b>"අලුත් මන්ත්‍රීවරුන්ට තවම වාහනයක් නෑ.. එහෙම තියෙද්දි වනජීවියට වාහන දුන්නා" - නි. ඇමති ටී. බී. සරත්</b></a> <code>05 December 2026</code></li>
+    <li><a href="News/2026-12-05/505217-the-money-saved-from-international-aid-is-not-being-distribu.md"><b>ජාත්‍යන්තර උදව් අරන් ඉතුරු කරපු සල්ලි රාජ්‍ය සේවයට බෙදන්නේ නෑ.. නෑමයි - මාලිමා මන්ත්‍රී ලාල්</b></a> <code>05 December 2026</code></li>
+    <li><a href="News/2026-12-05/505214-police-arrest-dippitigoda-lahirus-cousin-for-drug-smuggling-.md"><b>කැළණිය කුඩු බංකරේට දිප්පිටිගොඩ ලහිරුගේ ඥාති සොහොයුරෙක් පොලිසියෙන් අල්ලයි</b></a> <code>05 December 2026</code></li>
+    <li><a href="News/2026-12-05/505206-member-of-parliament-archuna-resigns-from-his-position.md"><b>පාර්ලිමේන්තු මන්ත්‍රී අර්ච්චුනා මන්ත්‍රී ධුරයෙන් ඉල්ලා අස්වෙයි</b></a> <code>05 December 2026</code></li>
   </ul>
 </details>
 
