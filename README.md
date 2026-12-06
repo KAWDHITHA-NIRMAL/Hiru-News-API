@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-06/505278-the-great-lakes-were-built-by-the-people-together-not-by-com.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796498834_6543983_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-06/505364-deputy-minister-janitha-ruwans-name-is-found-in-the-village-.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796547160_6257318_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>"මහා වැව් අමුණු හැදුවේ ජනතාව එකතුවෙලා මිසක් රටින් ආපු සමාගම් නෙමෙයි" - ඇමති සමන්ත</h2>
-<p><i>the great lakes were built by the people together not by companies from outside the country minister samantha</i></p>
+<h2>නි. ඇමති ජනිත රුවන්ගේ නම ගමේ පොල්පිතිවල - සැකකරුවන් සොයා පොලිස් පරීක්ෂණ</h2>
+<p><i>deputy minister janitha ruwans name is found in the village of polpithiwala police investigation into the suspects</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-06&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-06/505278-the-great-lakes-were-built-by-the-people-together-not-by-com.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-06/505364-deputy-minister-janitha-ruwans-name-is-found-in-the-village-.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-05/505263-sri-lanka-cricket-bill-passed-in-parliament.md"><b>ශ්‍රී ලංකා ක්‍රිකට් පනත් කෙටුම්පත පාර්ලිමේන්තුවේදී සම්මත වෙයි</b></a> <code>05 December 2026</code></li>
-    <li><a href="News/2026-12-05/505257-two-suspects-including-the-shooter-in-the-matara-eliyakanda-.md"><b>මාතර එළියකන්ද ඝාතනයේ වෙඩික්කරු ඇතුළු සැකකරුවන් දෙදෙනෙක් අත්අඩංගුවට</b></a> <code>05 December 2026</code></li>
-    <li><a href="News/2026-12-05/505255-sri-lankas-fairs-are-being-given-over-to-indoor-sports-sport.md"><b>ලංකාවේ සතිපොළවල් ගෘහස්ථ ක්‍රීඩාවලට දෙනවා : ක්‍රීඩා නි. අ. සුගත් තිලකරත්න</b></a> <code>05 December 2026</code></li>
-    <li><a href="News/2026-12-05/505254-the-election-commission-has-been-informed-that-a-parliamenta.md"><b>අර්ච්චුනාගේ ඉල්ලා අස්වීමෙන් පාර්ලිමේන්තු මන්ත්‍රී ධුරයක් පුරප්පාඩු වූ බව මැතිවරණ කොමිසමට දන්වයි</b></a> <code>05 December 2026</code></li>
-    <li><a href="News/2026-12-05/505206-member-of-parliament-archuna-resigns-from-his-position.md"><b>පාර්ලිමේන්තු මන්ත්‍රී අර්ච්චුනා මන්ත්‍රී ධුරයෙන් ඉල්ලා අස්වෙයි</b></a> <code>05 December 2026</code></li>
+    <li><a href="News/2026-12-06/505363-minister-nalindas-plan-to-improve-primary-health-care-at-hom.md"><b>ලෙඩේ හොයන්න නර්ස් ගෙදරටම ප්‍රාථමික සෞඛ්‍ය නංවන්න ඇමති නලින්දගෙ සැලැස්ම</b></a> <code>06 December 2026</code></li>
+    <li><a href="News/2026-12-06/505362-petrol-bomb-attack-on-mahara-prison-guards-house.md"><b>මහර බන්ධනාගාර නියාමකවරයෙකුගේ නිවසට පෙට්‍රල් බෝම්බ ප්‍රහාරයක්</b></a> <code>06 December 2026</code></li>
+    <li><a href="News/2026-12-06/505358-severe-lightning-warning-issued-for-10-districts.md"><b>දිස්ත්‍රික්ක 10කට ප්‍රබල අකුණු පිළිබඳ අවවාදාත්මක නිවේදනයක්</b></a> <code>06 December 2026</code></li>
+    <li><a href="News/2026-12-06/505352-a-chinese-national-was-arrested-in-katunayake-with-a-consign.md"><b>චීන ආහාර ඇසුරුම් තුළ සඟවා රැගෙන ආ ලක්ෂ 30කට අධික විදේශීය දුම්වැටි තොගයක් සමඟ චීන ජාතිකයෙක් කටුනායකදී අත්අඩංගුවට</b></a> <code>06 December 2026</code></li>
+    <li><a href="News/2026-12-06/505299-anojan-who-was-released-from-death-row-in-saudi-arabia-arriv.md"><b>සෞදියේ මරණ දඬුවමින් නිදහස් වූ අනෝජන් දිවයිනට පැමිණෙයි</b></a> <code>06 December 2026</code></li>
   </ul>
 </details>
 
