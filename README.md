@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-06/505455-four-killed-including-hamas-military-chief-in-israeli-airstr.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796578214_9881662_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-06/505459-in-another-year-or-two-we-wont-even-be-able-to-find-the-prob.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796581494_8762623_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ඊශ්‍රායල ගුවන් ප්‍රහාරයකින් හමාස් සංවිධානයේ හමුදා ප්‍රධානියා ඇතුළු සිව්දෙනෙක් මරුට</h2>
-<p><i>four killed including hamas military chief in israeli airstrike</i></p>
+<h2>තව අවුරුද්දක් දෙකක් යනකොට මේ රටේ ප්‍රශ්න හොයාගන්නවත් නෑ - මාලිමා මන්ත්‍රී නන්දන</h2>
+<p><i>in another year or two we wont even be able to find the problems in this country malima mp nandana</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-06&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-06/505455-four-killed-including-hamas-military-chief-in-israeli-airstr.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-06/505459-in-another-year-or-two-we-wont-even-be-able-to-find-the-prob.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,10 +43,10 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-06/505458-we-need-to-put-on-shows-otherwise-people-will-think-the-gove.md"><b>"සංදර්ශනත් දාන්න ඕනි නැත්නම් මිනිස්සු හිතනවා ආණ්ඩුව වැඩක් නෑ කියලා" - ඇමති සුසිල්</b></a> <code>06 December 2026</code></li>
+    <li><a href="News/2026-12-06/505457-will-the-salaries-and-allowances-taken-by-archuna-be-paid-ba.md"><b>අර්චුනා ගත් මන්ත්‍රී වැටුප් සහ දීමනා යළි ගෙවන්න වෙයිද? – හිටපු මැකෝ කියන කථාව</b></a> <code>06 December 2026</code></li>
+    <li><a href="News/2026-12-06/505455-four-killed-including-hamas-military-chief-in-israeli-airstr.md"><b>ඊශ්‍රායල ගුවන් ප්‍රහාරයකින් හමාස් සංවිධානයේ හමුදා ප්‍රධානියා ඇතුළු සිව්දෙනෙක් මරුට</b></a> <code>06 December 2026</code></li>
     <li><a href="News/2026-12-06/505450-chicago-med-actress-marlin-barrett-passes-away.md"><b>Chicago Med ජනප්‍රිය ටෙලි නාට්‍යයේ නිළි මාලින් බැරට් දිවි ගමනට සමුදෙයි</b></a> <code>06 December 2026</code></li>
-    <li><a href="News/2026-12-06/505446-if-president-anura-dissanayake-had-been-there-rizana-would-s.md"><b>“අනුර දිසානායක ජනාධිපති එදා හිටියානම් අද රිසානාත් ජීවතුන් අතර” – මාලිමා මන්ත්‍රීනි හිරුණි විජේසිංහ</b></a> <code>06 December 2026</code></li>
-    <li><a href="News/2026-12-06/505439-heavy-rains-cause-41-major-reservoirs-across-the-country-to-.md"><b>මහ වැස්සට රටපුරා ප්‍රධාන ජලාශ 41ක් වාන් දමයි</b></a> <code>06 December 2026</code></li>
-    <li><a href="News/2026-12-06/505431-we-are-still-a-weak-government-we-have-challenges-nalin-hewa.md"><b>අපි තාම ලපටි ආණ්ඩුවක්.. අපිට අභියෝග තියෙනවා – නලින් හේවගේ</b></a> <code>06 December 2026</code></li>
     <li><a href="News/2026-12-06/505400-red-alert-issued-for-landslides-in-mathurata-nildandahinna-a.md"><b>නුවරඑළියේ මතුරට, නිල්දණ්ඩාහින්න සහ වලපනේ ප්‍රදේශවලට නායයෑමේ රතු නිවේදන - ජනතාවට ඉවත් වන්නැයි දැනුම්දීමක්</b></a> <code>06 December 2026</code></li>
   </ul>
 </details>
