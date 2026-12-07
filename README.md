@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-12-06/505459-in-another-year-or-two-we-wont-even-be-able-to-find-the-prob.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796581494_8762623_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-07/505493-4-spill-gates-of-nachchaduwa-reservoir-opened-by-2-feet-each.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796614321_3382877_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>තව අවුරුද්දක් දෙකක් යනකොට මේ රටේ ප්‍රශ්න හොයාගන්නවත් නෑ - මාලිමා මන්ත්‍රී නන්දන</h2>
-<p><i>in another year or two we wont even be able to find the problems in this country malima mp nandana</i></p>
+<h2>නාච්චදූව ජලාශයේ වාන් දොරටු 4ක් අඩි 2 බැගින් විවෘත කෙරේ</h2>
+<p><i>4 spill gates of nachchaduwa reservoir opened by 2 feet each</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-06&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-07&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-06/505459-in-another-year-or-two-we-wont-even-be-able-to-find-the-prob.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-07/505493-4-spill-gates-of-nachchaduwa-reservoir-opened-by-2-feet-each.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-06/505458-we-need-to-put-on-shows-otherwise-people-will-think-the-gove.md"><b>"සංදර්ශනත් දාන්න ඕනි නැත්නම් මිනිස්සු හිතනවා ආණ්ඩුව වැඩක් නෑ කියලා" - ඇමති සුසිල්</b></a> <code>06 December 2026</code></li>
-    <li><a href="News/2026-12-06/505457-will-the-salaries-and-allowances-taken-by-archuna-be-paid-ba.md"><b>අර්චුනා ගත් මන්ත්‍රී වැටුප් සහ දීමනා යළි ගෙවන්න වෙයිද? – හිටපු මැකෝ කියන කථාව</b></a> <code>06 December 2026</code></li>
-    <li><a href="News/2026-12-06/505455-four-killed-including-hamas-military-chief-in-israeli-airstr.md"><b>ඊශ්‍රායල ගුවන් ප්‍රහාරයකින් හමාස් සංවිධානයේ හමුදා ප්‍රධානියා ඇතුළු සිව්දෙනෙක් මරුට</b></a> <code>06 December 2026</code></li>
-    <li><a href="News/2026-12-06/505450-chicago-med-actress-marlin-barrett-passes-away.md"><b>Chicago Med ජනප්‍රිය ටෙලි නාට්‍යයේ නිළි මාලින් බැරට් දිවි ගමනට සමුදෙයි</b></a> <code>06 December 2026</code></li>
-    <li><a href="News/2026-12-06/505400-red-alert-issued-for-landslides-in-mathurata-nildandahinna-a.md"><b>නුවරඑළියේ මතුරට, නිල්දණ්ඩාහින්න සහ වලපනේ ප්‍රදේශවලට නායයෑමේ රතු නිවේදන - ජනතාවට ඉවත් වන්නැයි දැනුම්දීමක්</b></a> <code>06 December 2026</code></li>
+    <li><a href="News/2026-12-07/505492-ordinary-level-examination-begins-tomorrow-special-police-se.md"><b>සාමාන්‍ය පෙළ විභාගය හෙට ඇරඹෙයි – දිවයින පුරා විශේෂ පොලිස් ආරක්ෂාවක්</b></a> <code>07 December 2026</code></li>
+    <li><a href="News/2026-12-07/505487-two-spill-gates-of-kala-wewa-remain-open-by-12-feet-each.md"><b>කලා වැවේ වාන් දොරටු දෙකක් තවදුරටත් අඩි 12 බැගින් විවෘතයි</b></a> <code>07 December 2026</code></li>
+    <li><a href="News/2026-12-07/505484-bank-credit-growth-to-the-private-sector-continues-to-declin.md"><b>පෞද්ගලික අංශයට ලබාදෙන බැංකු ණය වර්ධනය අඛණ්ඩව පහළට – ණය පොලී අනුපාතත් ඉහළට</b></a> <code>07 December 2026</code></li>
+    <li><a href="News/2026-12-07/505482-ministry-launches-new-program-to-resolve-problems-in-the-liv.md"><b>පශු සම්පත් කර්මාන්තයේ ගැටලු විසඳීමට අමාත්‍යාංශයෙන් නව වැඩපිළිවෙලක්</b></a> <code>07 December 2026</code></li>
+    <li><a href="News/2026-12-07/505461-a-portion-of-the-historic-dighavapi-maha-seya-which-was-unde.md"><b>ප්‍රතිසංස්කරණය කරමින් තිබූ ඓතිහාසික දීඝවාපී මහා සෑයේ කොටසක් කඩා වැටෙයි</b></a> <code>07 December 2026</code></li>
   </ul>
 </details>
 
