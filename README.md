@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-07/505493-4-spill-gates-of-nachchaduwa-reservoir-opened-by-2-feet-each.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796614321_3382877_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-07/505681-the-spill-gates-of-the-yan-oya-reservoir-will-be-opened-furt.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796659812_792893_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>නාච්චදූව ජලාශයේ වාන් දොරටු 4ක් අඩි 2 බැගින් විවෘත කෙරේ</h2>
-<p><i>4 spill gates of nachchaduwa reservoir opened by 2 feet each</i></p>
+<h2>යාන් ඔය ජලාශයේ වාන් දොරටු තවදුරටත් විවෘත කෙරේ</h2>
+<p><i>the spill gates of the yan oya reservoir will be opened further</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-07&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-07/505493-4-spill-gates-of-nachchaduwa-reservoir-opened-by-2-feet-each.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-07/505681-the-spill-gates-of-the-yan-oya-reservoir-will-be-opened-furt.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-07/505492-ordinary-level-examination-begins-tomorrow-special-police-se.md"><b>සාමාන්‍ය පෙළ විභාගය හෙට ඇරඹෙයි – දිවයින පුරා විශේෂ පොලිස් ආරක්ෂාවක්</b></a> <code>07 December 2026</code></li>
-    <li><a href="News/2026-12-07/505487-two-spill-gates-of-kala-wewa-remain-open-by-12-feet-each.md"><b>කලා වැවේ වාන් දොරටු දෙකක් තවදුරටත් අඩි 12 බැගින් විවෘතයි</b></a> <code>07 December 2026</code></li>
-    <li><a href="News/2026-12-07/505484-bank-credit-growth-to-the-private-sector-continues-to-declin.md"><b>පෞද්ගලික අංශයට ලබාදෙන බැංකු ණය වර්ධනය අඛණ්ඩව පහළට – ණය පොලී අනුපාතත් ඉහළට</b></a> <code>07 December 2026</code></li>
-    <li><a href="News/2026-12-07/505482-ministry-launches-new-program-to-resolve-problems-in-the-liv.md"><b>පශු සම්පත් කර්මාන්තයේ ගැටලු විසඳීමට අමාත්‍යාංශයෙන් නව වැඩපිළිවෙලක්</b></a> <code>07 December 2026</code></li>
-    <li><a href="News/2026-12-07/505461-a-portion-of-the-historic-dighavapi-maha-seya-which-was-unde.md"><b>ප්‍රතිසංස්කරණය කරමින් තිබූ ඓතිහාසික දීඝවාපී මහා සෑයේ කොටසක් කඩා වැටෙයි</b></a> <code>07 December 2026</code></li>
+    <li><a href="News/2026-12-07/505677-search-operations-resume-for-missing-flight-mh370-12-years-a.md"><b>වසර 12කට පෙර අතුරුදන් වූ MH370 ගුවන් යානය සොයා යළි මෙහෙයුම් අරඹයි</b></a> <code>07 December 2026</code></li>
+    <li><a href="News/2026-12-07/505672-a-new-examination-center-in-manampitiya-for-dimbulagala-stud.md"><b>සාමාන්‍ය පෙළ විභාගයට පෙනී සිටින දිඹුලාගල සිසුන් සඳහා මනම්පිටියේ නව විභාග මධ්‍යස්ථානයක්</b></a> <code>07 December 2026</code></li>
+    <li><a href="News/2026-12-07/505671-flood-warning-issued-for-areas-along-deduru-oya-for-the-next.md"><b>දැදුරු ඔය ආශ්‍රිත ප්‍රදේශවලට ඉදිරි පැය 48 ගැන ගංවතුර අනතුරු ඇඟවීමක්</b></a> <code>07 December 2026</code></li>
+    <li><a href="News/2026-12-07/505669-the-expenditure-heads-of-the-public-administration-and-labor.md"><b>රාජ්‍ය පරිපාලන සහ කම්කරු අමාත්‍යාංශවල වැය ශීර්ෂ ඡන්ද විමසීමකින් තොරව සම්මත වෙයි</b></a> <code>07 December 2026</code></li>
+    <li><a href="News/2026-12-07/505554-low-pressure-area-develops-into-a-depression-red-advisory-is.md"><b>අඩු පීඩන කලාපය පීඩන අවපාතයක් දක්වා වර්ධනය වෙයි - දකුණු මුහුදේ ධීවර කටයුතුවලින් වළකින ලෙස රතු නිවේදනයක්</b></a> <code>07 December 2026</code></li>
   </ul>
 </details>
 
