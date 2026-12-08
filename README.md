@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-08/505771-investigations-into-the-corruption-case-against-former-srila.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796706496_5287799_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-08/505935-srilankan-airlines-employees-call-off-planned-strike.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796748253_1305916_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ශ්‍රීලංකන් හිටපු සභාපති නිශාන්ත වික්‍රමසිංහට එරෙහි දූෂණ නඩුවේ විමර්ශන අවසන් – අධිචෝදනා ගොනු කිරීමට සූදානම්</h2>
-<p><i>investigations into the corruption case against former srilankan chairman nishantha wickramasinghe have been completed indictments are ready to be filed</i></p>
+<h2>ශ්‍රීලන්කන් ගුවන් සේවකයින් සැළසුම් කළ වර්ජනය අත්හිටුවයි</h2>
+<p><i>srilankan airlines employees call off planned strike</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-08&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-08/505771-investigations-into-the-corruption-case-against-former-srila.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-08/505935-srilankan-airlines-employees-call-off-planned-strike.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-08/505769-the-case-filed-by-the-bribery-commission-against-rakhitha-ch.md"><b>රඛිත, චරිත් ඇතුළු තිදෙනාට එරෙහිව අල්ලස් කොමිසම ගොනු කළ නඩුව මාර්තු 09 යළි කැඳවයි</b></a> <code>08 December 2026</code></li>
-    <li><a href="News/2026-12-08/505756-maussakelle-and-castlereagh-reservoirs-near-overflow-level.md"><b>මාවුස්සාකැලේ සහ කාසල්රී ජලාශ පිටාර මට්ටමට ආසන්න වෙයි</b></a> <code>08 December 2026</code></li>
-    <li><a href="News/2026-12-08/505735-walallawita-pradeshiya-sabha-budget-which-is-in-power-with-t.md"><b>මාලිමාවට බලය හිමි වලල්ලාවිට ප්‍රාදේශීය සභාවේ අයවැය පරාජයට</b></a> <code>08 December 2026</code></li>
-    <li><a href="News/2026-12-08/505734-large-scale-drinking-water-bottling-factory-raided-for-using.md"><b>ව්‍යාජ SLS සහතික යෙදූ මහා පරිමාණ පානීය ජල බෝතල් කර්මාන්තශාලාවක් වටලයි</b></a> <code>08 December 2026</code></li>
-    <li><a href="News/2026-12-08/505714-government-doctors-in-the-western-sabaragamuwa-and-southern-.md"><b>බස්නාහිර, සබරගමුව සහ දකුණු පළාත්වල රජයේ වෛද්‍යවරු අද පැය 24ක වැඩ වර්ජනයක</b></a> <code>08 December 2026</code></li>
+    <li><a href="News/2026-12-08/505933-dewahuwa-reservoir-overflows-kekirawa-galewela-road-submerge.md"><b>දේවහුව ජලාශය වාන් දමයි: කැකිරාව - ගලේවෙල මාර්ගය ජලයෙන් යට වෙලා</b></a> <code>08 December 2026</code></li>
+    <li><a href="News/2026-12-08/505931-us15-million-grant-from-the-united-states-to-strengthen-sri-.md"><b>ශ්‍රී ලංකාවේ ඩිජිටල් පරිවර්තන ගමන ශක්තිමත් කිරීම සඳහා අමෙරිකා එක්සත් ජනපදයෙන් අමෙරිකානු ඩොලර් මිලියන 15ක ප්‍රදානයක්</b></a> <code>08 December 2026</code></li>
+    <li><a href="News/2026-12-08/505928-christmas-celebrations-officially-begin-at-the-vatican.md"><b>වතිකානයේ නත්තල් සැමරුම් නිල වශයෙන් ඇරඹෙයි</b></a> <code>08 December 2026</code></li>
+    <li><a href="News/2026-12-08/505926-ududumbara-receives-the-highest-rainfall-in-the-past-24-hour.md"><b>ගෙවුණු පැය 24 වැඩිම වර්ෂාපතනය උඩුදුම්බරට - මි.මී. 212.4ක දැවැන්ත වැස්සක්</b></a> <code>08 December 2026</code></li>
+    <li><a href="News/2026-12-08/505899-the-ordinary-level-examination-scheduled-for-tomorrow-and-th.md"><b>අයහපත් කාලගුණික තත්ත්වය හේතුවෙන් හෙට සහ අනිද්දා පැවැත්වීමට නියමිත සාමාන්‍ය පෙළ විභාගය කල් දමයි</b></a> <code>08 December 2026</code></li>
   </ul>
 </details>
 
