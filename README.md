@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-12-07/505681-the-spill-gates-of-the-yan-oya-reservoir-will-be-opened-furt.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796659812_792893_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-08/505771-investigations-into-the-corruption-case-against-former-srila.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796706496_5287799_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>යාන් ඔය ජලාශයේ වාන් දොරටු තවදුරටත් විවෘත කෙරේ</h2>
-<p><i>the spill gates of the yan oya reservoir will be opened further</i></p>
+<h2>ශ්‍රීලංකන් හිටපු සභාපති නිශාන්ත වික්‍රමසිංහට එරෙහි දූෂණ නඩුවේ විමර්ශන අවසන් – අධිචෝදනා ගොනු කිරීමට සූදානම්</h2>
+<p><i>investigations into the corruption case against former srilankan chairman nishantha wickramasinghe have been completed indictments are ready to be filed</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-07&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-08&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-07/505681-the-spill-gates-of-the-yan-oya-reservoir-will-be-opened-furt.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-08/505771-investigations-into-the-corruption-case-against-former-srila.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-07/505677-search-operations-resume-for-missing-flight-mh370-12-years-a.md"><b>වසර 12කට පෙර අතුරුදන් වූ MH370 ගුවන් යානය සොයා යළි මෙහෙයුම් අරඹයි</b></a> <code>07 December 2026</code></li>
-    <li><a href="News/2026-12-07/505672-a-new-examination-center-in-manampitiya-for-dimbulagala-stud.md"><b>සාමාන්‍ය පෙළ විභාගයට පෙනී සිටින දිඹුලාගල සිසුන් සඳහා මනම්පිටියේ නව විභාග මධ්‍යස්ථානයක්</b></a> <code>07 December 2026</code></li>
-    <li><a href="News/2026-12-07/505671-flood-warning-issued-for-areas-along-deduru-oya-for-the-next.md"><b>දැදුරු ඔය ආශ්‍රිත ප්‍රදේශවලට ඉදිරි පැය 48 ගැන ගංවතුර අනතුරු ඇඟවීමක්</b></a> <code>07 December 2026</code></li>
-    <li><a href="News/2026-12-07/505669-the-expenditure-heads-of-the-public-administration-and-labor.md"><b>රාජ්‍ය පරිපාලන සහ කම්කරු අමාත්‍යාංශවල වැය ශීර්ෂ ඡන්ද විමසීමකින් තොරව සම්මත වෙයි</b></a> <code>07 December 2026</code></li>
-    <li><a href="News/2026-12-07/505554-low-pressure-area-develops-into-a-depression-red-advisory-is.md"><b>අඩු පීඩන කලාපය පීඩන අවපාතයක් දක්වා වර්ධනය වෙයි - දකුණු මුහුදේ ධීවර කටයුතුවලින් වළකින ලෙස රතු නිවේදනයක්</b></a> <code>07 December 2026</code></li>
+    <li><a href="News/2026-12-08/505769-the-case-filed-by-the-bribery-commission-against-rakhitha-ch.md"><b>රඛිත, චරිත් ඇතුළු තිදෙනාට එරෙහිව අල්ලස් කොමිසම ගොනු කළ නඩුව මාර්තු 09 යළි කැඳවයි</b></a> <code>08 December 2026</code></li>
+    <li><a href="News/2026-12-08/505756-maussakelle-and-castlereagh-reservoirs-near-overflow-level.md"><b>මාවුස්සාකැලේ සහ කාසල්රී ජලාශ පිටාර මට්ටමට ආසන්න වෙයි</b></a> <code>08 December 2026</code></li>
+    <li><a href="News/2026-12-08/505735-walallawita-pradeshiya-sabha-budget-which-is-in-power-with-t.md"><b>මාලිමාවට බලය හිමි වලල්ලාවිට ප්‍රාදේශීය සභාවේ අයවැය පරාජයට</b></a> <code>08 December 2026</code></li>
+    <li><a href="News/2026-12-08/505734-large-scale-drinking-water-bottling-factory-raided-for-using.md"><b>ව්‍යාජ SLS සහතික යෙදූ මහා පරිමාණ පානීය ජල බෝතල් කර්මාන්තශාලාවක් වටලයි</b></a> <code>08 December 2026</code></li>
+    <li><a href="News/2026-12-08/505714-government-doctors-in-the-western-sabaragamuwa-and-southern-.md"><b>බස්නාහිර, සබරගමුව සහ දකුණු පළාත්වල රජයේ වෛද්‍යවරු අද පැය 24ක වැඩ වර්ජනයක</b></a> <code>08 December 2026</code></li>
   </ul>
 </details>
 
