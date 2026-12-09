@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-12-08/505935-srilankan-airlines-employees-call-off-planned-strike.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796748253_1305916_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-09/505962-unidentified-body-found-in-a-drain-in-kegalle.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796781070_573991_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ශ්‍රීලන්කන් ගුවන් සේවකයින් සැළසුම් කළ වර්ජනය අත්හිටුවයි</h2>
-<p><i>srilankan airlines employees call off planned strike</i></p>
+<h2>කෑගල්ලේ කාණුවකින් නාඳුනන මළ සිරුරක් හමුවෙයි</h2>
+<p><i>unidentified body found in a drain in kegalle</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-08&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-09&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-08/505935-srilankan-airlines-employees-call-off-planned-strike.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-09/505962-unidentified-body-found-in-a-drain-in-kegalle.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-08/505933-dewahuwa-reservoir-overflows-kekirawa-galewela-road-submerge.md"><b>දේවහුව ජලාශය වාන් දමයි: කැකිරාව - ගලේවෙල මාර්ගය ජලයෙන් යට වෙලා</b></a> <code>08 December 2026</code></li>
-    <li><a href="News/2026-12-08/505931-us15-million-grant-from-the-united-states-to-strengthen-sri-.md"><b>ශ්‍රී ලංකාවේ ඩිජිටල් පරිවර්තන ගමන ශක්තිමත් කිරීම සඳහා අමෙරිකා එක්සත් ජනපදයෙන් අමෙරිකානු ඩොලර් මිලියන 15ක ප්‍රදානයක්</b></a> <code>08 December 2026</code></li>
-    <li><a href="News/2026-12-08/505928-christmas-celebrations-officially-begin-at-the-vatican.md"><b>වතිකානයේ නත්තල් සැමරුම් නිල වශයෙන් ඇරඹෙයි</b></a> <code>08 December 2026</code></li>
-    <li><a href="News/2026-12-08/505926-ududumbara-receives-the-highest-rainfall-in-the-past-24-hour.md"><b>ගෙවුණු පැය 24 වැඩිම වර්ෂාපතනය උඩුදුම්බරට - මි.මී. 212.4ක දැවැන්ත වැස්සක්</b></a> <code>08 December 2026</code></li>
-    <li><a href="News/2026-12-08/505899-the-ordinary-level-examination-scheduled-for-tomorrow-and-th.md"><b>අයහපත් කාලගුණික තත්ත්වය හේතුවෙන් හෙට සහ අනිද්දා පැවැත්වීමට නියමිත සාමාන්‍ය පෙළ විභාගය කල් දමයි</b></a> <code>08 December 2026</code></li>
+    <li><a href="News/2026-12-09/505956-the-case-against-former-president-ranil-will-be-called-up-ag.md"><b>හිටපු ජනපති රනිල්ට එරෙහි නඩුව අද යළි කැඳවයි</b></a> <code>09 December 2026</code></li>
+    <li><a href="News/2026-12-09/505955-gmoa-strike-ends-at-8-00-am-today.md"><b>GMOA වර්ජනය අද උදේ 08.00ට අවසන්</b></a> <code>09 December 2026</code></li>
+    <li><a href="News/2026-12-09/505953-seas-from-kankesanthurai-to-galle-to-become-rough-special-we.md"><b>කන්කසන්තුරයේ සිට ගාල්ල දක්වා මුහුදත් රළු වෙයි : ධීවර හා නාවික ප්‍රජාවට කාලගුණයෙන් විශේෂ නිවේදනයක්</b></a> <code>09 December 2026</code></li>
+    <li><a href="News/2026-12-09/505952-23-year-old-wife-dies-after-being-attacked-by-husband.md"><b>සැමියාගේ පහරදීමෙන් 23 හැවිරිදි බිරිඳ ජීවිතක්ෂයට</b></a> <code>09 December 2026</code></li>
+    <li><a href="News/2026-12-09/505947-kani-likely-to-intensify-into-a-severe-cyclonic-storm-today-.md"><b>කානි අද ප්‍රබල සුළි කුණාටුවක් බවට පත්වන ලකුණු – මි.මී. 100 ඉක්මවූ තද වැසි</b></a> <code>09 December 2026</code></li>
   </ul>
 </details>
 
