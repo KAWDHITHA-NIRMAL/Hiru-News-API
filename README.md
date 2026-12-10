@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-12-09/506161-university-non-academic-employees-to-strike-again-tomorrow-a.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796828358_4557085_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-10/506278-18-more-government-agencies-join-forces-to-strengthen-nation.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796880751_2183464_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>විශ්වවිද්‍යාල අනධ්‍යයන සේවකයින් හෙට සහ අනිද්දා යළි වර්ජනයක</h2>
-<p><i>university non academic employees to strike again tomorrow and the day after tomorrow</i></p>
+<h2>ජාතික සයිබර් ආරක්ෂාව ශක්තිමත් කිරීමට තවත් රාජ්‍ය ආයතන 18ක් එක්වෙයි</h2>
+<p><i>18 more government agencies join forces to strengthen national cyber security</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-09&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-10&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-09/506161-university-non-academic-employees-to-strike-again-tomorrow-a.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-10/506278-18-more-government-agencies-join-forces-to-strengthen-nation.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-09/506157-bandarawela-badulla-main-road-blocked-due-to-collapse-of-ear.md"><b>පස් කණ්ඩියක් කඩා වැටීමෙන් බණ්ඩාරවෙල – බදුල්ල ප්‍රධාන මාර්ගය අවහිර වෙයි</b></a> <code>09 December 2026</code></li>
-    <li><a href="News/2026-12-09/506152-another-part-of-the-collapsed-section-of-the-dighavapi-templ.md"><b>දීඝවාපී සෑයේ කඩා වැටුණු කොටසේ පිහිටි තවත් කොටසක් ඛාදනය වෙයි</b></a> <code>09 December 2026</code></li>
-    <li><a href="News/2026-12-09/506148-namal-rajapaksa-requests-pohottuwa-members-to-assist-flood-a.md"><b>ගංවතුරෙන් පීඩාවට පත් ජනතාවට සහාය වන්නැයි නාමල් රාජපක්ෂ පොහොට්ටු සාමාජිකයින්ගෙන් ඉල්ලයි</b></a> <code>09 December 2026</code></li>
-    <li><a href="News/2026-12-09/506145-mastercard-predicts-3-8-growth-in-sri-lankan-economy-in-2027.md"><b>2027 දී ශ්‍රී ලංකා ආර්ථිකයේ 3.8% ක වර්ධනයක් – මාස්ටර්කාඩ් පුරෝකථනය කරයි</b></a> <code>09 December 2026</code></li>
-    <li><a href="News/2026-12-09/505947-kani-likely-to-intensify-into-a-severe-cyclonic-storm-today-.md"><b>කානි අද ප්‍රබල සුළි කුණාටුවක් බවට පත්වන ලකුණු – මි.මී. 100 ඉක්මවූ තද වැසි</b></a> <code>09 December 2026</code></li>
+    <li><a href="News/2026-12-10/506265-11-people-killed-in-powerful-storm-that-hit-paraguay.md"><b>පැරගුවේ රාජ්‍යයට බලපෑ ප්‍රබල කුණාටුවකින් 11 දෙනෙකු මරුට</b></a> <code>10 December 2026</code></li>
+    <li><a href="News/2026-12-10/506262-a-large-mound-of-earth-collapses-on-the-hatton-nuwara-eliya-.md"><b>හැටන් නුවරඑළිය ප්‍රධාන මාර්ගයට විශාල පස් කන්දක් කඩා වැටෙයි - ගමනාගමනය එක් මංතීරුවකට සීමා කෙරේ</b></a> <code>10 December 2026</code></li>
+    <li><a href="News/2026-12-10/506250-kalawewa-spillway-gates-lowered-from-18-feet-to-8-feet-as-ra.md"><b>වැසි අඩු වීමත් සමග කලාවැවේ වාන් දොරටු අඩි 18 සිට අඩි 08 දක්වා පහත හෙළයි</b></a> <code>10 December 2026</code></li>
+    <li><a href="News/2026-12-10/506246-man-dies-after-being-attacked-by-brother.md"><b>සහෝදරයාගේ පහරදීමෙන් පුද්ගලයෙක් මරුට</b></a> <code>10 December 2026</code></li>
+    <li><a href="News/2026-12-10/506187-strong-cyclone-kani-to-head-towards-maldives-tomorrow-rain-i.md"><b>“කානි” ප්‍රබල සුළි කුණාටුව හෙට මාලදිවයින දෙසට - ප්‍රදේශ කිහිපයකට අදත් වැසි</b></a> <code>10 December 2026</code></li>
   </ul>
 </details>
 
