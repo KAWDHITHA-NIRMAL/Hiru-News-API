@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-10/506278-18-more-government-agencies-join-forces-to-strengthen-nation.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796880751_2183464_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-10/506442-kotmale-council-meeting-turns-heated-mp-hospitalized-two-arr.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796926139_9794539_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ජාතික සයිබර් ආරක්ෂාව ශක්තිමත් කිරීමට තවත් රාජ්‍ය ආයතන 18ක් එක්වෙයි</h2>
-<p><i>18 more government agencies join forces to strengthen national cyber security</i></p>
+<h2>කොත්මලේ සභා රැස්වීම උණුසුම් වෙයි: මන්ත්‍රීවරයෙක් රෝහලට: දෙදෙනෙක් අත්අඩංගුවට</h2>
+<p><i>kotmale council meeting turns heated mp hospitalized two arrested</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-10&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-10/506278-18-more-government-agencies-join-forces-to-strengthen-nation.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-10/506442-kotmale-council-meeting-turns-heated-mp-hospitalized-two-arr.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,10 +43,10 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-10/506265-11-people-killed-in-powerful-storm-that-hit-paraguay.md"><b>පැරගුවේ රාජ්‍යයට බලපෑ ප්‍රබල කුණාටුවකින් 11 දෙනෙකු මරුට</b></a> <code>10 December 2026</code></li>
-    <li><a href="News/2026-12-10/506262-a-large-mound-of-earth-collapses-on-the-hatton-nuwara-eliya-.md"><b>හැටන් නුවරඑළිය ප්‍රධාන මාර්ගයට විශාල පස් කන්දක් කඩා වැටෙයි - ගමනාගමනය එක් මංතීරුවකට සීමා කෙරේ</b></a> <code>10 December 2026</code></li>
-    <li><a href="News/2026-12-10/506250-kalawewa-spillway-gates-lowered-from-18-feet-to-8-feet-as-ra.md"><b>වැසි අඩු වීමත් සමග කලාවැවේ වාන් දොරටු අඩි 18 සිට අඩි 08 දක්වා පහත හෙළයි</b></a> <code>10 December 2026</code></li>
-    <li><a href="News/2026-12-10/506246-man-dies-after-being-attacked-by-brother.md"><b>සහෝදරයාගේ පහරදීමෙන් පුද්ගලයෙක් මරුට</b></a> <code>10 December 2026</code></li>
+    <li><a href="News/2026-12-10/506439-kankesanthurai-port-renovation-indo-sri-lanka-agreement-disc.md"><b>කන්කසන්තුරේ වරාය ප්‍රතිසංස්කරණය: ඉන්දු - ශ්‍රී ලංකා ගිවිසුමේ සාකච්ඡාව අවසන්</b></a> <code>10 December 2026</code></li>
+    <li><a href="News/2026-12-10/506433-fishing-ban-imposed-due-to-cyclone-kani-lifted.md"><b>කානි සුළිකුණාටුව හේතුවෙන් පැනවූ ධීවර තහනම ඉවතට</b></a> <code>10 December 2026</code></li>
+    <li><a href="News/2026-12-10/506423-colombo-biyagama-road-blocked-container-truck-in-accident-ne.md"><b>කොළඹ - බියගම මාර්ගය අවහිර වෙයි: පෑලියගොඩ කළු පාලම අසල කන්ටේනර් රථයක් අනතුරක</b></a> <code>10 December 2026</code></li>
+    <li><a href="News/2026-12-10/506404-traffic-jam-due-to-road-collapse-near-borella-d-s-roundabout.md"><b>බොරැල්ල ඩී.එස්. වටරවුම ආසන්නයේ මාර්ගය ගිලා බැසීමෙන් රථවාහන තදබදයක්</b></a> <code>10 December 2026</code></li>
     <li><a href="News/2026-12-10/506187-strong-cyclone-kani-to-head-towards-maldives-tomorrow-rain-i.md"><b>“කානි” ප්‍රබල සුළි කුණාටුව හෙට මාලදිවයින දෙසට - ප්‍රදේශ කිහිපයකට අදත් වැසි</b></a> <code>10 December 2026</code></li>
   </ul>
 </details>
