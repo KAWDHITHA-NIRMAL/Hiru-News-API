@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-12-10/506442-kotmale-council-meeting-turns-heated-mp-hospitalized-two-arr.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796926139_9794539_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-11/506606-minor-earthquake-of-magnitude-2-4-felt-in-the-dimbulagala-si.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796986097_4352443_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>කොත්මලේ සභා රැස්වීම උණුසුම් වෙයි: මන්ත්‍රීවරයෙක් රෝහලට: දෙදෙනෙක් අත්අඩංගුවට</h2>
-<p><i>kotmale council meeting turns heated mp hospitalized two arrested</i></p>
+<h2>දිඹුලාගල - සිරිපුර ආශ්‍රිතව මැග්නිටියුඩ් 2.4ක සුළු භූචලනයක්</h2>
+<p><i>minor earthquake of magnitude 2 4 felt in the dimbulagala siripura area</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-10&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-11&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-10/506442-kotmale-council-meeting-turns-heated-mp-hospitalized-two-arr.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-11/506606-minor-earthquake-of-magnitude-2-4-felt-in-the-dimbulagala-si.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-10/506439-kankesanthurai-port-renovation-indo-sri-lanka-agreement-disc.md"><b>කන්කසන්තුරේ වරාය ප්‍රතිසංස්කරණය: ඉන්දු - ශ්‍රී ලංකා ගිවිසුමේ සාකච්ඡාව අවසන්</b></a> <code>10 December 2026</code></li>
-    <li><a href="News/2026-12-10/506433-fishing-ban-imposed-due-to-cyclone-kani-lifted.md"><b>කානි සුළිකුණාටුව හේතුවෙන් පැනවූ ධීවර තහනම ඉවතට</b></a> <code>10 December 2026</code></li>
-    <li><a href="News/2026-12-10/506423-colombo-biyagama-road-blocked-container-truck-in-accident-ne.md"><b>කොළඹ - බියගම මාර්ගය අවහිර වෙයි: පෑලියගොඩ කළු පාලම අසල කන්ටේනර් රථයක් අනතුරක</b></a> <code>10 December 2026</code></li>
-    <li><a href="News/2026-12-10/506404-traffic-jam-due-to-road-collapse-near-borella-d-s-roundabout.md"><b>බොරැල්ල ඩී.එස්. වටරවුම ආසන්නයේ මාර්ගය ගිලා බැසීමෙන් රථවාහන තදබදයක්</b></a> <code>10 December 2026</code></li>
-    <li><a href="News/2026-12-10/506187-strong-cyclone-kani-to-head-towards-maldives-tomorrow-rain-i.md"><b>“කානි” ප්‍රබල සුළි කුණාටුව හෙට මාලදිවයින දෙසට - ප්‍රදේශ කිහිපයකට අදත් වැසි</b></a> <code>10 December 2026</code></li>
+    <li><a href="News/2026-12-11/506604-sjb-gampaha-electoral-organizer-waruna-rajapaksa-leaves-cid.md"><b>සජබ ගම්පහ ආසන සංවිධායක වරුණ රාජපක්ෂ CIDයෙන් පිටව යයි</b></a> <code>11 December 2026</code></li>
+    <li><a href="News/2026-12-11/506599-woman-who-allegedly-attempted-to-attack-kaduwela-mayor-with-.md"><b>කඩුවෙල නගරාධිපතිට තියුණු ආයුධයකින් පහරදීමට තැත් කළ බව කියන කතට ඇප</b></a> <code>11 December 2026</code></li>
+    <li><a href="News/2026-12-11/506597-kani-further-away-from-sri-lanka-several-sea-areas-around-th.md"><b>''කානි'' තවදුරටත් ශ්‍රී ලංකාවෙන් ඉවතට - දිවයින වටා මුහුදු ප්‍රදේශ කිහිපයක් තවදුරටත් රළු වෙයි</b></a> <code>11 December 2026</code></li>
+    <li><a href="News/2026-12-11/506594-world-famous-monkey-punch-dies.md"><b>ලොව පුරා ජනප්‍රිය වූ ‘පන්ච්’ වඳුරු පැටවා මිය යයි</b></a> <code>11 December 2026</code></li>
+    <li><a href="News/2026-12-11/506582-japanese-court-orders-compensation-to-family-of-bisma-sandam.md"><b>ජපාන රැඳවුම් මධ්‍යස්ථානයකදී මියගිය විශ්මා සඳමාලිගේ පවුලට වන්දි ගෙවන ලෙස ජපාන අධිකරණයකින් නියෝග</b></a> <code>11 December 2026</code></li>
   </ul>
 </details>
 
