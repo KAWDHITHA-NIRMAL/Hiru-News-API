@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-12-11/506606-minor-earthquake-of-magnitude-2-4-felt-in-the-dimbulagala-si.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1796986097_4352443_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-12/506697-navy-provides-assistance-to-residents-of-verugal-affected-by.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797047689_6279671_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>දිඹුලාගල - සිරිපුර ආශ්‍රිතව මැග්නිටියුඩ් 2.4ක සුළු භූචලනයක්</h2>
-<p><i>minor earthquake of magnitude 2 4 felt in the dimbulagala siripura area</i></p>
+<h2>මහවැලි ගඟ පිටාර ගැලීමෙන් පීඩාවට පත් වෙරුගල් ප්‍රදේශවාසීන්ට නාවික හමුදාවේ සහාය</h2>
+<p><i>navy provides assistance to residents of verugal affected by mahaweli river overflow</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-11&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-12&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-11/506606-minor-earthquake-of-magnitude-2-4-felt-in-the-dimbulagala-si.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-12/506697-navy-provides-assistance-to-residents-of-verugal-affected-by.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-11/506604-sjb-gampaha-electoral-organizer-waruna-rajapaksa-leaves-cid.md"><b>සජබ ගම්පහ ආසන සංවිධායක වරුණ රාජපක්ෂ CIDයෙන් පිටව යයි</b></a> <code>11 December 2026</code></li>
-    <li><a href="News/2026-12-11/506599-woman-who-allegedly-attempted-to-attack-kaduwela-mayor-with-.md"><b>කඩුවෙල නගරාධිපතිට තියුණු ආයුධයකින් පහරදීමට තැත් කළ බව කියන කතට ඇප</b></a> <code>11 December 2026</code></li>
-    <li><a href="News/2026-12-11/506597-kani-further-away-from-sri-lanka-several-sea-areas-around-th.md"><b>''කානි'' තවදුරටත් ශ්‍රී ලංකාවෙන් ඉවතට - දිවයින වටා මුහුදු ප්‍රදේශ කිහිපයක් තවදුරටත් රළු වෙයි</b></a> <code>11 December 2026</code></li>
-    <li><a href="News/2026-12-11/506594-world-famous-monkey-punch-dies.md"><b>ලොව පුරා ජනප්‍රිය වූ ‘පන්ච්’ වඳුරු පැටවා මිය යයි</b></a> <code>11 December 2026</code></li>
-    <li><a href="News/2026-12-11/506582-japanese-court-orders-compensation-to-family-of-bisma-sandam.md"><b>ජපාන රැඳවුම් මධ්‍යස්ථානයකදී මියගිය විශ්මා සඳමාලිගේ පවුලට වන්දි ගෙවන ලෙස ජපාන අධිකරණයකින් නියෝග</b></a> <code>11 December 2026</code></li>
+    <li><a href="News/2026-12-12/506696-fisherman-drowns-after-jumping-into-lake-to-escape-wild-elep.md"><b>වන අලියෙකුගෙන් බේරීමට වැවට පැන්න ධීවරයෙකු දියේ ගිලී ජීවිතක්ෂයට</b></a> <code>12 December 2026</code></li>
+    <li><a href="News/2026-12-12/506690-88138-people-in-23-districts-affected-by-adverse-weather-924.md"><b>අයහපත් කාලගුණයෙන් දිස්ත්‍රික්ක 23ක පුද්ගලයින් 88,138කට පීඩා – 9,244ක් ආරක්ෂිත මධ්‍යස්ථානවල</b></a> <code>12 December 2026</code></li>
+    <li><a href="News/2026-12-12/506685-seven-people-rescued-after-being-caught-in-floods-in-somawat.md"><b>මී වද කැඩීමට ගොස් සෝමාවතිය රක්ෂිතයේ ජල ගැලීම්වලට හසුවූ හත්දෙනෙකු බේරාගැනේ</b></a> <code>12 December 2026</code></li>
+    <li><a href="News/2026-12-12/506678-a-person-died-after-falling-into-the-sea-after-a-party-held-.md"><b>කොළඹ වරාය නගරයේ පැවති සාදයකින් පසු මුහුදට ඇද වැටුණු පුද්ගලයෙකු ජීවිතක්ෂයට</b></a> <code>12 December 2026</code></li>
+    <li><a href="News/2026-12-11/506661-mahaweli-river-floods-red-flood-advisory-issued-for-people-i.md"><b>මහවැලි ගඟේ ගංවතුර ආරක්ෂක බැමි මතින් ජලය පිටාර ගලයි : මුතූර් සහ සේරුවිල පහත්බිම්වල ජනතාවට ගංවතුර රතු නිවේදන</b></a> <code>11 December 2026</code></li>
   </ul>
 </details>
 
