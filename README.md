@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-12/506697-navy-provides-assistance-to-residents-of-verugal-affected-by.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797047689_6279671_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-12/506877-kelaniya-drug-bunker-busted-dehibale-paid-300000-to-smuggle-.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797100119_528252_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>මහවැලි ගඟ පිටාර ගැලීමෙන් පීඩාවට පත් වෙරුගල් ප්‍රදේශවාසීන්ට නාවික හමුදාවේ සහාය</h2>
-<p><i>navy provides assistance to residents of verugal affected by mahaweli river overflow</i></p>
+<h2>කැළණිය කුඩු බංකරේ සුලමුල එළියට : දකුණෙන් කොළඹට කුඩු අදින්න දෙහිබාලේ ලක්ෂ 30ක් ගෙවලා</h2>
+<p><i>kelaniya drug bunker busted dehibale paid 300000 to smuggle drugs from the south to colombo</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-12&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-12/506697-navy-provides-assistance-to-residents-of-verugal-affected-by.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-12/506877-kelaniya-drug-bunker-busted-dehibale-paid-300000-to-smuggle-.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-12/506696-fisherman-drowns-after-jumping-into-lake-to-escape-wild-elep.md"><b>වන අලියෙකුගෙන් බේරීමට වැවට පැන්න ධීවරයෙකු දියේ ගිලී ජීවිතක්ෂයට</b></a> <code>12 December 2026</code></li>
-    <li><a href="News/2026-12-12/506690-88138-people-in-23-districts-affected-by-adverse-weather-924.md"><b>අයහපත් කාලගුණයෙන් දිස්ත්‍රික්ක 23ක පුද්ගලයින් 88,138කට පීඩා – 9,244ක් ආරක්ෂිත මධ්‍යස්ථානවල</b></a> <code>12 December 2026</code></li>
-    <li><a href="News/2026-12-12/506685-seven-people-rescued-after-being-caught-in-floods-in-somawat.md"><b>මී වද කැඩීමට ගොස් සෝමාවතිය රක්ෂිතයේ ජල ගැලීම්වලට හසුවූ හත්දෙනෙකු බේරාගැනේ</b></a> <code>12 December 2026</code></li>
-    <li><a href="News/2026-12-12/506678-a-person-died-after-falling-into-the-sea-after-a-party-held-.md"><b>කොළඹ වරාය නගරයේ පැවති සාදයකින් පසු මුහුදට ඇද වැටුණු පුද්ගලයෙකු ජීවිතක්ෂයට</b></a> <code>12 December 2026</code></li>
-    <li><a href="News/2026-12-11/506661-mahaweli-river-floods-red-flood-advisory-issued-for-people-i.md"><b>මහවැලි ගඟේ ගංවතුර ආරක්ෂක බැමි මතින් ජලය පිටාර ගලයි : මුතූර් සහ සේරුවිල පහත්බිම්වල ජනතාවට ගංවතුර රතු නිවේදන</b></a> <code>11 December 2026</code></li>
+    <li><a href="News/2026-12-12/506874-five-arrested-with-over-10-kilos-of-drugs.md"><b>මත්ද්‍රව්‍ය කිලෝ 10කට අධික ප්‍රමාණයක් සමග පස්දෙනෙකු අත්අඩංගුවට</b></a> <code>12 December 2026</code></li>
+    <li><a href="News/2026-12-12/506871-water-leak-from-a-protective-embankment-in-the-mahaweli-rive.md"><b>මහවැලි ගඟේ ආරක්ෂිත බැම්මක ජල කාන්දුවක් : සේරුවිල හා මුතූර් ප්‍රදේශ කිහිපයක ජනතාවට වහාම ඉවත් වන්නැයි දැනුම්දෙයි</b></a> <code>12 December 2026</code></li>
+    <li><a href="News/2026-12-12/506869-we-are-still-looking-for-the-2-1-million-that-went-missing-f.md"><b>භාණ්ඩාගාරයෙන් එළියට ගිය ඩොලර් මිලියන 2.1 ගැන තවම අපි හොයනවා - නි. ඇමති අනිල්</b></a> <code>12 December 2026</code></li>
+    <li><a href="News/2026-12-12/506867-new-metro-bus-service-from-biyagama-to-ratmalana-from-tomorr.md"><b>බියගම සිට රත්මලාන දක්වා නව මෙට්‍රෝ බස් සේවාව හෙට සිට</b></a> <code>12 December 2026</code></li>
+    <li><a href="News/2026-12-12/506736-as-kani-leaves-there-is-a-risk-of-another-low-pressure-area-.md"><b>'කානි' නික්ම යද්දී තවත් අඩු පීඩන කලාපයක අවදානමක් – 18 වැනිදා සිට වැසි වැඩි වන ලකුණු</b></a> <code>12 December 2026</code></li>
   </ul>
 </details>
 
