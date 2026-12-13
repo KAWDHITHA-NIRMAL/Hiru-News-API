@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-12-12/506877-kelaniya-drug-bunker-busted-dehibale-paid-300000-to-smuggle-.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797100119_528252_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-13/506988-police-provide-food-to-buffaloes-trapped-in-floods.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797149380_4929521_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>කැළණිය කුඩු බංකරේ සුලමුල එළියට : දකුණෙන් කොළඹට කුඩු අදින්න දෙහිබාලේ ලක්ෂ 30ක් ගෙවලා</h2>
-<p><i>kelaniya drug bunker busted dehibale paid 300000 to smuggle drugs from the south to colombo</i></p>
+<h2>ගංවතුරට කොටුවූ මී ගවයන්ට පොලිසියෙන් ආහාර</h2>
+<p><i>police provide food to buffaloes trapped in floods</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-12&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-13&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-12/506877-kelaniya-drug-bunker-busted-dehibale-paid-300000-to-smuggle-.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-13/506988-police-provide-food-to-buffaloes-trapped-in-floods.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-12/506874-five-arrested-with-over-10-kilos-of-drugs.md"><b>මත්ද්‍රව්‍ය කිලෝ 10කට අධික ප්‍රමාණයක් සමග පස්දෙනෙකු අත්අඩංගුවට</b></a> <code>12 December 2026</code></li>
-    <li><a href="News/2026-12-12/506871-water-leak-from-a-protective-embankment-in-the-mahaweli-rive.md"><b>මහවැලි ගඟේ ආරක්ෂිත බැම්මක ජල කාන්දුවක් : සේරුවිල හා මුතූර් ප්‍රදේශ කිහිපයක ජනතාවට වහාම ඉවත් වන්නැයි දැනුම්දෙයි</b></a> <code>12 December 2026</code></li>
-    <li><a href="News/2026-12-12/506869-we-are-still-looking-for-the-2-1-million-that-went-missing-f.md"><b>භාණ්ඩාගාරයෙන් එළියට ගිය ඩොලර් මිලියන 2.1 ගැන තවම අපි හොයනවා - නි. ඇමති අනිල්</b></a> <code>12 December 2026</code></li>
-    <li><a href="News/2026-12-12/506867-new-metro-bus-service-from-biyagama-to-ratmalana-from-tomorr.md"><b>බියගම සිට රත්මලාන දක්වා නව මෙට්‍රෝ බස් සේවාව හෙට සිට</b></a> <code>12 December 2026</code></li>
-    <li><a href="News/2026-12-12/506736-as-kani-leaves-there-is-a-risk-of-another-low-pressure-area-.md"><b>'කානි' නික්ම යද්දී තවත් අඩු පීඩන කලාපයක අවදානමක් – 18 වැනිදා සිට වැසි වැඩි වන ලකුණු</b></a> <code>12 December 2026</code></li>
+    <li><a href="News/2026-12-13/506985-woman-dies-after-falling-from-motorcycle-motorcyclist-arrest.md"><b>යතුරුපැදියකින් ඇද වැටුණු කාන්තාවක් ජීවිතක්ෂයට - යතුරුපැදිකරු අත්අඩංගුවට</b></a> <code>13 December 2026</code></li>
+    <li><a href="News/2026-12-13/506982-namal-has-been-in-prison-for-100-days-a-plea-for-justice-s-p.md"><b>නාමල් සිරගත කර දින 100යි – යුක්තිය ඉල්ලා දේව කන්නලව්වක් s ත්‍රිරෝද රථ පෙළපාළියට පොලිසියෙන් බාධා</b></a> <code>13 December 2026</code></li>
+    <li><a href="News/2026-12-13/506981-irrigation-team-leaves-to-search-for-breach-in-mahaweli-dam-.md"><b>මහවැලි වේල්ලේ බිඳෙන තැන් සොයන්න වාරිමාර්ග කණ්ඩායමක් පිටත්ව යයි - රතු නිවේදන මැද පවුල් 70 ක් ඉවත් කෙරේ</b></a> <code>13 December 2026</code></li>
+    <li><a href="News/2026-12-13/506979-major-nalinda-ratnayake-receives-the-honorary-title-of-grand.md"><b>ජාත්‍යන්තර හමුදා ක්‍රීඩා කවුන්සිලය වෙතින් පිරිනමන ‘GRAND KNIGHT’ ගෞරව නාමයෙන් මේජර් නලින්ද රත්නායක පිදුම් ලබයි</b></a> <code>13 December 2026</code></li>
+    <li><a href="News/2026-12-13/506930-two-people-died-after-hitting-an-unauthorized-power-line-tha.md"><b>මහව, උඩුවේරිය ප්‍රදේශයේ සතුන් දඩයමට ඇද තිබූ අනවසර විදුලි රැහැනක ගැටී දෙදෙනෙකු මරුට</b></a> <code>13 December 2026</code></li>
   </ul>
 </details>
 
