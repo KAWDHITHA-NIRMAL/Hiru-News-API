@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-14/507078-minister-handun-and-deputy-minister-chaturanga-visited-an-ex.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797191034_1694266_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-14/507225-misappropriation-of-6-1-million-rupees-of-petroleum-funds-as.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797244974_9755476_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>දේශීය භාණ්ඩ බලන්න ඇමති හඳුන් සහ නි. ඇමති චතුරංග ප්‍රදර්ශනයකට ගිහින්</h2>
-<p><i>minister handun and deputy minister chaturanga visited an exhibition to see local products</i></p>
+<h2>ගංවතුර ආධාර ලෙස ලක්ෂ 61ක ඛනිජ තෙල් මුදල් සාවද්‍ය පරිහරණය : අනුර ප්‍රියදර්ශන යාපා ඇතුළු හත්දෙනාට එරෙහි නඩුවේ වැඩිදුර සාක්ෂි විභාගය ජනවාරි 26 වැනිදා</h2>
+<p><i>misappropriation of 6 1 million rupees of petroleum funds as flood relief further evidence hearing in the case against anura priyadarshana yapa and seven others on january 26th</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-14&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-14/507078-minister-handun-and-deputy-minister-chaturanga-visited-an-ex.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-14/507225-misappropriation-of-6-1-million-rupees-of-petroleum-funds-as.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-14/507076-serious-risk-of-breaching-flood-defences-in-the-lower-valley.md"><b>පහළ නිම්නයේ ගංවතුර ආරක්ෂක බැමි බිඳී යාමේ බරපතල අවදානමක්: මහවැලි ගඟ ද්‍රෝණියේ ගංවතුර අනතුරු ඇඟවීම ඉදිරි පැය 48 සඳහා දීර්ඝ කෙරේ</b></a> <code>14 December 2026</code></li>
-    <li><a href="News/2026-12-13/507066-minister-lal-marawila-visits-hens-trying-to-lay-eggs.md"><b>බිත්තර දාන්න හදන කිකිලි පැටව් බලන්න ඇමති ලාල් මාරවිලට</b></a> <code>13 December 2026</code></li>
-    <li><a href="News/2026-12-13/507057-the-grace-period-for-filing-2025-2026-income-tax-returns-end.md"><b>2025/2026 ආදායම් බදු වාර්තා ගොනු කිරීමට දුන් සහන කාලය හෙටින් අවසන්</b></a> <code>13 December 2026</code></li>
-    <li><a href="News/2026-12-13/507052-vehicular-traffic-between-manampitiya-and-gallella-on-the-po.md"><b>පොළොන්නරුව - මඩකලපුව මාර්ගයේ මනම්පිටිය හා ගල්ලෑල්ල අතර වාහන ගමනාගමනය හෙට උදෑසන තෙක් සීමා කෙරේ</b></a> <code>13 December 2026</code></li>
-    <li><a href="News/2026-12-13/506880-rain-continues-in-several-provinces-today-rain-exceeding-50-.md"><b>පළාත් කිහිපයකට අදත් වැසි – ඇතැම් ප්‍රදේශවලට මිලිමීටර් 50 ඉක්මවූ වැසි</b></a> <code>13 December 2026</code></li>
+    <li><a href="News/2026-12-14/507220-ranil-attacks-new-cricket-bill-by-taking-cricket-away-from-s.md"><b>ක්‍රිකට්, ශම්මිගෙන් ඉවත් කර ටිල්වින්ට භාර දීලා රනිල්ගෙන් නව ක්‍රිකට් පනතට ප්‍රහාරයක්</b></a> <code>14 December 2026</code></li>
+    <li><a href="News/2026-12-14/507219-pillayan-and-two-others-remanded-until-the-29th-in-connectio.md"><b>නැගෙනහිර පළාතේ ඝාතන සිද්ධි 5කට අදාළව පිල්ලෙයාන් ඇතුළු දෙදෙනා 29 දක්වා යළි රිමාන්ඩ්</b></a> <code>14 December 2026</code></li>
+    <li><a href="News/2026-12-14/507216-tourism-revenue-in-november-rises-to-us-271-6-million.md"><b>නොවැම්බරයේ සංචාරක ආදායම අමෙරිකානු ඩොලර් මිලියන 271.6 දක්වා ඉහළට</b></a> <code>14 December 2026</code></li>
+    <li><a href="News/2026-12-14/507213-the-55th-volume-of-the-central-banks-research-journal-staff-.md"><b>මහ බැංකුවේ ‘Staff Studies’ පර්යේෂණ සඟරාවේ 55 වැනි වෙළුම නිකුත් කෙරේ</b></a> <code>14 December 2026</code></li>
+    <li><a href="News/2026-12-14/507201-arjun-aloysius-arrested-by-the-bribery-commission.md"><b>අර්ජුන් ඇලෝසියස් අල්ලස් කොමිසමේ අත්අඩංගුවට</b></a> <code>14 December 2026</code></li>
   </ul>
 </details>
 
