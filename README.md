@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-12-14/507225-misappropriation-of-6-1-million-rupees-of-petroleum-funds-as.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797244974_9755476_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-15/507447-a-person-died-in-kotuwegoda-matara-after-a-dispute-escalated.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797323218_489202_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ගංවතුර ආධාර ලෙස ලක්ෂ 61ක ඛනිජ තෙල් මුදල් සාවද්‍ය පරිහරණය : අනුර ප්‍රියදර්ශන යාපා ඇතුළු හත්දෙනාට එරෙහි නඩුවේ වැඩිදුර සාක්ෂි විභාගය ජනවාරි 26 වැනිදා</h2>
-<p><i>misappropriation of 6 1 million rupees of petroleum funds as flood relief further evidence hearing in the case against anura priyadarshana yapa and seven others on january 26th</i></p>
+<h2>ආරවුලක් දුරදිග යෑමෙන් මාතර කොටුවේගොඩ පුද්ගලයෙක් මරුට</h2>
+<p><i>a person died in kotuwegoda matara after a dispute escalated</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-14&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-15&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-14/507225-misappropriation-of-6-1-million-rupees-of-petroleum-funds-as.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-15/507447-a-person-died-in-kotuwegoda-matara-after-a-dispute-escalated.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-14/507220-ranil-attacks-new-cricket-bill-by-taking-cricket-away-from-s.md"><b>ක්‍රිකට්, ශම්මිගෙන් ඉවත් කර ටිල්වින්ට භාර දීලා රනිල්ගෙන් නව ක්‍රිකට් පනතට ප්‍රහාරයක්</b></a> <code>14 December 2026</code></li>
-    <li><a href="News/2026-12-14/507219-pillayan-and-two-others-remanded-until-the-29th-in-connectio.md"><b>නැගෙනහිර පළාතේ ඝාතන සිද්ධි 5කට අදාළව පිල්ලෙයාන් ඇතුළු දෙදෙනා 29 දක්වා යළි රිමාන්ඩ්</b></a> <code>14 December 2026</code></li>
-    <li><a href="News/2026-12-14/507216-tourism-revenue-in-november-rises-to-us-271-6-million.md"><b>නොවැම්බරයේ සංචාරක ආදායම අමෙරිකානු ඩොලර් මිලියන 271.6 දක්වා ඉහළට</b></a> <code>14 December 2026</code></li>
-    <li><a href="News/2026-12-14/507213-the-55th-volume-of-the-central-banks-research-journal-staff-.md"><b>මහ බැංකුවේ ‘Staff Studies’ පර්යේෂණ සඟරාවේ 55 වැනි වෙළුම නිකුත් කෙරේ</b></a> <code>14 December 2026</code></li>
-    <li><a href="News/2026-12-14/507201-arjun-aloysius-arrested-by-the-bribery-commission.md"><b>අර්ජුන් ඇලෝසියස් අල්ලස් කොමිසමේ අත්අඩංගුවට</b></a> <code>14 December 2026</code></li>
+    <li><a href="News/2026-12-15/507444-gmoa-postpones-strike-discussion-with-president-on-the-18th.md"><b>GMOA වැඩවර්ජනය කල් දමයි - ජනපති එක්ක 18 වැනිදා සාකච්ඡාවක්</b></a> <code>15 December 2026</code></li>
+    <li><a href="News/2026-12-15/507435-21-million-bribery-case-arjun-aloysius-and-the-four-suspects.md"><b>ලක්ෂ 210 අල්ලස් නඩුව: අර්ජුන් ඇලෝෂියස් සහ මෙන්ඩිස් සමාගමේ අධ්‍යක්ෂවරුන් ඇතුළු සැකකරුවන් සිව්දෙනා ලබන 29 වැනිදා දක්වා යළිත් රිමාන්ඩ්</b></a> <code>15 December 2026</code></li>
+    <li><a href="News/2026-12-15/507434-warning-of-strong-lightning-for-14-districts-today.md"><b>දිස්ත්‍රික්ක 14කට අද ප්‍රබල අකුණු ගැන අනතුරු ඇඟවීමක්</b></a> <code>15 December 2026</code></li>
+    <li><a href="News/2026-12-15/507431-further-evidence-hearing-in-the-money-laundering-case-agains.md"><b>යෝෂිත රාජපක්ෂට එරෙහි මුදල් විශුද්ධිකරණ නඩුවේ වැඩිදුර සාක්ෂි විභාගය ජනවාරි 20 දක්වා කල් තැබේ</b></a> <code>15 December 2026</code></li>
+    <li><a href="News/2026-12-15/507388-former-state-minister-dr-nalaka-godahewa-arrested-by-the-bri.md"><b>හිටපු රාජ්‍ය අමාත්‍ය ආචාර්ය නාලක ගොඩහේවා අල්ලස් කොමිසමේ අත්අඩංගුවට</b></a> <code>15 December 2026</code></li>
   </ul>
 </details>
 
