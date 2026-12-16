@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-12-16/507757-another-2-3-magnitude-earthquake-hits-badulla-area.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797433531_7434638_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-17/507777-consumer-affairs-authority-conducts-raids-on-vendors-selling.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797447191_999769_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>බදුල්ල, ප්‍රදේශයට තවත් රික්ටර් මාපක 2.3ක භූකම්පනයක්</h2>
-<p><i>another 2 3 magnitude earthquake hits badulla area</i></p>
+<h2>ප්‍රමිතියෙන් තොර මිරිස් කුඩු අලෙවි කරන වෙළෙන්දන් සොයා පාරිභෝගික අධිකාරියෙන් වැටලීම්</h2>
+<p><i>consumer affairs authority conducts raids on vendors selling substandard chili powder</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-16&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-17&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-16/507757-another-2-3-magnitude-earthquake-hits-badulla-area.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-17/507777-consumer-affairs-authority-conducts-raids-on-vendors-selling.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-16/507776-water-bills-of-up-to-300000-rupees-in-several-villages-in-ke.md"><b>කැකිරාවේ ගම්මාන රැසකට ලක්ෂ 3 දක්වා අධික ජල බිල්පත්: මනු කියවන්නාගේ අත්වැරදීමක් බවට සැක</b></a> <code>16 December 2026</code></li>
+    <li><a href="News/2026-12-16/507771-30-police-officers-to-india-for-cybercrime-investigation-tra.md"><b>සයිබර් අපරාධ විමර්ශන පුහුණුවකට පොලිස් නිලධාරීන් 30ක් ඉන්දියාවට</b></a> <code>16 December 2026</code></li>
+    <li><a href="News/2026-12-16/507763-constable-arrested-in-connection-with-homagama-police-custod.md"><b>හෝමාගම පොලිස් අත්අඩංගුවේ මරණය සම්බන්ධයෙන් කොස්තාපල්වරයෙක් අත්අඩංගුවට</b></a> <code>16 December 2026</code></li>
+    <li><a href="News/2026-12-16/507757-another-2-3-magnitude-earthquake-hits-badulla-area.md"><b>බදුල්ල, ප්‍රදේශයට තවත් රික්ටර් මාපක 2.3ක භූකම්පනයක්</b></a> <code>16 December 2026</code></li>
     <li><a href="News/2026-12-16/507754-earthquake-measuring-2-7-on-the-richter-scale-hits-badulla-h.md"><b>බදුල්ල, හාලිඇලට රික්ටර් මාපක 2.7ක භූකම්පනයක්</b></a> <code>16 December 2026</code></li>
-    <li><a href="News/2026-12-16/507749-a-village-will-be-built-in-ella-and-whites-will-be-given-coc.md"><b>''ඇල්ලේ කිතුල් ගම්මානයක් හදලා සුද්දන්ට පොල්කට්ටෙන් රා දෙනවා'' - ඇමති සමන්ත විද්‍යාරත්න</b></a> <code>16 December 2026</code></li>
-    <li><a href="News/2026-12-16/507742-two-trains-resume-service-between-colombo-fort-and-rambukkan.md"><b>කොළඹ කොටුව සහ රඹුක්කන අතර දුම්රිය දෙකක් නැවත ධාවනයට</b></a> <code>16 December 2026</code></li>
-    <li><a href="News/2026-12-16/507738-a-norochcholai-wind-farm-under-repair-collapses-three-worker.md"><b>අලුත්වැඩියා කරමින් තිබූ නොරොච්චෝලේ සුළං බලාගාරයක් කඩා වැටෙයි: සේවකයින් තිදෙනෙක් මුදා ගැනේ</b></a> <code>16 December 2026</code></li>
-    <li><a href="News/2026-12-15/507390-krish-transaction-investigation-namal-rajapaksa-and-janaki-s.md"><b>ක්‍රිෂ් ගනුදෙනු විමර්ශනය: නාමල් රාජපක්ෂ සහ ජානකි සිරිවර්ධන ලබන 29 වැනිදා දක්වා යළිත් රිමාන්ඩ්</b></a> <code>15 December 2026</code></li>
   </ul>
 </details>
 
