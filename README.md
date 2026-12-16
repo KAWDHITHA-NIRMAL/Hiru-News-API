@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-16/507599-the-government-is-now-taking-revenge-even-on-non-academic-un.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797391995_2349581_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-16/507757-another-2-3-magnitude-earthquake-hits-badulla-area.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797433531_7434638_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>රජය විශ්වවිද්‍යාල අනධ්‍යන සේවකයන්ගෙන් පවා දැන් පළි ගන්නවා - විපක්ෂ නායක සජිත්</h2>
-<p><i>the government is now taking revenge even on non academic university employees opposition leader sajith</i></p>
+<h2>බදුල්ල, ප්‍රදේශයට තවත් රික්ටර් මාපක 2.3ක භූකම්පනයක්</h2>
+<p><i>another 2 3 magnitude earthquake hits badulla area</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-16&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-16/507599-the-government-is-now-taking-revenge-even-on-non-academic-un.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-16/507757-another-2-3-magnitude-earthquake-hits-badulla-area.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-16/507597-a-confidential-statement-from-the-former-secretary-in-the-si.md"><b>සිරිලිය නඩුවේ හිටපු ලේකම්වරියගෙන් රහස් ප්‍රකාශයක් අද</b></a> <code>16 December 2026</code></li>
-    <li><a href="News/2026-12-16/507589-pensions-for-1200-people-who-have-reached-the-age-of-100.md"><b>අවුරුදු 100 පැනපු 1,200කට පෙන්ෂන්</b></a> <code>16 December 2026</code></li>
-    <li><a href="News/2026-12-16/507588-22000-people-die-each-year-due-to-tobacco.md"><b>දුම්කොළ නිසා වසරකට 22,000 ක් මරුට</b></a> <code>16 December 2026</code></li>
-    <li><a href="News/2026-12-16/507582-compensation-of-up-to-rs-100000-for-farmland-damaged-by-heav.md"><b>අධික වර්ෂාවෙන් හානි වූ වගාබිම් සඳහා රුපියල් ලක්ෂයක් දක්වා වන්දි</b></a> <code>16 December 2026</code></li>
-    <li><a href="News/2026-12-16/507570-rain-exceeding-50-mm-in-many-areas-today.md"><b>අදත් ප්‍රදේශ රැසකට මිලිමීටර් 50 ඉක්මවූ වැසි</b></a> <code>16 December 2026</code></li>
+    <li><a href="News/2026-12-16/507754-earthquake-measuring-2-7-on-the-richter-scale-hits-badulla-h.md"><b>බදුල්ල, හාලිඇලට රික්ටර් මාපක 2.7ක භූකම්පනයක්</b></a> <code>16 December 2026</code></li>
+    <li><a href="News/2026-12-16/507749-a-village-will-be-built-in-ella-and-whites-will-be-given-coc.md"><b>''ඇල්ලේ කිතුල් ගම්මානයක් හදලා සුද්දන්ට පොල්කට්ටෙන් රා දෙනවා'' - ඇමති සමන්ත විද්‍යාරත්න</b></a> <code>16 December 2026</code></li>
+    <li><a href="News/2026-12-16/507742-two-trains-resume-service-between-colombo-fort-and-rambukkan.md"><b>කොළඹ කොටුව සහ රඹුක්කන අතර දුම්රිය දෙකක් නැවත ධාවනයට</b></a> <code>16 December 2026</code></li>
+    <li><a href="News/2026-12-16/507738-a-norochcholai-wind-farm-under-repair-collapses-three-worker.md"><b>අලුත්වැඩියා කරමින් තිබූ නොරොච්චෝලේ සුළං බලාගාරයක් කඩා වැටෙයි: සේවකයින් තිදෙනෙක් මුදා ගැනේ</b></a> <code>16 December 2026</code></li>
+    <li><a href="News/2026-12-15/507390-krish-transaction-investigation-namal-rajapaksa-and-janaki-s.md"><b>ක්‍රිෂ් ගනුදෙනු විමර්ශනය: නාමල් රාජපක්ෂ සහ ජානකි සිරිවර්ධන ලබන 29 වැනිදා දක්වා යළිත් රිමාන්ඩ්</b></a> <code>15 December 2026</code></li>
   </ul>
 </details>
 
