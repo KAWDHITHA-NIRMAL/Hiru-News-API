@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-12-15/507447-a-person-died-in-kotuwegoda-matara-after-a-dispute-escalated.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797323218_489202_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-16/507599-the-government-is-now-taking-revenge-even-on-non-academic-un.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797391995_2349581_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ආරවුලක් දුරදිග යෑමෙන් මාතර කොටුවේගොඩ පුද්ගලයෙක් මරුට</h2>
-<p><i>a person died in kotuwegoda matara after a dispute escalated</i></p>
+<h2>රජය විශ්වවිද්‍යාල අනධ්‍යන සේවකයන්ගෙන් පවා දැන් පළි ගන්නවා - විපක්ෂ නායක සජිත්</h2>
+<p><i>the government is now taking revenge even on non academic university employees opposition leader sajith</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-15&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-16&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-15/507447-a-person-died-in-kotuwegoda-matara-after-a-dispute-escalated.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-16/507599-the-government-is-now-taking-revenge-even-on-non-academic-un.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-15/507444-gmoa-postpones-strike-discussion-with-president-on-the-18th.md"><b>GMOA වැඩවර්ජනය කල් දමයි - ජනපති එක්ක 18 වැනිදා සාකච්ඡාවක්</b></a> <code>15 December 2026</code></li>
-    <li><a href="News/2026-12-15/507435-21-million-bribery-case-arjun-aloysius-and-the-four-suspects.md"><b>ලක්ෂ 210 අල්ලස් නඩුව: අර්ජුන් ඇලෝෂියස් සහ මෙන්ඩිස් සමාගමේ අධ්‍යක්ෂවරුන් ඇතුළු සැකකරුවන් සිව්දෙනා ලබන 29 වැනිදා දක්වා යළිත් රිමාන්ඩ්</b></a> <code>15 December 2026</code></li>
-    <li><a href="News/2026-12-15/507434-warning-of-strong-lightning-for-14-districts-today.md"><b>දිස්ත්‍රික්ක 14කට අද ප්‍රබල අකුණු ගැන අනතුරු ඇඟවීමක්</b></a> <code>15 December 2026</code></li>
-    <li><a href="News/2026-12-15/507431-further-evidence-hearing-in-the-money-laundering-case-agains.md"><b>යෝෂිත රාජපක්ෂට එරෙහි මුදල් විශුද්ධිකරණ නඩුවේ වැඩිදුර සාක්ෂි විභාගය ජනවාරි 20 දක්වා කල් තැබේ</b></a> <code>15 December 2026</code></li>
-    <li><a href="News/2026-12-15/507388-former-state-minister-dr-nalaka-godahewa-arrested-by-the-bri.md"><b>හිටපු රාජ්‍ය අමාත්‍ය ආචාර්ය නාලක ගොඩහේවා අල්ලස් කොමිසමේ අත්අඩංගුවට</b></a> <code>15 December 2026</code></li>
+    <li><a href="News/2026-12-16/507597-a-confidential-statement-from-the-former-secretary-in-the-si.md"><b>සිරිලිය නඩුවේ හිටපු ලේකම්වරියගෙන් රහස් ප්‍රකාශයක් අද</b></a> <code>16 December 2026</code></li>
+    <li><a href="News/2026-12-16/507589-pensions-for-1200-people-who-have-reached-the-age-of-100.md"><b>අවුරුදු 100 පැනපු 1,200කට පෙන්ෂන්</b></a> <code>16 December 2026</code></li>
+    <li><a href="News/2026-12-16/507588-22000-people-die-each-year-due-to-tobacco.md"><b>දුම්කොළ නිසා වසරකට 22,000 ක් මරුට</b></a> <code>16 December 2026</code></li>
+    <li><a href="News/2026-12-16/507582-compensation-of-up-to-rs-100000-for-farmland-damaged-by-heav.md"><b>අධික වර්ෂාවෙන් හානි වූ වගාබිම් සඳහා රුපියල් ලක්ෂයක් දක්වා වන්දි</b></a> <code>16 December 2026</code></li>
+    <li><a href="News/2026-12-16/507570-rain-exceeding-50-mm-in-many-areas-today.md"><b>අදත් ප්‍රදේශ රැසකට මිලිමීටර් 50 ඉක්මවූ වැසි</b></a> <code>16 December 2026</code></li>
   </ul>
 </details>
 
