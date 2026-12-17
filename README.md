@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-17/507793-suspect-arrested-with-9kg-of-drugs-found-in-a-house-in-horan.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797474879_5631048_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-17/507901-mp-hazara-joins-inspection-of-the-banwelduwa-kanhandiya-cana.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797497465_992883_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>හොරණ, ගෝනපොල නිවසක් තුළ තිබී මත්ද්‍රව්‍ය 9Kg ක් සමඟ සැකකරුවෙකු අත්අඩංගුවට</h2>
-<p><i>suspect arrested with 9kg of drugs found in a house in horana gonapola</i></p>
+<h2>ලක්ෂ 15කට අධික වියදමින් ප්‍රතිසංස්කරණය කළ බාන්වැල්දුව කන්හන්දිය ඇළ නිරීක්ෂණයට මන්ත්‍රී හසාරා එක්වෙයි</h2>
+<p><i>mp hazara joins inspection of the banwelduwa kanhandiya canal which was renovated at a cost of over 1 5 million rupees</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-17&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-17/507793-suspect-arrested-with-9kg-of-drugs-found-in-a-house-in-horan.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-17/507901-mp-hazara-joins-inspection-of-the-banwelduwa-kanhandiya-cana.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-17/507792-suspect-arrested-with-illegal-cigarettes-worth-over-140-mill.md"><b>කෝටි 14කට අධික වටිනාකමකින් යුත් නීති විරෝධී දුම්වැටි තොගයක් සමග සැකකරුවෙකු අත්අඩංගුවට</b></a> <code>17 December 2026</code></li>
-    <li><a href="News/2026-12-17/507788-court-order-on-debt-owed-to-hamilton-reserve-bank-i-m-f-moni.md"><b>හැමිල්ටන් රිසර්ව් බැංකුවට ගෙවිය යුතු ණය ගැන අධිකරණ නියෝගය අයි. එම්. එෆ් නිරීක්ෂණය කරයි</b></a> <code>17 December 2026</code></li>
-    <li><a href="News/2026-12-17/507779-500-new-job-opportunities-for-sri-lanka-in-russia-by-2027.md"><b>2027 වසර සඳහා රුසියාවේ නව රැකියා අවස්ථා 500ක් ශ්‍රී ලංකාවට</b></a> <code>17 December 2026</code></li>
-    <li><a href="News/2026-12-17/507778-showers-or-thundershowers-expected-in-several-areas-today.md"><b>ප්‍රදේශ කිහිපයකට අද දිනයේත් වැසි හෝ ගිගුරුම් සහිත වැසි</b></a> <code>17 December 2026</code></li>
-    <li><a href="News/2026-12-16/507754-earthquake-measuring-2-7-on-the-richter-scale-hits-badulla-h.md"><b>බදුල්ල, හාලිඇලට රික්ටර් මාපක 2.7ක භූකම්පනයක්</b></a> <code>16 December 2026</code></li>
+    <li><a href="News/2026-12-17/507891-initial-agreement-reached-to-make-approximately-200-litro-co.md"><b>ලිට්‍රෝ සමාගමේ මෑන් පවර් සේවකයින් 200 දෙනෙකු පමණ ස්ථිර කිරීමට මූලික එකඟත්වය</b></a> <code>17 December 2026</code></li>
+    <li><a href="News/2026-12-17/507881-annual-renewal-of-firearms-licenses-is-mandatory-police-head.md"><b>ගිනි අවි බලපත්‍ර වාර්ෂිකව අලුත් කිරීම අනිවාර්යයි - පොලිස් මූලස්ථානය</b></a> <code>17 December 2026</code></li>
+    <li><a href="News/2026-12-17/507877-risk-of-post-harvest-damage-to-fish.md"><b>මත්ස්‍ය පසු අස්වනු හානියට පත්වීමේ අවදානමක්</b></a> <code>17 December 2026</code></li>
+    <li><a href="News/2026-12-17/507874-evidence-hearing-in-disproportionate-assets-case-against-for.md"><b>හිටපු අමාත්‍ය මර්වින් සිල්වාට එරෙහි අයථා වත්කම් නඩුවේ සාක්ෂි විභාගය ජනවාරි 26 වැනිදාට</b></a> <code>17 December 2026</code></li>
+    <li><a href="News/2026-12-17/507821-why-did-earthquakes-occur-in-the-central-hills-professor-ath.md"><b>මධ්‍යම කඳුකරයේ භූ චලන ඇති වූයේ ඇයි? මහාචාර්ය අතුල සේනාරත්න හෙළි කරයි</b></a> <code>17 December 2026</code></li>
   </ul>
 </details>
 
