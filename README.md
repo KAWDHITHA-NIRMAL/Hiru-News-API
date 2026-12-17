@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-17/507901-mp-hazara-joins-inspection-of-the-banwelduwa-kanhandiya-cana.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797497465_992883_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-17/507983-kumana-national-park-which-was-temporarily-closed-will-reope.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797521149_5911639_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ලක්ෂ 15කට අධික වියදමින් ප්‍රතිසංස්කරණය කළ බාන්වැල්දුව කන්හන්දිය ඇළ නිරීක්ෂණයට මන්ත්‍රී හසාරා එක්වෙයි</h2>
-<p><i>mp hazara joins inspection of the banwelduwa kanhandiya canal which was renovated at a cost of over 1 5 million rupees</i></p>
+<h2>තාවකාලිකව වසා තැබූ "කුමන" ජාතික වනෝද්‍යානය ලබන 21 යළි විවෘත කෙරේ</h2>
+<p><i>kumana national park which was temporarily closed will reopen on the 21st</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-17&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-17/507901-mp-hazara-joins-inspection-of-the-banwelduwa-kanhandiya-cana.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-17/507983-kumana-national-park-which-was-temporarily-closed-will-reope.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,10 +43,10 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-17/507891-initial-agreement-reached-to-make-approximately-200-litro-co.md"><b>ලිට්‍රෝ සමාගමේ මෑන් පවර් සේවකයින් 200 දෙනෙකු පමණ ස්ථිර කිරීමට මූලික එකඟත්වය</b></a> <code>17 December 2026</code></li>
-    <li><a href="News/2026-12-17/507881-annual-renewal-of-firearms-licenses-is-mandatory-police-head.md"><b>ගිනි අවි බලපත්‍ර වාර්ෂිකව අලුත් කිරීම අනිවාර්යයි - පොලිස් මූලස්ථානය</b></a> <code>17 December 2026</code></li>
-    <li><a href="News/2026-12-17/507877-risk-of-post-harvest-damage-to-fish.md"><b>මත්ස්‍ය පසු අස්වනු හානියට පත්වීමේ අවදානමක්</b></a> <code>17 December 2026</code></li>
-    <li><a href="News/2026-12-17/507874-evidence-hearing-in-disproportionate-assets-case-against-for.md"><b>හිටපු අමාත්‍ය මර්වින් සිල්වාට එරෙහි අයථා වත්කම් නඩුවේ සාක්ෂි විභාගය ජනවාරි 26 වැනිදාට</b></a> <code>17 December 2026</code></li>
+    <li><a href="News/2026-12-17/507977-four-members-of-the-same-family-injured-in-kegalle-road-acci.md"><b>කෑගල්ලේ රිය අනතුරකින් එකම පවුලේ සිව්දෙනෙකුට තුවාල - පියාගේ තත්ත්වය බරපතලයි</b></a> <code>17 December 2026</code></li>
+    <li><a href="News/2026-12-17/507975-traffic-restrictions-in-panadura-area-due-to-galagoda-sri-ma.md"><b>ගලගොඩ ශ්‍රී මහා විහාරස්ථානයේ පෙරහැර මංගල්‍යය හේතුවෙන් පානදුර ප්‍රදේශයේ රථවාහන ගමනාගමනය සීමා කෙරේ</b></a> <code>17 December 2026</code></li>
+    <li><a href="News/2026-12-17/507974-court-of-appeal-allows-amendment-of-digital-id-petition.md"><b>ඩිජිටල් හැඳුනුම්පත් පෙත්සම සංශෝධනය කිරීමට අභියාචනාධිකරණයෙන් අවසර</b></a> <code>17 December 2026</code></li>
+    <li><a href="News/2026-12-17/507970-order-on-ravi-karunanayake-and-arjun-aloysius-petition-on-ja.md"><b>රවී කරුණානායක සහ අර්ජුන් ඇලෝසියස්ගේ පෙත්සම පිළිබඳ නියෝගය ජනවාරි 11 වැනිදා</b></a> <code>17 December 2026</code></li>
     <li><a href="News/2026-12-17/507821-why-did-earthquakes-occur-in-the-central-hills-professor-ath.md"><b>මධ්‍යම කඳුකරයේ භූ චලන ඇති වූයේ ඇයි? මහාචාර්ය අතුල සේනාරත්න හෙළි කරයි</b></a> <code>17 December 2026</code></li>
   </ul>
 </details>
