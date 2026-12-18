@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-18/508108-bilateral-talks-between-sri-lankan-and-russian-foreign-minis.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797582678_6977598_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-18/508228-the-government-is-not-prepared-to-embark-on-an-economic-path.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797612222_8354656_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ශ්‍රී ලංකා - රුසියා විදේශ අමාත්‍යවරු අතර ද්විපාර්ශ්වික සාකච්ඡා</h2>
-<p><i>bilateral talks between sri lankan and russian foreign ministers</i></p>
+<h2>''යළිත් රටට අහිතකර ආර්ථික මාවතකට පිවිසීමට රජය සූදානම් නෑ" ජනපති වෛද්‍ය සංගමය හමුවේ අවධාරණය කරයි</h2>
+<p><i>the government is not prepared to embark on an economic path that is detrimental to the country again president emphasizes to the medical association</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-18&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-18/508108-bilateral-talks-between-sri-lankan-and-russian-foreign-minis.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-18/508228-the-government-is-not-prepared-to-embark-on-an-economic-path.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-18/508105-rain-conditions-to-increase-in-the-next-few-days-from-today.md"><b>අද සිට ඉදිරි දින කිහිපය තුළ වැසි තත්ත්වයේ ඉහළ යාමක්</b></a> <code>18 December 2026</code></li>
-    <li><a href="News/2026-12-18/508104-air-quality-declines-again.md"><b>වායු ගුණාත්මක තත්ත්වය යළි පහළට</b></a> <code>18 December 2026</code></li>
-    <li><a href="News/2026-12-18/508091-additional-forest-officer-arrested-for-accepting-a-bribe-of-.md"><b>රු. 50,000ක අල්ලසක් ලබාගත් අතිරේක බීට්ටු වන නිලධාරියෙකු අත්අඩංගුවට</b></a> <code>18 December 2026</code></li>
-    <li><a href="News/2026-12-18/508088-sri-lanka-has-until-january-11-to-notify-hamilton-bank-of-lo.md"><b>හැමිල්ටන් බැංකුවට ණය පැහැර හැරීම ගැන දැනුම් දෙන්න ශ්‍රී ලංකාවට ජනවාරි 11 දක්වා කාලයක්</b></a> <code>18 December 2026</code></li>
-    <li><a href="News/2026-12-18/508055-diana-gamage-sentenced-to-one-year-in-prison-for-preparing-a.md"><b>කූඨ ලේඛන ඉදිරිපත් කර ජාතික හැඳුනුම්පතක් සකස් කළ ඩයනා ගමගේට වසරක සිරඳඬුවම්</b></a> <code>18 December 2026</code></li>
+    <li><a href="News/2026-12-18/508222-a-special-discussion-on-the-current-status-of-the-dighavapi-.md"><b>දීඝවාපි මහා සෑයේ වත්මන් තත්ත්වය සහ එහි සංරක්ෂණ කටයුතු පිළිබඳ විශේෂ සාකච්ඡාවක් ජනපති ප්‍රධානත්වයෙන්</b></a> <code>18 December 2026</code></li>
+    <li><a href="News/2026-12-18/508218-fuel-leaks-from-burning-ship-risk-of-impact-on-sri-lankan-se.md"><b>ගිනිගත් නෞකාවෙන් ඉන්ධන කාන්දු වෙයි - ශ්‍රී ලංකා මුහුදටත් බලපෑම් ඇතිවීමේ අවදානමක්</b></a> <code>18 December 2026</code></li>
+    <li><a href="News/2026-12-18/508215-discussion-with-president-was-positive-gmoa.md"><b>ජනපති සමග කළ සාකච්ඡාව සාධනීයයි - GMOA</b></a> <code>18 December 2026</code></li>
+    <li><a href="News/2026-12-18/508211-the-morgue-is-being-built-in-a-way-that-allows-people-to-sta.md"><b>"චූන් එකේ ඉන්න පුළුවන් විදිහට මෝචරියත් හදනවා" - නි. ඇමති නාමල් කරුණාරත්න</b></a> <code>18 December 2026</code></li>
+    <li><a href="News/2026-12-18/508206-a-low-pressure-area-southeast-of-hambantota.md"><b>හම්බන්තොටට ගිනිකොනින් අඩු පීඩන කලාපයක්</b></a> <code>18 December 2026</code></li>
   </ul>
 </details>
 
