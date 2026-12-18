@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-18/508007-decisive-discussion-between-president-and-gmoa-today.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797560371_8107181_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-18/508108-bilateral-talks-between-sri-lankan-and-russian-foreign-minis.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797582678_6977598_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ජනපති සහ GMOA අතර තීරණාත්මක සාකච්ඡාව අද</h2>
-<p><i>decisive discussion between president and gmoa today</i></p>
+<h2>ශ්‍රී ලංකා - රුසියා විදේශ අමාත්‍යවරු අතර ද්විපාර්ශ්වික සාකච්ඡා</h2>
+<p><i>bilateral talks between sri lankan and russian foreign ministers</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-18&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-18/508007-decisive-discussion-between-president-and-gmoa-today.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-18/508108-bilateral-talks-between-sri-lankan-and-russian-foreign-minis.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-18/508000-son-dies-in-wattegama-father-son-clash-father-arrested.md"><b>වත්තේගම පිය–පුතු ගැටුමෙන් පුතා මරුට – පියා අත්අඩංගුවට</b></a> <code>18 December 2026</code></li>
-    <li><a href="News/2026-12-18/507998-french-national-dies-after-being-caught-in-a-rip-current-in-.md"><b>දලවැල්ල මුහුදේ දියවැලකට හසු වූ ප්‍රංශ ජාතිකයෙක් මරුට</b></a> <code>18 December 2026</code></li>
-    <li><a href="News/2026-12-18/507995-showers-or-thundershowers-expected-in-the-eastern-central-uv.md"><b>නැගෙනහිර, මධ්‍යම, ඌව සහ දකුණු පළාත්වලත් පොළොන්නරුව දිස්ත්‍රික්කයටත් අද දිනයේ වැසි හෝ ගිගුරුම් සහිත වැසි</b></a> <code>18 December 2026</code></li>
-    <li><a href="News/2026-12-18/507994-varuna-reveals-in-hiru-balaya-about-a-group-of-ministers-enj.md"><b>කොළඹ සුර සැප විඳින ඇමති කල්ලියක් ගැන හිරු බලයේදී වරුණගෙන් අනාවරණයක්</b></a> <code>18 December 2026</code></li>
-    <li><a href="News/2026-12-17/507841-former-treasurer-of-siriliya-saviya-organization-arrested-by.md"><b>'සිරිලිය සවිය' සංවිධානයේ හිටපු භාණ්ඩාගාරික අල්ලස් කොමිසමේ අත්අඩංගුවට</b></a> <code>17 December 2026</code></li>
+    <li><a href="News/2026-12-18/508105-rain-conditions-to-increase-in-the-next-few-days-from-today.md"><b>අද සිට ඉදිරි දින කිහිපය තුළ වැසි තත්ත්වයේ ඉහළ යාමක්</b></a> <code>18 December 2026</code></li>
+    <li><a href="News/2026-12-18/508104-air-quality-declines-again.md"><b>වායු ගුණාත්මක තත්ත්වය යළි පහළට</b></a> <code>18 December 2026</code></li>
+    <li><a href="News/2026-12-18/508091-additional-forest-officer-arrested-for-accepting-a-bribe-of-.md"><b>රු. 50,000ක අල්ලසක් ලබාගත් අතිරේක බීට්ටු වන නිලධාරියෙකු අත්අඩංගුවට</b></a> <code>18 December 2026</code></li>
+    <li><a href="News/2026-12-18/508088-sri-lanka-has-until-january-11-to-notify-hamilton-bank-of-lo.md"><b>හැමිල්ටන් බැංකුවට ණය පැහැර හැරීම ගැන දැනුම් දෙන්න ශ්‍රී ලංකාවට ජනවාරි 11 දක්වා කාලයක්</b></a> <code>18 December 2026</code></li>
+    <li><a href="News/2026-12-18/508055-diana-gamage-sentenced-to-one-year-in-prison-for-preparing-a.md"><b>කූඨ ලේඛන ඉදිරිපත් කර ජාතික හැඳුනුම්පතක් සකස් කළ ඩයනා ගමගේට වසරක සිරඳඬුවම්</b></a> <code>18 December 2026</code></li>
   </ul>
 </details>
 
