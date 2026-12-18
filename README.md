@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-18/507994-varuna-reveals-in-hiru-balaya-about-a-group-of-ministers-enj.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797536903_6895999_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-18/508007-decisive-discussion-between-president-and-gmoa-today.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797560371_8107181_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>කොළඹ සුර සැප විඳින ඇමති කල්ලියක් ගැන හිරු බලයේදී වරුණගෙන් අනාවරණයක්</h2>
-<p><i>varuna reveals in hiru balaya about a group of ministers enjoying luxury in colombo</i></p>
+<h2>ජනපති සහ GMOA අතර තීරණාත්මක සාකච්ඡාව අද</h2>
+<p><i>decisive discussion between president and gmoa today</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-18&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-18/507994-varuna-reveals-in-hiru-balaya-about-a-group-of-ministers-enj.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-18/508007-decisive-discussion-between-president-and-gmoa-today.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-17/507991-discussion-between-the-president-and-the-public-service-unit.md"><b>ජනපති සහ රාජ්‍ය සේවා එක්සත් හෙද සංගමය අතර සාකච්ඡාවක්</b></a> <code>17 December 2026</code></li>
-    <li><a href="News/2026-12-17/507989-rice-and-coconut-prices-have-not-increased-you-can-eat-cocon.md"><b>"හාල් - පොල් මිල ඉහළ ගිහින් නෑ.. පොල් සම්බෝලයි, බතුයි හරි කන්න පුළුවන්" - ඇමති ලාල්කාන්ත</b></a> <code>17 December 2026</code></li>
-    <li><a href="News/2026-12-17/507985-minister-handunnetti-says-requests-should-be-made-to-the-sys.md"><b>සේවක දීමනා ගැන ක්‍රමවේදයට ඉල්ලීම් කරන්නැයි අමාත්‍ය හඳුන්නෙත්ති කියයි</b></a> <code>17 December 2026</code></li>
-    <li><a href="News/2026-12-17/507983-kumana-national-park-which-was-temporarily-closed-will-reope.md"><b>තාවකාලිකව වසා තැබූ "කුමන" ජාතික වනෝද්‍යානය ලබන 21 යළි විවෘත කෙරේ</b></a> <code>17 December 2026</code></li>
-    <li><a href="News/2026-12-17/507821-why-did-earthquakes-occur-in-the-central-hills-professor-ath.md"><b>මධ්‍යම කඳුකරයේ භූ චලන ඇති වූයේ ඇයි? මහාචාර්ය අතුල සේනාරත්න හෙළි කරයි</b></a> <code>17 December 2026</code></li>
+    <li><a href="News/2026-12-18/508000-son-dies-in-wattegama-father-son-clash-father-arrested.md"><b>වත්තේගම පිය–පුතු ගැටුමෙන් පුතා මරුට – පියා අත්අඩංගුවට</b></a> <code>18 December 2026</code></li>
+    <li><a href="News/2026-12-18/507998-french-national-dies-after-being-caught-in-a-rip-current-in-.md"><b>දලවැල්ල මුහුදේ දියවැලකට හසු වූ ප්‍රංශ ජාතිකයෙක් මරුට</b></a> <code>18 December 2026</code></li>
+    <li><a href="News/2026-12-18/507995-showers-or-thundershowers-expected-in-the-eastern-central-uv.md"><b>නැගෙනහිර, මධ්‍යම, ඌව සහ දකුණු පළාත්වලත් පොළොන්නරුව දිස්ත්‍රික්කයටත් අද දිනයේ වැසි හෝ ගිගුරුම් සහිත වැසි</b></a> <code>18 December 2026</code></li>
+    <li><a href="News/2026-12-18/507994-varuna-reveals-in-hiru-balaya-about-a-group-of-ministers-enj.md"><b>කොළඹ සුර සැප විඳින ඇමති කල්ලියක් ගැන හිරු බලයේදී වරුණගෙන් අනාවරණයක්</b></a> <code>18 December 2026</code></li>
+    <li><a href="News/2026-12-17/507841-former-treasurer-of-siriliya-saviya-organization-arrested-by.md"><b>'සිරිලිය සවිය' සංවිධානයේ හිටපු භාණ්ඩාගාරික අල්ලස් කොමිසමේ අත්අඩංගුවට</b></a> <code>17 December 2026</code></li>
   </ul>
 </details>
 
