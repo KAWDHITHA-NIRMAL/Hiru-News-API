@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-12-19/508404-signs-of-regulations-on-childrens-internet-prime-minister-gi.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797703283_7837004_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-20/508405-the-number-of-people-joining-online-three-wheeler-services-h.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797706253_9054293_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>දරුවන්ගේ අන්තර්ජාලයට නීති වැටෙන ලකුණු ඔන්ලයින් ආරක්ෂාව ගැන වටමේස සාකච්ඡාවේදී අගමැතිනියගෙන් ඉඟි</h2>
-<p><i>signs of regulations on childrens internet prime minister gives hints at roundtable discussion on online safety</i></p>
+<h2>ආර්ථික දුෂ්කරතා හමුවේ ඔන්ලයින් ත්‍රිරෝද රථ සේවාවලට එක්වන පිරිස ඉහළට</h2>
+<p><i>the number of people joining online three wheeler services has increased in the face of economic difficulties</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-19&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-20&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-19/508404-signs-of-regulations-on-childrens-internet-prime-minister-gi.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-20/508405-the-number-of-people-joining-online-three-wheeler-services-h.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,10 +43,10 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-19/508404-signs-of-regulations-on-childrens-internet-prime-minister-gi.md"><b>දරුවන්ගේ අන්තර්ජාලයට නීති වැටෙන ලකුණු ඔන්ලයින් ආරක්ෂාව ගැන වටමේස සාකච්ඡාවේදී අගමැතිනියගෙන් ඉඟි</b></a> <code>19 December 2026</code></li>
     <li><a href="News/2026-12-19/508401-even-if-the-paddy-field-is-harvested-the-farmer-is-always-po.md"><b>"කුඹුරු හෑවත් ගොවියා හැමදාම දුප්පත්.. දැන් මම හොඳට ඉන්නවානේ.. අවුලක් නෑ" - ඇමති ලාල්කාන්ත</b></a> <code>19 December 2026</code></li>
     <li><a href="News/2026-12-19/508393-the-colombo-bound-lane-on-the-galle-road-in-wellawatte-will-.md"><b>වැල්ලවත්තේ ගාලු පාරේ කොළඹ දෙසට පිවිසෙන මංතීරුව අද රාත්‍රී 10 සිට වැසේ</b></a> <code>19 December 2026</code></li>
-    <li><a href="News/2026-12-19/508392-there-is-a-risk-that-the-low-pressure-area-will-become-a-dep.md"><b>අඩු පීඩන කලාපය ලබන 21 වැනිදා වනවිට පීඩන අවපාතයක් වීමේ අවදානමක්</b></a> <code>19 December 2026</code></li>
-    <li><a href="News/2026-12-19/508390-four-school-students-arrested-for-drunken-disorderly-conduct.md"><b>බීමත්ව කලහකාරී ලෙස හැසිරුණු පාසල් සිසුන් සිව්දෙනෙකු අත්අඩංගුවට</b></a> <code>19 December 2026</code></li>
+    <li><a href="News/2026-12-19/508392-low-pressure-area-at-risk-of-becoming-a-depression-by-the-21.md"><b>අඩු පීඩන කලාපය ලබන 21 වැනිදා වනවිට පීඩන අවපාතයක් වීමේ අවදානමක්</b></a> <code>19 December 2026</code></li>
     <li><a href="News/2026-12-19/508292-shooting-at-galle-railway-station.md"><b>ගාල්ල දුම්රිය ස්ථානයේ වෙඩි තැබීමක්</b></a> <code>19 December 2026</code></li>
   </ul>
 </details>
