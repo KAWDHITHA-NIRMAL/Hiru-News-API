@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-19/508329-minuwangoda-satara-maha-devalaya-perahera-today-special-traf.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797666907_7376467_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-19/508390-four-school-students-arrested-for-drunken-disorderly-conduct.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797689272_8846158_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>මිනුවන්ගොඩ සතර මහා දේවාලයේ පෙරහර අද: පස්වරු 5.00 සිට රාත්‍රී 11.30 දක්වා විශේෂ රථවාහන සැලැස්මක්</h2>
-<p><i>minuwangoda satara maha devalaya perahera today special traffic plan from 5 00 pm to 11 30 pm</i></p>
+<h2>බීමත්ව කලහකාරී ලෙස හැසිරුණු පාසල් සිසුන් සිව්දෙනෙකු අත්අඩංගුවට</h2>
+<p><i>four school students arrested for drunken disorderly conduct</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-19&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-19/508329-minuwangoda-satara-maha-devalaya-perahera-today-special-traf.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-19/508390-four-school-students-arrested-for-drunken-disorderly-conduct.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,10 +43,10 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-19/508327-information-has-also-emerged-about-the-many-crimes-carried-o.md"><b>මෙරටට රැගෙන ආ SF ජගත් මෙහෙයවූ අපරාධ රැසක් ගැනත් තොරතුරු එළියට</b></a> <code>19 December 2026</code></li>
-    <li><a href="News/2026-12-19/508316-chicken-and-eggs-available-to-consumers-without-price-hike-d.md"><b>උත්සව සමයේදී මිල වැඩිවීමකින් තොරව කුකුළු මස් හා බිත්තර පාරිභෝගිකයන්ට</b></a> <code>19 December 2026</code></li>
-    <li><a href="News/2026-12-19/508306-man-injured-in-shooting-at-galle-railway-station-dies.md"><b>ගාල්ල දුම්රිය ස්ථානයේ වෙඩි තැබීමෙන් තුවාල ලැබූ පුද්ගලයා ජීවිතක්ෂයට</b></a> <code>19 December 2026</code></li>
-    <li><a href="News/2026-12-19/508295-100-kilos-of-heroin-worth-rs-2-billion-seized-from-the-south.md"><b>දකුණු මුහුදෙන් රුපියල් බිලියන 02ක හෙරොයින් කිලෝ 100ක්</b></a> <code>19 December 2026</code></li>
+    <li><a href="News/2026-12-19/508376-where-will-you-get-25000-there-is-no-way-to-give-it-to-those.md"><b>"25,000ක් කොහෙන් දෙන්නද? ඉල්ලුවට දෙන්න විදිහක් නෑ" - නි. ඇමති ජයසිංහ රාජ්‍ය සේවකයින්ට කියයි</b></a> <code>19 December 2026</code></li>
+    <li><a href="News/2026-12-19/508375-no-matter-what-anyone-says-this-is-a-working-government-depu.md"><b>"කවුරු මොනවා කිව්වත් මේක වැඩ කරන ආණ්ඩුවක්" - නි. ඇමති ටී.බී. සරත්</b></a> <code>19 December 2026</code></li>
+    <li><a href="News/2026-12-19/508365-a-motorcycle-and-a-car-suspected-of-being-involved-in-the-ga.md"><b>ගාල්ල දුම්රිය ස්ථානයේ ඝාතනයට සම්බන්ධ බවට සැක යතුරුපැදියක් සහ මෝටර් රථයක් සොයාගැනේ</b></a> <code>19 December 2026</code></li>
+    <li><a href="News/2026-12-19/508359-three-youths-arrested-for-engaging-in-a-high-speed-motorcycl.md"><b>අධිවේගී යතුරුපැදි ධාවන තරගයක නිරත වූ තරුණයින් තිදෙනෙකු අත්අඩංගුවට</b></a> <code>19 December 2026</code></li>
     <li><a href="News/2026-12-19/508292-shooting-at-galle-railway-station.md"><b>ගාල්ල දුම්රිය ස්ථානයේ වෙඩි තැබීමක්</b></a> <code>19 December 2026</code></li>
   </ul>
 </details>
