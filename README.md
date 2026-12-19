@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-19/508249-110-out-of-275-inscriptions-have-not-yet-been-published-a-re.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797647383_544492_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-19/508329-minuwangoda-satara-maha-devalaya-perahera-today-special-traf.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797666907_7376467_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ශිලා ලේඛන 275න් 110ක් තවමත් ප්‍රකාශයට පත්කර නැහැ - පුරාවිද්‍යාවේ ප්‍රමාදයක් ගැන හෙළිදරව්වක්</h2>
-<p><i>110 out of 275 inscriptions have not yet been published a revelation about a delay in archaeology</i></p>
+<h2>මිනුවන්ගොඩ සතර මහා දේවාලයේ පෙරහර අද: පස්වරු 5.00 සිට රාත්‍රී 11.30 දක්වා විශේෂ රථවාහන සැලැස්මක්</h2>
+<p><i>minuwangoda satara maha devalaya perahera today special traffic plan from 5 00 pm to 11 30 pm</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-19&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-19/508249-110-out-of-275-inscriptions-have-not-yet-been-published-a-re.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-19/508329-minuwangoda-satara-maha-devalaya-perahera-today-special-traf.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-19/508246-sri-lanka-and-india-resume-talks-on-etca-agreement.md"><b>එට්කා ගිවිසුම ගැන ශ්‍රී ලංකාව සහ ඉන්දියාව අතර යළි සාකච්ඡා</b></a> <code>19 December 2026</code></li>
-    <li><a href="News/2026-12-19/508244-navy-seizes-multi-day-vessel-carrying-four-suspected-narcoti.md"><b>දෙවුන්දරට ඔබ්බෙන් මුහුදේදී මත්ද්‍රව්‍ය ඇතැයි සැක උර හතරක් රැගත් බහුදින යාත්‍රාවක් නාවික හමුදා භාරයට</b></a> <code>19 December 2026</code></li>
-    <li><a href="News/2026-12-19/508243-focus-on-strengthening-parliamentary-relations-between-sri-l.md"><b>ශ්‍රී ලංකාව සහ රුසියාව අතර පාර්ලිමේන්තු සබඳතා ශක්තිමත් කිරීමට අවධානය</b></a> <code>19 December 2026</code></li>
-    <li><a href="News/2026-12-19/508241-s-f-jagath-said-to-be-one-of-ganemulla-sanjeewas-main-discip.md"><b>ගනේමුල්ල සංජීවගේ ප්‍රධාන ගෝලයෙකු බව කියන S.F. ජගත් මෙරටට රැගෙන එයි</b></a> <code>19 December 2026</code></li>
-    <li><a href="News/2026-12-18/508218-fuel-leaks-from-burning-ship-risk-of-impact-on-sri-lankan-se.md"><b>ගිනිගත් නෞකාවෙන් ඉන්ධන කාන්දු වෙයි - ශ්‍රී ලංකා මුහුදටත් බලපෑම් ඇතිවීමේ අවදානමක්</b></a> <code>18 December 2026</code></li>
+    <li><a href="News/2026-12-19/508327-information-has-also-emerged-about-the-many-crimes-carried-o.md"><b>මෙරටට රැගෙන ආ SF ජගත් මෙහෙයවූ අපරාධ රැසක් ගැනත් තොරතුරු එළියට</b></a> <code>19 December 2026</code></li>
+    <li><a href="News/2026-12-19/508316-chicken-and-eggs-available-to-consumers-without-price-hike-d.md"><b>උත්සව සමයේදී මිල වැඩිවීමකින් තොරව කුකුළු මස් හා බිත්තර පාරිභෝගිකයන්ට</b></a> <code>19 December 2026</code></li>
+    <li><a href="News/2026-12-19/508306-man-injured-in-shooting-at-galle-railway-station-dies.md"><b>ගාල්ල දුම්රිය ස්ථානයේ වෙඩි තැබීමෙන් තුවාල ලැබූ පුද්ගලයා ජීවිතක්ෂයට</b></a> <code>19 December 2026</code></li>
+    <li><a href="News/2026-12-19/508295-100-kilos-of-heroin-worth-rs-2-billion-seized-from-the-south.md"><b>දකුණු මුහුදෙන් රුපියල් බිලියන 02ක හෙරොයින් කිලෝ 100ක්</b></a> <code>19 December 2026</code></li>
+    <li><a href="News/2026-12-19/508292-shooting-at-galle-railway-station.md"><b>ගාල්ල දුම්රිය ස්ථානයේ වෙඩි තැබීමක්</b></a> <code>19 December 2026</code></li>
   </ul>
 </details>
 
