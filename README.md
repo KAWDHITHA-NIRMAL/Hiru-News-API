@@ -43,7 +43,7 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-19/508404-signs-of-regulations-on-childrens-internet-prime-minister-gi.md"><b>දරුවන්ගේ අන්තර්ජාලයට නීති වැටෙන ලකුණු ඔන්ලයින් ආරක්ෂාව ගැන වටමේස සාකච්ඡාවේදී අගමැතිනියගෙන් ඉඟි</b></a> <code>19 December 2026</code></li>
+    <li><a href="News/2026-12-19/508404-signs-of-laws-being-imposed-on-childrens-internet-prime-mini.md"><b>දරුවන්ගේ අන්තර්ජාලයට නීති වැටෙන ලකුණු ඔන්ලයින් ආරක්ෂාව ගැන වටමේස සාකච්ඡාවේදී අගමැතිනියගෙන් ඉඟි</b></a> <code>19 December 2026</code></li>
     <li><a href="News/2026-12-19/508401-even-if-the-paddy-field-is-harvested-the-farmer-is-always-po.md"><b>"කුඹුරු හෑවත් ගොවියා හැමදාම දුප්පත්.. දැන් මම හොඳට ඉන්නවානේ.. අවුලක් නෑ" - ඇමති ලාල්කාන්ත</b></a> <code>19 December 2026</code></li>
     <li><a href="News/2026-12-19/508393-the-colombo-bound-lane-on-the-galle-road-in-wellawatte-will-.md"><b>වැල්ලවත්තේ ගාලු පාරේ කොළඹ දෙසට පිවිසෙන මංතීරුව අද රාත්‍රී 10 සිට වැසේ</b></a> <code>19 December 2026</code></li>
     <li><a href="News/2026-12-19/508392-low-pressure-area-at-risk-of-becoming-a-depression-by-the-21.md"><b>අඩු පීඩන කලාපය ලබන 21 වැනිදා වනවිට පීඩන අවපාතයක් වීමේ අවදානමක්</b></a> <code>19 December 2026</code></li>
