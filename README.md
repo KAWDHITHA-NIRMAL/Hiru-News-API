@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-20/508405-the-number-of-people-joining-online-three-wheeler-services-h.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797706253_9054293_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-20/508442-plans-to-increase-hambantota-ports-container-capacity-to-2-m.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797741161_584726_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ආර්ථික දුෂ්කරතා හමුවේ ඔන්ලයින් ත්‍රිරෝද රථ සේවාවලට එක්වන පිරිස ඉහළට</h2>
-<p><i>the number of people joining online three wheeler services has increased in the face of economic difficulties</i></p>
+<h2>හම්බන්තොට වරායේ බහාලුම් ධාරිතාව වසරකට TEU මිලියන 2ක් දක්වා ඉහළ නැංවීමට සැලසුම්</h2>
+<p><i>plans to increase hambantota ports container capacity to 2 million teus per year</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-20&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-20/508405-the-number-of-people-joining-online-three-wheeler-services-h.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-20/508442-plans-to-increase-hambantota-ports-container-capacity-to-2-m.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-19/508404-signs-of-laws-being-imposed-on-childrens-internet-prime-mini.md"><b>දරුවන්ගේ අන්තර්ජාලයට නීති වැටෙන ලකුණු ඔන්ලයින් ආරක්ෂාව ගැන වටමේස සාකච්ඡාවේදී අගමැතිනියගෙන් ඉඟි</b></a> <code>19 December 2026</code></li>
-    <li><a href="News/2026-12-19/508401-even-if-the-paddy-field-is-harvested-the-farmer-is-always-po.md"><b>"කුඹුරු හෑවත් ගොවියා හැමදාම දුප්පත්.. දැන් මම හොඳට ඉන්නවානේ.. අවුලක් නෑ" - ඇමති ලාල්කාන්ත</b></a> <code>19 December 2026</code></li>
-    <li><a href="News/2026-12-19/508393-the-colombo-bound-lane-on-the-galle-road-in-wellawatte-will-.md"><b>වැල්ලවත්තේ ගාලු පාරේ කොළඹ දෙසට පිවිසෙන මංතීරුව අද රාත්‍රී 10 සිට වැසේ</b></a> <code>19 December 2026</code></li>
+    <li><a href="News/2026-12-20/508437-sea-areas-are-becoming-very-rough-warning-to-the-fishing-and.md"><b>මුහුදු ප්‍රදේශ ඉතා රළු වෙයි – ධීවර සහ නාවික ප්‍රජාවට අනතුරු ඇඟවීමක්</b></a> <code>20 December 2026</code></li>
+    <li><a href="News/2026-12-20/508433-cid-arrests-army-lieutenant-colonel-in-eravur-to-colombo-for.md"><b>එරාවුර්හිදී යුද හමුදා ලුතිනන් කර්නල්වරයෙකු CID අත්අඩංගුවට : වැඩිදුර විමර්ශන සඳහා කොළඹට</b></a> <code>20 December 2026</code></li>
+    <li><a href="News/2026-12-20/508426-75000-local-seeds-airlifted-to-132-acres-in-horowpothana.md"><b>හොරොව්පොතානේ අක්කර 132කට ගුවනින් දේශීය බීජ 75,000ක්</b></a> <code>20 December 2026</code></li>
+    <li><a href="News/2026-12-20/508422-foreign-minister-vijitha-herath-on-an-official-visit-to-rwan.md"><b>විදේශ කටයුතු අමාත්‍ය විජිත හේරත් රුවන්ඩාවේ නිල සංචාරයකට</b></a> <code>20 December 2026</code></li>
     <li><a href="News/2026-12-19/508392-low-pressure-area-at-risk-of-becoming-a-depression-by-the-21.md"><b>අඩු පීඩන කලාපය ලබන 21 වැනිදා වනවිට පීඩන අවපාතයක් වීමේ අවදානමක්</b></a> <code>19 December 2026</code></li>
-    <li><a href="News/2026-12-19/508292-shooting-at-galle-railway-station.md"><b>ගාල්ල දුම්රිය ස්ථානයේ වෙඩි තැබීමක්</b></a> <code>19 December 2026</code></li>
   </ul>
 </details>
 
