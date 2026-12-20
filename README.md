@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-20/508442-plans-to-increase-hambantota-ports-container-capacity-to-2-m.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797741161_584726_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-20/508526-justices-of-the-peace-have-been-subjected-to-numerous-restri.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797762236_5130055_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>හම්බන්තොට වරායේ බහාලුම් ධාරිතාව වසරකට TEU මිලියන 2ක් දක්වා ඉහළ නැංවීමට සැලසුම්</h2>
-<p><i>plans to increase hambantota ports container capacity to 2 million teus per year</i></p>
+<h2>මන්ත්‍රීවරුන්ටවත් නොමැති සීමා බන්ධන රැසකට සාම විනිසුරුවන් ලක් කරලා - විපක්ෂ නායක සජිත්</h2>
+<p><i>justices of the peace have been subjected to numerous restrictions that even mps do not have opposition leader sajith</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-20&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-20/508442-plans-to-increase-hambantota-ports-container-capacity-to-2-m.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-20/508526-justices-of-the-peace-have-been-subjected-to-numerous-restri.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-20/508437-sea-areas-are-becoming-very-rough-warning-to-the-fishing-and.md"><b>මුහුදු ප්‍රදේශ ඉතා රළු වෙයි – ධීවර සහ නාවික ප්‍රජාවට අනතුරු ඇඟවීමක්</b></a> <code>20 December 2026</code></li>
-    <li><a href="News/2026-12-20/508433-cid-arrests-army-lieutenant-colonel-in-eravur-to-colombo-for.md"><b>එරාවුර්හිදී යුද හමුදා ලුතිනන් කර්නල්වරයෙකු CID අත්අඩංගුවට : වැඩිදුර විමර්ශන සඳහා කොළඹට</b></a> <code>20 December 2026</code></li>
-    <li><a href="News/2026-12-20/508426-75000-local-seeds-airlifted-to-132-acres-in-horowpothana.md"><b>හොරොව්පොතානේ අක්කර 132කට ගුවනින් දේශීය බීජ 75,000ක්</b></a> <code>20 December 2026</code></li>
-    <li><a href="News/2026-12-20/508422-foreign-minister-vijitha-herath-on-an-official-visit-to-rwan.md"><b>විදේශ කටයුතු අමාත්‍ය විජිත හේරත් රුවන්ඩාවේ නිල සංචාරයකට</b></a> <code>20 December 2026</code></li>
-    <li><a href="News/2026-12-19/508392-low-pressure-area-at-risk-of-becoming-a-depression-by-the-21.md"><b>අඩු පීඩන කලාපය ලබන 21 වැනිදා වනවිට පීඩන අවපාතයක් වීමේ අවදානමක්</b></a> <code>19 December 2026</code></li>
+    <li><a href="News/2026-12-20/508520-72-hour-detention-order-for-lieutenant-colonel-arrested-on-s.md"><b>පාස්කු ප්‍රහාරයට ආධාර අනුබල දුන් බවට සැකපිට අත්අඩංගුවට ගත් ලුතිනන් කර්නල්වරයාට පැය 72ක රැඳවුම් නියෝග</b></a> <code>20 December 2026</code></li>
+    <li><a href="News/2026-12-20/508518-matale-residents-protest-to-have-roads-and-drains-repaired.md"><b>පාරයි කාණුවයි හදලා දෙන්න මාතලේ ප්‍රදේශවාසීන් විරෝධතාවයක</b></a> <code>20 December 2026</code></li>
+    <li><a href="News/2026-12-20/508503-gta-vi-banned-in-iran-due-to-violence-and-adult-content.md"><b>ප්‍රචණ්ඩත්වය සහ වැඩිහිටි අන්තර්ගතය හේතුවෙන් ඉරානයේ GTA VI තහනම්</b></a> <code>20 December 2026</code></li>
+    <li><a href="News/2026-12-20/508501-sri-lanka-slips-down-in-odi-rankings-after-defeat-to-india.md"><b>ඉන්දියාව හමුවේ ලැබූ පරාජයෙන් පසු ශ්‍රී ලංකාව එක්දින ශ්‍රේණිගත කිරීම්වල පහළට</b></a> <code>20 December 2026</code></li>
+    <li><a href="News/2026-12-20/508485-heavy-rain-in-many-areas-until-tomorrow-morning-weather-warn.md"><b>හෙට පෙරවරුව දක්වා ප්‍රදේශ රැසකට අධික වැසි – කාලගුණයෙන් අනතුරු ඇඟවීමක්</b></a> <code>20 December 2026</code></li>
   </ul>
 </details>
 
