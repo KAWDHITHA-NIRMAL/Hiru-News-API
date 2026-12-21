@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-12-20/508579-we-make-many-mistakes-and-then-some-people-call-me-and-say-m.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797791371_3813909_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-21/508582-a-young-man-died-after-a-car-collided-with-a-container-in-go.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797816792_164864_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අපිට ඕන තරම් වරදිනවා.. එතකොට සමහරු මට කෝල් කරලා කියනවා - ඇමති හඳුන්නෙත්ති</h2>
-<p><i>we make many mistakes and then some people call me and say minister handunnetti</i></p>
+<h2>ගොඩකවෙලදී මෝටර් රථයක් කන්ටේනරයක ගැටී තරුණයෙක් මරුට</h2>
+<p><i>a young man died after a car collided with a container in godakawela</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-20&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-21&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-20/508579-we-make-many-mistakes-and-then-some-people-call-me-and-say-m.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-21/508582-a-young-man-died-after-a-car-collided-with-a-container-in-go.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,10 +43,10 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-21/508581-drone-attack-by-houthi-rebels-on-saudi-gas-company.md"><b>සෞදියේ ගෑස් සමාගමකට හූති කැරලිකරුවන්ගෙන් ඩ්‍රෝන ප්‍රහාරයක්</b></a> <code>21 December 2026</code></li>
+    <li><a href="News/2026-12-21/508580-rainfall-in-several-provinces-from-low-pressure-area-heavy-r.md"><b>අඩු පීඩන කලාපයෙන් පළාත් කිහිපයකට වැසි: ඇතැම් තැන්වලට මි.මී. 75ක තද වැසි</b></a> <code>21 December 2026</code></li>
+    <li><a href="News/2026-12-20/508579-we-make-many-mistakes-and-then-some-people-call-me-and-say-m.md"><b>අපිට ඕන තරම් වරදිනවා.. එතකොට සමහරු මට කෝල් කරලා කියනවා - ඇමති හඳුන්නෙත්ති</b></a> <code>20 December 2026</code></li>
     <li><a href="News/2026-12-20/508578-unicef-deputy-executive-director-and-bollywood-actor-ayushma.md"><b>යුනිසෙෆ් නියෝජ්‍ය විධායක අධ්‍යක්ෂිකාව සහ බොලිවුඩ් නළු ආයුෂ්මාන් කුරානා මෙරට ක්ෂේත්‍ර සංචාරයක</b></a> <code>20 December 2026</code></li>
-    <li><a href="News/2026-12-20/508576-two-foreigners-trapped-with-a-large-number-of-endemic-frogs-.md"><b>ආවේණික ගෙම්බන් හා කෘමීන් රැසක් සමඟ විදේශිකයින් දෙදෙනෙක් කොටු වෙයි</b></a> <code>20 December 2026</code></li>
-    <li><a href="News/2026-12-20/508575-people-are-still-coming-after-us-to-work-in-the-public-servi.md"><b>"රාජ්‍ය සේවයේ වැඩ කරගන්න මිනිස්සු තාම අපි පස්සේ එනවා.. ඒ කියන්නේ රජය දුර්වලයි" - ඇමති ලාල්කාන්ත</b></a> <code>20 December 2026</code></li>
-    <li><a href="News/2026-12-20/508571-a-racket-selling-landslide-prone-lands-nbri-reveals.md"><b>නාය අවදානම් සහිත ඉඩම් විකුණන ජාවාරමක්: NBRI අනාවරණයක්</b></a> <code>20 December 2026</code></li>
     <li><a href="News/2026-12-20/508485-heavy-rain-in-many-areas-until-tomorrow-morning-weather-warn.md"><b>හෙට පෙරවරුව දක්වා ප්‍රදේශ රැසකට අධික වැසි – කාලගුණයෙන් අනතුරු ඇඟවීමක්</b></a> <code>20 December 2026</code></li>
   </ul>
 </details>
