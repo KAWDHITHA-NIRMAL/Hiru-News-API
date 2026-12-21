@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-12-21/508781-president-visits-pelmadulla-to-meet-youth-undergoing-rehabil.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797873828_8785146_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-22/508789-the-cost-of-going-to-the-other-world-and-coming-back-to-this.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797878172_4651442_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>පුනරුත්ථාපනය ලබන තරුණයින් හමුවීමට ජනපති පැල්මඩුල්ලට</h2>
-<p><i>president visits pelmadulla to meet youth undergoing rehabilitation</i></p>
+<h2>එලොව ගිහින් මෙලොව එන්න හිතෙන ගාස්තු! - මරණයේ බර දරාගත නොහැකිව ජනතාව අසීරුවේ</h2>
+<p><i>the cost of going to the other world and coming back to this world people are suffering unable to bear the burden of death</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-21&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-22&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-21/508781-president-visits-pelmadulla-to-meet-youth-undergoing-rehabil.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-22/508789-the-cost-of-going-to-the-other-world-and-coming-back-to-this.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,10 +43,10 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
+    <li><a href="News/2026-12-21/508781-president-visits-pelmadulla-to-meet-youth-undergoing-rehabil.md"><b>පුනරුත්ථාපනය ලබන තරුණයින් හමුවීමට ජනපති පැල්මඩුල්ලට</b></a> <code>21 December 2026</code></li>
     <li><a href="News/2026-12-21/508777-2026-gce-advanced-level-results-released.md"><b>2026 අ.පො.ස. උසස් පෙළ ප්‍රතිඵල නිකුත් කෙරේ</b></a> <code>21 December 2026</code></li>
     <li><a href="News/2026-12-21/508773-the-message-claiming-to-receive-a-christmas-gift-of-rs-10000.md"><b>ජනපතිගෙන් රුපියල් 10,000ක නත්තල් තෑග්ගක් ලැබෙන පණිවිඩය ව්‍යාජයි - CERT අනතුරු අඟවයි</b></a> <code>21 December 2026</code></li>
     <li><a href="News/2026-12-21/508765-traffic-jam-on-galle-road-advice-to-use-alternative-routes.md"><b>ගාලු පාරේ රථවාහන තදබදයක් - විකල්ප මාර්ග භාවිත කරන ලෙස උපදෙස්</b></a> <code>21 December 2026</code></li>
-    <li><a href="News/2026-12-21/508763-a-young-man-who-had-come-to-galle-for-a-wedding-ceremony-has.md"><b>විවාහ මංගල උත්සවයකට ගාල්ලට පැමිණි තරුණයෙකු මුහුදේ අතුරුදන්</b></a> <code>21 December 2026</code></li>
     <li><a href="News/2026-12-21/508617-cid-investigating-fake-prabha-who-made-a-false-call-about-a-.md"><b>කටුනායක ගුවන්තොටේ බෝම්බ බියක් ගැන බොරු ඇමතුමක් දුන් බොරු ප්‍රභා සොයා CID විමර්ශන</b></a> <code>21 December 2026</code></li>
   </ul>
 </details>
