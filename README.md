@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-21/508582-a-young-man-died-after-a-car-collided-with-a-container-in-go.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797816792_164864_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-21/508670-331-drunk-drivers-arrested-yesterday.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797837706_2572810_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>ගොඩකවෙලදී මෝටර් රථයක් කන්ටේනරයක ගැටී තරුණයෙක් මරුට</h2>
-<p><i>a young man died after a car collided with a container in godakawela</i></p>
+<h2>බීමත් රියැදුරන් 331ක් ඊයේ දිනයේදී අත්අඩංගුවට</h2>
+<p><i>331 drunk drivers arrested yesterday</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-21&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-21/508582-a-young-man-died-after-a-car-collided-with-a-container-in-go.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-21/508670-331-drunk-drivers-arrested-yesterday.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-21/508581-drone-attack-by-houthi-rebels-on-saudi-gas-company.md"><b>සෞදියේ ගෑස් සමාගමකට හූති කැරලිකරුවන්ගෙන් ඩ්‍රෝන ප්‍රහාරයක්</b></a> <code>21 December 2026</code></li>
-    <li><a href="News/2026-12-21/508580-rainfall-in-several-provinces-from-low-pressure-area-heavy-r.md"><b>අඩු පීඩන කලාපයෙන් පළාත් කිහිපයකට වැසි: ඇතැම් තැන්වලට මි.මී. 75ක තද වැසි</b></a> <code>21 December 2026</code></li>
-    <li><a href="News/2026-12-20/508579-we-make-many-mistakes-and-then-some-people-call-me-and-say-m.md"><b>අපිට ඕන තරම් වරදිනවා.. එතකොට සමහරු මට කෝල් කරලා කියනවා - ඇමති හඳුන්නෙත්ති</b></a> <code>20 December 2026</code></li>
-    <li><a href="News/2026-12-20/508578-unicef-deputy-executive-director-and-bollywood-actor-ayushma.md"><b>යුනිසෙෆ් නියෝජ්‍ය විධායක අධ්‍යක්ෂිකාව සහ බොලිවුඩ් නළු ආයුෂ්මාන් කුරානා මෙරට ක්ෂේත්‍ර සංචාරයක</b></a> <code>20 December 2026</code></li>
-    <li><a href="News/2026-12-20/508485-heavy-rain-in-many-areas-until-tomorrow-morning-weather-warn.md"><b>හෙට පෙරවරුව දක්වා ප්‍රදේශ රැසකට අධික වැසි – කාලගුණයෙන් අනතුරු ඇඟවීමක්</b></a> <code>20 December 2026</code></li>
+    <li><a href="News/2026-12-21/508664-ship-carrying-3900-metric-tons-of-gas-arrives-in-the-island-.md"><b>ගෑස් මෙට්‍රික් ටොන් 3,900ක් රැගත් නෞකාවක් දිවයිනට - අද සිට බෙදාහැරීම ඇරඹෙයි</b></a> <code>21 December 2026</code></li>
+    <li><a href="News/2026-12-21/508662-its-not-our-government-that-is-suffering-our-government-is-s.md"><b>"අපේ පාලනය නෙමෙයි මේ දුක් විඳින්නේ, අපේ පාලනය තව ඉස්සරහට තියෙන්නේ" - නි. ඇ. ටී.බී. සරත්</b></a> <code>21 December 2026</code></li>
+    <li><a href="News/2026-12-21/508650-former-minister-rohithas-daughter-nithini-leaves-the-bribery.md"><b>හිටපු ඇමති රෝහිතගේ දුව නිතිනි අල්ලස් කොමිසමෙන් පිටව යයි</b></a> <code>21 December 2026</code></li>
+    <li><a href="News/2026-12-21/508649-this-years-sri-pada-pilgrimage-season-begins-the-day-after-t.md"><b>මෙවර ශ්‍රී පාද වන්දනා සමය අනිද්දා ඇරඹෙයි</b></a> <code>21 December 2026</code></li>
+    <li><a href="News/2026-12-21/508609-air-quality-in-3-provinces-reaches-hazardous-levels-advice-t.md"><b>පළාත් 3ක වායු ගුණාත්මකභාවය අහිතකර මට්ටමට: මුඛ ආවරණ පළඳින්නැයි උපදෙස්</b></a> <code>21 December 2026</code></li>
   </ul>
 </details>
 
