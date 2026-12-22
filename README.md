@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-22/508789-the-cost-of-going-to-the-other-world-and-coming-back-to-this.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797878172_4651442_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-22/508814-colombo-tops-the-island-in-a-l-arts-and-engineering-technolo.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797909885_2025282_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>එලොව ගිහින් මෙලොව එන්න හිතෙන ගාස්තු! - මරණයේ බර දරාගත නොහැකිව ජනතාව අසීරුවේ</h2>
-<p><i>the cost of going to the other world and coming back to this world people are suffering unable to bear the burden of death</i></p>
+<h2>උසස් පෙළ කලා සහ ඉංජිනේරු තාක්ෂණවේද අංශවල දිවයිනේ ප්‍රථමයන් කොළඹින්</h2>
+<p><i>colombo tops the island in a l arts and engineering technology</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-22&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-22/508789-the-cost-of-going-to-the-other-world-and-coming-back-to-this.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-22/508814-colombo-tops-the-island-in-a-l-arts-and-engineering-technolo.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-21/508781-president-visits-pelmadulla-to-meet-youth-undergoing-rehabil.md"><b>පුනරුත්ථාපනය ලබන තරුණයින් හමුවීමට ජනපති පැල්මඩුල්ලට</b></a> <code>21 December 2026</code></li>
-    <li><a href="News/2026-12-21/508777-2026-gce-advanced-level-results-released.md"><b>2026 අ.පො.ස. උසස් පෙළ ප්‍රතිඵල නිකුත් කෙරේ</b></a> <code>21 December 2026</code></li>
-    <li><a href="News/2026-12-21/508773-the-message-claiming-to-receive-a-christmas-gift-of-rs-10000.md"><b>ජනපතිගෙන් රුපියල් 10,000ක නත්තල් තෑග්ගක් ලැබෙන පණිවිඩය ව්‍යාජයි - CERT අනතුරු අඟවයි</b></a> <code>21 December 2026</code></li>
-    <li><a href="News/2026-12-21/508765-traffic-jam-on-galle-road-advice-to-use-alternative-routes.md"><b>ගාලු පාරේ රථවාහන තදබදයක් - විකල්ප මාර්ග භාවිත කරන ලෙස උපදෙස්</b></a> <code>21 December 2026</code></li>
-    <li><a href="News/2026-12-21/508617-cid-investigating-fake-prabha-who-made-a-false-call-about-a-.md"><b>කටුනායක ගුවන්තොටේ බෝම්බ බියක් ගැන බොරු ඇමතුමක් දුන් බොරු ප්‍රභා සොයා CID විමර්ශන</b></a> <code>21 December 2026</code></li>
+    <li><a href="News/2026-12-22/508809-shots-fired-at-a-van-that-was-driving-without-police-orders-.md"><b>පොලිස් අණ නොතකා ධාවනය කළ වෑන් රථයකට වෙඩි – තියුණු ආයුධ සමග 6ක් අත්අඩංගුවට</b></a> <code>22 December 2026</code></li>
+    <li><a href="News/2026-12-22/508802-the-longest-night-and-shortest-day-of-2026-are-today.md"><b>2026 වසරේ දීර්ඝතම රාත්‍රිය හා කෙටිම දහවල අද</b></a> <code>22 December 2026</code></li>
+    <li><a href="News/2026-12-22/508799-bandaragama-landowner-arrested-for-cutting-down-two-jackfrui.md"><b>බලපත්‍ර නොමැතිව කොස් ගස් දෙකක් කැපූ බණ්ඩාරගම ඉඩම් හිමියෙකු අත්අඩංගුවට</b></a> <code>22 December 2026</code></li>
+    <li><a href="News/2026-12-22/508798-signs-of-further-development-of-low-pressure-area-in-bay-of-.md"><b>බෙංගාල බොක්කේ අඩු පීඩන කලාපය තවදුරටත් වර්ධනය වීමේ ලකුණු : ප්‍රදේශ කිහිපයකට වැසි</b></a> <code>22 December 2026</code></li>
+    <li><a href="News/2026-12-22/508794-here-are-the-outstanding-students-who-achieved-success-in-th.md"><b>උසස් පෙළින් ජයකෙහෙළි නැංවූ විශිෂ්ටයෝ මෙන්න</b></a> <code>22 December 2026</code></li>
   </ul>
 </details>
 
