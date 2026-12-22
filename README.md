@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-12-22/508931-669-million-rupees-for-the-reconstruction-of-the-kandy-mahiy.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797941188_9212050_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-23/508993-self-registration-counters-at-the-foreign-service-bureau-wil.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797966242_5165802_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>මහනුවර - මහියංගනය - පදියතලාව මාර්ගය ප්‍රතිසංස්කරණයට රුපියල් මිලියන 669ක්</h2>
-<p><i>669 million rupees for the reconstruction of the kandy mahiyanganaya padiyathalawa road</i></p>
+<h2>විදේශ සේවා කාර්යාංශයේ ස්වයං ලියාපදිංචි කවුළු දෙසැම්බර් 26 වසා තැබෙයි - ගුවන්තොටුපළ සහ සහන පියස කවුළු විවෘතයි</h2>
+<p><i>self registration counters at the foreign service bureau will be closed on december 26 airport and relief center counters will be open</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-22&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-23&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-22/508931-669-million-rupees-for-the-reconstruction-of-the-kandy-mahiy.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-23/508993-self-registration-counters-at-the-foreign-service-bureau-wil.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,10 +43,10 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-22/508928-60060-kilos-of-expired-rice-and-lentils-seized-in-a-raid-in-.md"><b>පෑලියගොඩ වැටලීමකින් කල් ඉකුත් වූ සහල් සහ පරිප්පු කිලෝ 60,060ක් අත්අඩංගුවට</b></a> <code>22 December 2026</code></li>
-    <li><a href="News/2026-12-22/508927-former-warakapola-pradeshiya-sabha-chairman-granted-bail-for.md"><b>ලක්ෂ නමයකට අධික මුදලක් සිය පුද්ගලික පරිහරණයට යොදා ගත්තැයි : වරකාපොල ප්‍රාදේශීය සභාවේ හිටපු සභාපතිට ඇප</b></a> <code>22 December 2026</code></li>
-    <li><a href="News/2026-12-22/508924-a-grenade-explosion-in-kebitigollewa-father-of-the-same-fami.md"><b>කැබිතිගොල්ලෑවේ අත්බෝම්බ පිපිරීමක් - එකම පවුලේ පියා මරුට, මව සහ දරුවන් දෙදෙනාට තුවාල</b></a> <code>22 December 2026</code></li>
-    <li><a href="News/2026-12-22/508923-chamath-palihapitiya-strongly-objects-to-warren-buffetts-las.md"><b>වොරන් බෆට්ගේ අවසන් කැමැත්තට, චමත් පලිහපිටියගෙන් දැඩි විරෝධයක්</b></a> <code>22 December 2026</code></li>
+    <li><a href="News/2026-12-22/508990-army-commander-joins-in-inspecting-the-reconstruction-of-the.md"><b>මහවැලි ගඟේ නීලපොල බැම්ම ප්‍රතිසංස්කරණය නිරීක්ෂණයට යුද හමුදාපති එක්වෙයි</b></a> <code>22 December 2026</code></li>
+    <li><a href="News/2026-12-22/508988-president-anuraga-chitrasiri-committee-report-which-said-for.md"><b>"හිටපු ජනාධිපතිවරු, මන්ත්‍රීවරුන්ගේ දීමනා කප්පාදු නොකරන්නැයි" කී ජනපති අනුරගේ චිත්‍රසිරි කමිටු වාර්තාව RTI නිසා එළියට</b></a> <code>22 December 2026</code></li>
+    <li><a href="News/2026-12-22/508979-arindam-bagchi-appointed-as-the-next-high-commissioner-of-in.md"><b>ශ්‍රී ලංකාවේ මීළඟ ඉන්දීය මහ කොමසාරිස් ලෙස අරින්දම් බග්චි පත් කෙරේ</b></a> <code>22 December 2026</code></li>
+    <li><a href="News/2026-12-22/508978-farewell-dinner-hosted-by-mahinda-and-gotabaya-for-the-depar.md"><b>සමුගෙන යන ඉන්දීය මහ කොමසාරිස්වරයා වෙනුවෙන් මහින්ද සහ ගෝඨාභයගෙන් සමුගැනීමේ රාත්‍රී භෝජන සංග්‍රහයක්</b></a> <code>22 December 2026</code></li>
     <li><a href="News/2026-12-22/508794-here-are-the-outstanding-students-who-achieved-success-in-th.md"><b>උසස් පෙළින් ජයකෙහෙළි නැංවූ විශිෂ්ටයෝ මෙන්න</b></a> <code>22 December 2026</code></li>
   </ul>
 </details>
