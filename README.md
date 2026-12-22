@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-22/508814-colombo-tops-the-island-in-a-l-arts-and-engineering-technolo.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797909885_2025282_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-22/508931-669-million-rupees-for-the-reconstruction-of-the-kandy-mahiy.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797941188_9212050_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>උසස් පෙළ කලා සහ ඉංජිනේරු තාක්ෂණවේද අංශවල දිවයිනේ ප්‍රථමයන් කොළඹින්</h2>
-<p><i>colombo tops the island in a l arts and engineering technology</i></p>
+<h2>මහනුවර - මහියංගනය - පදියතලාව මාර්ගය ප්‍රතිසංස්කරණයට රුපියල් මිලියන 669ක්</h2>
+<p><i>669 million rupees for the reconstruction of the kandy mahiyanganaya padiyathalawa road</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-22&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-22/508814-colombo-tops-the-island-in-a-l-arts-and-engineering-technolo.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-22/508931-669-million-rupees-for-the-reconstruction-of-the-kandy-mahiy.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,10 +43,10 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-22/508809-shots-fired-at-a-van-that-was-driving-without-police-orders-.md"><b>පොලිස් අණ නොතකා ධාවනය කළ වෑන් රථයකට වෙඩි – තියුණු ආයුධ සමග 6ක් අත්අඩංගුවට</b></a> <code>22 December 2026</code></li>
-    <li><a href="News/2026-12-22/508802-the-longest-night-and-shortest-day-of-2026-are-today.md"><b>2026 වසරේ දීර්ඝතම රාත්‍රිය හා කෙටිම දහවල අද</b></a> <code>22 December 2026</code></li>
-    <li><a href="News/2026-12-22/508799-bandaragama-landowner-arrested-for-cutting-down-two-jackfrui.md"><b>බලපත්‍ර නොමැතිව කොස් ගස් දෙකක් කැපූ බණ්ඩාරගම ඉඩම් හිමියෙකු අත්අඩංගුවට</b></a> <code>22 December 2026</code></li>
-    <li><a href="News/2026-12-22/508798-signs-of-further-development-of-low-pressure-area-in-bay-of-.md"><b>බෙංගාල බොක්කේ අඩු පීඩන කලාපය තවදුරටත් වර්ධනය වීමේ ලකුණු : ප්‍රදේශ කිහිපයකට වැසි</b></a> <code>22 December 2026</code></li>
+    <li><a href="News/2026-12-22/508928-60060-kilos-of-expired-rice-and-lentils-seized-in-a-raid-in-.md"><b>පෑලියගොඩ වැටලීමකින් කල් ඉකුත් වූ සහල් සහ පරිප්පු කිලෝ 60,060ක් අත්අඩංගුවට</b></a> <code>22 December 2026</code></li>
+    <li><a href="News/2026-12-22/508927-former-warakapola-pradeshiya-sabha-chairman-granted-bail-for.md"><b>ලක්ෂ නමයකට අධික මුදලක් සිය පුද්ගලික පරිහරණයට යොදා ගත්තැයි : වරකාපොල ප්‍රාදේශීය සභාවේ හිටපු සභාපතිට ඇප</b></a> <code>22 December 2026</code></li>
+    <li><a href="News/2026-12-22/508924-a-grenade-explosion-in-kebitigollewa-father-of-the-same-fami.md"><b>කැබිතිගොල්ලෑවේ අත්බෝම්බ පිපිරීමක් - එකම පවුලේ පියා මරුට, මව සහ දරුවන් දෙදෙනාට තුවාල</b></a> <code>22 December 2026</code></li>
+    <li><a href="News/2026-12-22/508923-chamath-palihapitiya-strongly-objects-to-warren-buffetts-las.md"><b>වොරන් බෆට්ගේ අවසන් කැමැත්තට, චමත් පලිහපිටියගෙන් දැඩි විරෝධයක්</b></a> <code>22 December 2026</code></li>
     <li><a href="News/2026-12-22/508794-here-are-the-outstanding-students-who-achieved-success-in-th.md"><b>උසස් පෙළින් ජයකෙහෙළි නැංවූ විශිෂ්ටයෝ මෙන්න</b></a> <code>22 December 2026</code></li>
   </ul>
 </details>
