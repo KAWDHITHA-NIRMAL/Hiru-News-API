@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-23/509039-enough-buses-from-makumbura-to-take-people-to-the-village-du.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1798000477_8773408_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-23/509126-two-workers-trapped-after-rock-falls-into-a-mine-in-ratnapur.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1798025767_8555987_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>උත්සව සමයේ ගමට යන්න මාකුඹුරෙන් අවශ්‍ය තරම් බස් රථ</h2>
-<p><i>enough buses from makumbura to take people to the village during the festive season</i></p>
+<h2>රත්නපුරේ පතලකට ගලක් කඩාවැටීමෙන් සිරව සිටි කම්කරුවන් දෙදෙනකු මුදාගැනේ</h2>
+<p><i>two workers trapped after rock falls into a mine in ratnapura freed</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-23&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-23/509039-enough-buses-from-makumbura-to-take-people-to-the-village-du.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-23/509126-two-workers-trapped-after-rock-falls-into-a-mine-in-ratnapur.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-23/509030-two-lives-saved-from-ninety-nine-in-hikkaduwa-sea.md"><b>හික්කඩුව මුහුදේ ජීවිත දෙකක් අනූනවයෙන් බේරෙයි</b></a> <code>23 December 2026</code></li>
-    <li><a href="News/2026-12-23/509028-a-supermoon-will-rise-tonight.md"><b>අද රාත්‍රියේ සුපිරි සඳක් පායයි</b></a> <code>23 December 2026</code></li>
-    <li><a href="News/2026-12-23/509027-23-killed-in-peru-landslide.md"><b>පේරු රාජ්‍යයේ නායයෑමකින් 23 දෙනෙකු ජීවිතක්ෂයට</b></a> <code>23 December 2026</code></li>
-    <li><a href="News/2026-12-23/509023-special-notice-to-those-traveling-on-the-kalagedihena-veyang.md"><b>කලගෙඩිහේන – වේයන්ගොඩ මාර්ගයේ යන අයට විශේෂ දැනුම්දීමක්</b></a> <code>23 December 2026</code></li>
-    <li><a href="News/2026-12-22/508794-here-are-the-outstanding-students-who-achieved-success-in-th.md"><b>උසස් පෙළින් ජයකෙහෙළි නැංවූ විශිෂ්ටයෝ මෙන්න</b></a> <code>22 December 2026</code></li>
+    <li><a href="News/2026-12-23/509116-3-litro-gas-ships-to-arrive-in-sri-lanka-on-the-24th-28th-an.md"><b>ලිට්‍රො ගෑස් නෞකා 3ක් ලබන 24, 28 සහ 31 මෙරටට</b></a> <code>23 December 2026</code></li>
+    <li><a href="News/2026-12-23/509104-minipe-welgahawadiya-at-risk-of-landslide-21-families-evacua.md"><b>මිණිපේ, වැල්ගහවාඩිය නායයෑමේ අවදානමක: පවුල් 21ක් ඉවත් කෙරේ</b></a> <code>23 December 2026</code></li>
+    <li><a href="News/2026-12-23/509095-court-requests-report-on-hand-grenade-explosion-in-kebitigol.md"><b>කැබිතිගොල්ලෑවේ පිපුරුණු අත් බෝම්බය ගැන අධිකරණය වාර්තාවක් ඉල්ලයි</b></a> <code>23 December 2026</code></li>
+    <li><a href="News/2026-12-23/509094-the-victory-of-the-children-of-jaffna-is-a-source-of-pride-f.md"><b>"යාපනයේ දරුවන්ගේ ජයග්‍රහණය මුළු රටටම ආඩම්බරයක්" - අලි සබ්‍රි</b></a> <code>23 December 2026</code></li>
+    <li><a href="News/2026-12-23/509045-steps-to-temporarily-disconnect-rooftop-solar-power-plants-d.md"><b>නත්තල් නිවාඩුවේ වහළ මත සවි කළ සූර්ය විදුලි බලාගාර තාවකාලිකව විසන්ධි කිරීමට පියවර</b></a> <code>23 December 2026</code></li>
   </ul>
 </details>
 
