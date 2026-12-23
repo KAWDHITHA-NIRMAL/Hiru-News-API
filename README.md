@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-23/508993-self-registration-counters-at-the-foreign-service-bureau-wil.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1797966242_5165802_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-23/509039-enough-buses-from-makumbura-to-take-people-to-the-village-du.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1798000477_8773408_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>විදේශ සේවා කාර්යාංශයේ ස්වයං ලියාපදිංචි කවුළු දෙසැම්බර් 26 වසා තැබෙයි - ගුවන්තොටුපළ සහ සහන පියස කවුළු විවෘතයි</h2>
-<p><i>self registration counters at the foreign service bureau will be closed on december 26 airport and relief center counters will be open</i></p>
+<h2>උත්සව සමයේ ගමට යන්න මාකුඹුරෙන් අවශ්‍ය තරම් බස් රථ</h2>
+<p><i>enough buses from makumbura to take people to the village during the festive season</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-23&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-23/508993-self-registration-counters-at-the-foreign-service-bureau-wil.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-23/509039-enough-buses-from-makumbura-to-take-people-to-the-village-du.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,10 +43,10 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-22/508990-army-commander-joins-in-inspecting-the-reconstruction-of-the.md"><b>මහවැලි ගඟේ නීලපොල බැම්ම ප්‍රතිසංස්කරණය නිරීක්ෂණයට යුද හමුදාපති එක්වෙයි</b></a> <code>22 December 2026</code></li>
-    <li><a href="News/2026-12-22/508988-president-anuraga-chitrasiri-committee-report-which-said-for.md"><b>"හිටපු ජනාධිපතිවරු, මන්ත්‍රීවරුන්ගේ දීමනා කප්පාදු නොකරන්නැයි" කී ජනපති අනුරගේ චිත්‍රසිරි කමිටු වාර්තාව RTI නිසා එළියට</b></a> <code>22 December 2026</code></li>
-    <li><a href="News/2026-12-22/508979-arindam-bagchi-appointed-as-the-next-high-commissioner-of-in.md"><b>ශ්‍රී ලංකාවේ මීළඟ ඉන්දීය මහ කොමසාරිස් ලෙස අරින්දම් බග්චි පත් කෙරේ</b></a> <code>22 December 2026</code></li>
-    <li><a href="News/2026-12-22/508978-farewell-dinner-hosted-by-mahinda-and-gotabaya-for-the-depar.md"><b>සමුගෙන යන ඉන්දීය මහ කොමසාරිස්වරයා වෙනුවෙන් මහින්ද සහ ගෝඨාභයගෙන් සමුගැනීමේ රාත්‍රී භෝජන සංග්‍රහයක්</b></a> <code>22 December 2026</code></li>
+    <li><a href="News/2026-12-23/509030-two-lives-saved-from-ninety-nine-in-hikkaduwa-sea.md"><b>හික්කඩුව මුහුදේ ජීවිත දෙකක් අනූනවයෙන් බේරෙයි</b></a> <code>23 December 2026</code></li>
+    <li><a href="News/2026-12-23/509028-a-supermoon-will-rise-tonight.md"><b>අද රාත්‍රියේ සුපිරි සඳක් පායයි</b></a> <code>23 December 2026</code></li>
+    <li><a href="News/2026-12-23/509027-23-killed-in-peru-landslide.md"><b>පේරු රාජ්‍යයේ නායයෑමකින් 23 දෙනෙකු ජීවිතක්ෂයට</b></a> <code>23 December 2026</code></li>
+    <li><a href="News/2026-12-23/509023-special-notice-to-those-traveling-on-the-kalagedihena-veyang.md"><b>කලගෙඩිහේන – වේයන්ගොඩ මාර්ගයේ යන අයට විශේෂ දැනුම්දීමක්</b></a> <code>23 December 2026</code></li>
     <li><a href="News/2026-12-22/508794-here-are-the-outstanding-students-who-achieved-success-in-th.md"><b>උසස් පෙළින් ජයකෙහෙළි නැංවූ විශිෂ්ටයෝ මෙන්න</b></a> <code>22 December 2026</code></li>
   </ul>
 </details>
