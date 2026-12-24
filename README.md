@@ -17,12 +17,12 @@
 
 <br><br>
 
-<a href="News/2026-12-24/509181-three-litro-gas-ships-to-arrive-in-sri-lanka-today-28th-and-.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1798082733_8751884_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-24/509277-negotiations-with-india-for-a-new-trade-agreement-not-etca-n.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1798108238_6129617_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අද, 28 හා 31 දිනවල ලිට්‍රෝ ගෑස් නෞකා තුනක් මෙරටට</h2>
-<p><i>three litro gas ships to arrive in sri lanka today 28th and 31st</i></p>
+<h2>එට්කා නොව නව වෙළෙඳ ගිවිසුමකට ඉන්දියාව සමඟ සාකච්ඡා - දෙරට යා කරන පාලමක් ගැන සාකච්ඡා කර නැහැ</h2>
+<p><i>negotiations with india for a new trade agreement not etca no discussions on a bridge connecting the two countries</i></p>
 
 <p>
   <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-24&color=2563eb&style=flat-square" alt="Date" />
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-24/509181-three-litro-gas-ships-to-arrive-in-sri-lanka-today-28th-and-.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-24/509277-negotiations-with-india-for-a-new-trade-agreement-not-etca-n.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,10 +43,10 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-24/509171-daily-egg-demand-rises-to-10-million-as-vegetable-prices-ris.md"><b>එළවළු මිල ඉහළ යෑමෙන් දෛනික බිත්තර ඉල්ලුම කෝටිය දක්වා ඉහළට</b></a> <code>24 December 2026</code></li>
-    <li><a href="News/2026-12-24/509169-new-scorpion-species-discovered-in-sri-lanka-after-128-years.md"><b>වසර 128කට පසු ශ්‍රී ලංකාවෙන් නව ගෝනුස්සන් විශේෂයක් සොයා ගැනේ</b></a> <code>24 December 2026</code></li>
-    <li><a href="News/2026-12-24/509166-for-the-first-time-in-history-a-woman-is-appointed-as-secret.md"><b>එක්සත් ජාතීන්ගේ මහලේකම් ධුරයට ඉතිහාසයේ පළමු වරට කාන්තාවක්</b></a> <code>24 December 2026</code></li>
-    <li><a href="News/2026-12-24/509163-showers-expected-in-the-western-sabaragamuwa-and-northwester.md"><b>බස්නාහිර, සබරගමුව සහ වයඹ පළාත්වලත් මහනුවර, නුවරඑළිය, ගාල්ල සහ මාතර දිස්ත්‍රික්කවලට අද දිනයේ වැසි</b></a> <code>24 December 2026</code></li>
+    <li><a href="News/2026-12-24/509274-a-police-officer-who-served-under-hardships-was-given-an-off.md"><b>දුෂ්කරතා මැද සේවය කළ පොලිස් නිලධාරියෙකුට පොලිස්පතිගේ මැදිහත්වීමෙන් බොරැල්ලෙන් නිල නිවසක්</b></a> <code>24 December 2026</code></li>
+    <li><a href="News/2026-12-24/509273-a-person-was-stabbed-to-death-with-a-sharp-weapon-in-a-sahas.md"><b>සහස්පුර ගබඩා සංකීර්ණයක් තුළ පුද්ගලයෙක් තියුණු ආයුධයකින් පහරදී ඝාතනය කරයි</b></a> <code>24 December 2026</code></li>
+    <li><a href="News/2026-12-24/509270-sri-lankan-specialist-dr-anil-jasinghe-to-contest-for-who-so.md"><b>අග්නිදිග ආසියානු කලාපයේ WHO මහ පුටුවේ තරගයට මෙරටින් විශේෂඥ වෛද්‍ය අනිල් ජාසිංහ</b></a> <code>24 December 2026</code></li>
+    <li><a href="News/2026-12-24/509268-a-two-storey-house-worth-rs-45-million-allegedly-acquired-un.md"><b>‘බඩෝවිට අසංක’ නමින් උපයාගත් බව කියන රුපියල් මිලියන 45ක දෙමහල් නිවසක් ක්‍රියා විරහිත කරයි</b></a> <code>24 December 2026</code></li>
     <li><a href="News/2026-12-23/509156-hiru-receives-numerous-awards-at-the-golden-business-excelle.md"><b>Golden Business Excellence Awards 2026 සම්මාන රැසකින් හිරු පිදුම් ලබයි</b></a> <code>23 December 2026</code></li>
   </ul>
 </details>
