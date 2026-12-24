@@ -17,15 +17,15 @@
 
 <br><br>
 
-<a href="News/2026-12-23/509162-how-the-supermoon-rising-after-eight-years-shines-in-the-nig.md">
-  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1798049851_2576556_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
+<a href="News/2026-12-24/509181-three-litro-gas-ships-to-arrive-in-sri-lanka-today-28th-and-.md">
+  <img src="https://cdn.hirunews.lk/Data/News_Images/202612/1798082733_8751884_hirunews.jpg" width="520" alt="Latest News" style="border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.15);">
 </a>
 
-<h2>අට වසරකට පසු පායන සුපිරි සඳ රෑ අහසේ දිලෙන හැටි</h2>
-<p><i>how the supermoon rising after eight years shines in the night sky</i></p>
+<h2>අද, 28 හා 31 දිනවල ලිට්‍රෝ ගෑස් නෞකා තුනක් මෙරටට</h2>
+<p><i>three litro gas ships to arrive in sri lanka today 28th and 31st</i></p>
 
 <p>
-  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-23&color=2563eb&style=flat-square" alt="Date" />
+  <img src="https://img.shields.io/static/v1?label=Date&message=2026-12-24&color=2563eb&style=flat-square" alt="Date" />
   <img src="https://img.shields.io/static/v1?label=Category&message=General&color=ea580c&style=flat-square" alt="Category" />
   <img src="https://img.shields.io/static/v1?label=Source&message=Hiru%20News&color=16a34a&style=flat-square" alt="Source" />
 </p>
@@ -33,7 +33,7 @@
 <br>
 
 <p>
-  <a href="News/2026-12-23/509162-how-the-supermoon-rising-after-eight-years-shines-in-the-nig.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
+  <a href="News/2026-12-24/509181-three-litro-gas-ships-to-arrive-in-sri-lanka-today-28th-and-.md"><b>📖 සම්පූර්ණ පුවත කියවන්න (Read Full Story)</b></a> &nbsp;•&nbsp; 
   <a href="./News"><b>📂 සියලුම පුවත් (All News Archive)</b></a>
 </p>
 
@@ -43,11 +43,11 @@
   <summary><b>🔥 තවත් මෑතකාලීන පුවත් (Recent More News)</b></summary>
   <br>
   <ul>
-    <li><a href="News/2026-12-23/509161-shooting-on-saranankara-road-kohuwala-one-injured-person-tak.md"><b>කොහුවල, සරණංකර පාරේ වෙඩි තැබීමක්: තුවාලකරුවෙක් රෝහලට</b></a> <code>23 December 2026</code></li>
+    <li><a href="News/2026-12-24/509171-daily-egg-demand-rises-to-10-million-as-vegetable-prices-ris.md"><b>එළවළු මිල ඉහළ යෑමෙන් දෛනික බිත්තර ඉල්ලුම කෝටිය දක්වා ඉහළට</b></a> <code>24 December 2026</code></li>
+    <li><a href="News/2026-12-24/509169-new-scorpion-species-discovered-in-sri-lanka-after-128-years.md"><b>වසර 128කට පසු ශ්‍රී ලංකාවෙන් නව ගෝනුස්සන් විශේෂයක් සොයා ගැනේ</b></a> <code>24 December 2026</code></li>
+    <li><a href="News/2026-12-24/509166-for-the-first-time-in-history-a-woman-is-appointed-as-secret.md"><b>එක්සත් ජාතීන්ගේ මහලේකම් ධුරයට ඉතිහාසයේ පළමු වරට කාන්තාවක්</b></a> <code>24 December 2026</code></li>
+    <li><a href="News/2026-12-24/509163-showers-expected-in-the-western-sabaragamuwa-and-northwester.md"><b>බස්නාහිර, සබරගමුව සහ වයඹ පළාත්වලත් මහනුවර, නුවරඑළිය, ගාල්ල සහ මාතර දිස්ත්‍රික්කවලට අද දිනයේ වැසි</b></a> <code>24 December 2026</code></li>
     <li><a href="News/2026-12-23/509156-hiru-receives-numerous-awards-at-the-golden-business-excelle.md"><b>Golden Business Excellence Awards 2026 සම්මාන රැසකින් හිරු පිදුම් ලබයි</b></a> <code>23 December 2026</code></li>
-    <li><a href="News/2026-12-23/509155-large-scale-illegal-gambling-operation-raided-in-negombo-bon.md"><b>මීගමුවේ මහා පරිමාණ හොර කච්චේරියක් වටලයි: බොනී කොටුවෙයි</b></a> <code>23 December 2026</code></li>
-    <li><a href="News/2026-12-23/509150-there-is-no-gas-shortage-statement-from-laufs-gas-company.md"><b>ගෑස් හිඟයක් නැහැ - ලාෆ්ස් ගෑස් සමාගමෙන් නිවේදනයක්</b></a> <code>23 December 2026</code></li>
-    <li><a href="News/2026-12-23/509039-enough-buses-from-makumbura-to-take-people-to-the-village-du.md"><b>උත්සව සමයේ ගමට යන්න මාකුඹුරෙන් අවශ්‍ය තරම් බස් රථ</b></a> <code>23 December 2026</code></li>
   </ul>
 </details>
 
